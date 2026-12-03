@@ -43,3 +43,6 @@ Every title — Shorts and long-form — earns the click: curiosity gap + concre
 
 ## Long-form (weekly, Wednesdays)
 One 2–5 minute landscape tutorial per week on YouTube (deep-dive rotation in the weekly-long-form job): hook in the first 5 seconds, clear sections, recap payoff, same CTA rule as shorts. Long-form builds watch hours toward full Partner Program eligibility while shorts build reach.
+
+## Thumbnail A/B testing (Frank, Dec 3, 2026)
+Every long-form video ships with THREE thumbnail variants in YouTube's Test & compare: one led by the number/stat, one by the pain point, one by the payoff. Brand theme (navy/green), huge bold text, max ~4 words. YouTube picks the winner by watch-time share; the Sunday review reports the winning angle and future thumbnails lean into it. If Test & compare is unavailable, rotate variants manually week to week and judge by CTR. Shorts can't A/B test thumbnails (YouTube doesn't offer it) — for Shorts the first frame IS the thumbnail, so the first-frame payoff rule above is the test.
