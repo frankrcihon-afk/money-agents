@@ -43,3 +43,28 @@ Prices are launch prices; the bundle anchors value. All files live in this folde
 
 ## BUNDLE — Data Analyst Career Bundle — $49 (value $118)
 All 8 products in one download: resume template, SQL cheat sheet, tracker, pandas pack, Excel guide, interview prep, freelance kit, and portfolio templates. The complete toolkit from application to interview to first freelance client.
+
+## 10. Excel Formulas Field Guide — $12
+**Title:** Excel Formulas Field Guide — The 30 Formulas Analysts Actually Use
+**Description:** XLOOKUP vs INDEX/MATCH, SUMIFS/COUNTIFS, text and date formulas, IF logic, and the dynamic-array functions (FILTER, SORT, UNIQUE) — each with a worked example, the common error, and the fix. Includes a one-page "which formula do I need?" decision chart.
+**Tags:** excel, formulas, data analyst, spreadsheet
+
+## 11. Data Visualization With Python Starter Pack — $15
+**Title:** Data Visualization With Python — matplotlib Starter Pack
+**Description:** The 6 charts that cover most reporting (bar, line, scatter, histogram, box plot, heatmap), copy-paste recipes for each, and the styling rules that make charts look professional in reports and slides — titles that state the takeaway, honest axes, print-quality exports.
+**Tags:** python, matplotlib, data visualization, charts
+
+## 12. Statistics for Analysts Workbook — $14
+**Title:** Statistics for Analysts — Plain-English Workbook
+**Description:** Mean vs median, spread, confidence intervals, p-values (what they are and are not), correlation vs causation, and regression read-outs — explained in plain English with worked examples (churn comparison, A/B test read-out, salary benchmarking) and the sentence you can say to a stakeholder for each.
+**Tags:** statistics, data analysis, workbook, career
+
+## 13. Cybersecurity Basics for Small Business — $19
+**Title:** Cybersecurity Basics for Small Business — Owner's Checklist
+**Description:** The 12 controls that stop most real-world incidents — MFA, password managers, tested backups, phishing basics, least-privilege accounts — plus one-page checklists for employee onboarding, offboarding, and the first hour of an incident. Written for owners, not IT staff; every item has a "done when" test.
+**Tags:** cybersecurity, small business, checklist, security
+
+## 14. LinkedIn Optimization for Data Analysts — $11
+**Title:** LinkedIn Profile Optimization for Data Analysts
+**Description:** Headline formulas, the About structure, what to pin in Featured, before/after experience-bullet rewrites that quantify your work, the exact skills recruiters filter on, and a 15-minute weekly visibility routine. Built for analysts and data students job-hunting now.
+**Tags:** linkedin, job search, data analyst, career

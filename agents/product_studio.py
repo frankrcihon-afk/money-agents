@@ -123,3 +123,61 @@ open("products/interview-prep-pack.md", "w").write(INTERVIEW)
 open("products/freelance-starter-kit.md", "w").write(FREELANCE)
 open("products/github-portfolio-templates.md", "w").write(PORTFOLIO)
 print("wave 2 written: pandas-pattern-pack, excel-power-query-guide, interview-prep-pack, freelance-starter-kit, github-portfolio-templates")
+
+# ---- wave 3: five more products (added Dec 3, 2026, at Frank's request) ----
+EXCEL_FORMULAS = """# Excel Formulas Field Guide — The 30 Formulas Analysts Actually Use
+## Lookup: XLOOKUP, INDEX+MATCH, VLOOKUP (and when each breaks)
+## Conditional aggregation: SUMIFS, COUNTIFS, AVERAGEIFS
+## Text: TEXTSPLIT, TEXTJOIN, LEFT/RIGHT/MID, TRIM, PROPER
+## Dates: EOMONTH, DATEDIF, NETWORKDAYS, YEARFRAC
+## Logic: IF, IFS, IFERROR, AND/OR, SWITCH
+## Dynamic arrays: FILTER, SORT, UNIQUE, SEQUENCE, LET
+Each formula: syntax, a worked example, the common error, and the fix.
+Plus a one-page "which formula do I need?" decision chart.
+"""
+VIZ = """# Data Visualization With Python — matplotlib Starter Pack
+## The 6 charts that cover most reporting
+Bar, line, scatter, histogram, box plot, heatmap — when each one is honest and when it lies.
+## Recipes (copy-paste)
+Labeled bars with value annotations; dual-series line charts; scatter with trend line;
+distribution histograms; correlation heatmaps; small multiples.
+## Styling that looks professional
+Titles that state the takeaway, axis labels with units, consistent color, no chartjunk,
+exporting at print quality (dpi, tight layout) for reports and slides.
+"""
+STATS = """# Statistics for Analysts — Plain-English Workbook
+## Core ideas, zero jargon walls
+Mean vs median and when each misleads; spread (range, IQR, standard deviation);
+distributions and outliers; percentiles.
+## Inference without tears
+Sampling, confidence intervals in plain English, p-values (what they are and are NOT),
+correlation vs causation, regression read-outs.
+## Worked examples
+Churn comparison, A/B test read-out, salary benchmarking — each with the numbers
+shown step by step and the sentence you can say to a stakeholder.
+"""
+CYBER = """# Cybersecurity Basics for Small Business — Owner's Checklist
+## The 12 controls that stop most real-world incidents
+MFA everywhere, password manager, automatic updates, tested backups (3-2-1),
+email phishing basics, least-privilege accounts, device encryption, vendor access review.
+## One-page checklists
+New employee setup, departing employee offboarding, incident first-hour playbook
+(who to call, what to preserve, what NOT to pay or click).
+## Written for owners, not IT staff — every item has a "done when" test.
+"""
+LINKEDIN = """# LinkedIn Profile Optimization for Data Analysts
+## The 30-second scan
+Headline formulas (role + tools + proof), the About section structure,
+featured section: what to pin (portfolio, dashboards, write-ups).
+## Experience bullets that quantify
+Before/after rewrites: "responsible for reports" -> "cut weekly reporting from 4 hours to 20 minutes".
+## Skills + search
+The exact skill list recruiters filter on for analyst roles, endorsement strategy,
+and a weekly 15-minute visibility routine (posts, comments, connections).
+"""
+open("products/excel-formulas-guide.md", "w").write(EXCEL_FORMULAS)
+open("products/python-viz-pack.md", "w").write(VIZ)
+open("products/statistics-workbook.md", "w").write(STATS)
+open("products/cyber-small-business.md", "w").write(CYBER)
+open("products/linkedin-optimization.md", "w").write(LINKEDIN)
+print("wave 3 written: excel-formulas-guide, python-viz-pack, statistics-workbook, cyber-small-business, linkedin-optimization")
