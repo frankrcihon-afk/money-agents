@@ -73,3 +73,7 @@ Targets: long-form thumbnail CTR 5%+ and rising; long-form average view duration
 - FRONT-LOAD VISUAL PROOF: viewers clicked expecting a visual, step-by-step spreadsheet walkthrough. Every tutorial now opens with a quick BEFORE → AFTER of the finished spreadsheet result inside the first 10 seconds, before any syntax or explanation. Show the destination first, then teach the route.
 - The intro must end by ~10 seconds; the first real content (formula 1, step 1) starts immediately after the proof shot — no rapid-fire preamble.
 - Pin the question comment on every video ("Which formula saves you the most time?") — comments are engagement and keep viewers on the page.
+
+## Outreach comments (Frank, Dec 3, 2026)
+- 3–5 comments/day on recent videos from bigger niche creators (Excel/data/business), handled by the evening engagement sweep.
+- Value only: reference a specific moment, add a real tip or example. NO links, NO self-promo, NO sub-begging — YouTube filters those and they hurt the channel. The channel name + a genuinely expert comment is the whole play: viewers click through on their own.
