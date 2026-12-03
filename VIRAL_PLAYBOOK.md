@@ -1,0 +1,36 @@
+# CihonWorks — Viral Playbook (organic only, no bought engagement)
+Verification "the real way" = genuine notability: YouTube's badge unlocks at
+100,000 subscribers; TikTok/Meta verify accounts that are broadly searched
+and covered. Every tactic below serves watch time, shares and follows —
+the only signals that compound.
+
+## The 2-second rule
+- First frame = the payoff or the problem, mid-motion, big text on screen.
+- Hook formulas: "Stop doing X in Excel", "Your spreadsheet is lying to you",
+  "3 numbers every [business] owner must know", "Watch me fix this mess".
+- Never start with a logo, a greeting, or "hey guys".
+
+## Structure (15-35 seconds)
+1. Hook (0-2s) → 2. One tight payoff, no filler (2-25s) →
+3. Loop ending: the last line flows back into the first ("...and that's why
+   your totals never match") so replays feel seamless. Loops = watch time.
+- Burned-in captions on every video (most views are muted).
+- Pattern interrupt every ~4s: zoom cut, text pop, or screen change.
+
+## Series, not one-offs
+Numbered series build follow-intent: "Excel in 30 Seconds", "Fix My Sheet",
+"One Number, One Minute". Same format, same cover style, daily.
+
+## Distribution mechanics
+- Post at the schedule's peak slots; pin a comment with a question
+  (comments are ranking fuel); reply to every comment in the first hour.
+- End with a share/save CTA ("send this to someone whose sheets look like
+  this") — shares and saves outweigh likes.
+- Cross-post the same video to TikTok, Shorts and Reels within the hour;
+  whichever pops gets a follow-up part 2 within 24 hours.
+- Use trending audio at low volume under the voiceover when it fits.
+
+## Weekly iteration
+Sunday review: keep the top format, kill the bottom one, remake the best
+video's hook for the new week. Virality is a numbers game — volume +
+iteration, not one perfect video.
