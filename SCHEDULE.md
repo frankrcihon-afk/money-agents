@@ -17,7 +17,14 @@ every comment within the first hour, store link in bio/comments.
 | Fri | 5:00 PM | Reddit (r/excel rotation) | Value-first community post |
 | Sat | 10:00 AM | X | Weekend learner post |
 
-10 posts/week. The Posting Scheduler Bot fills each slot from the promo packs
+10 posts/week PLUS a daily short (below). The Posting Scheduler Bot fills each slot from the promo packs
 on rotation; the Monday plan goes to Frank for one-tap approval, then each
 post fires at its slot. Sunday: review the week's numbers and double down on
 whatever format performed best.
+
+## Daily short-form video (approved Dec 3)
+Every day at 12:00 PM ET one new short posts to TikTok, YouTube Shorts and
+Instagram Reels — rotating topics: Excel tips, SQL patterns, spreadsheet
+cleanup before/afters, dashboard teardowns, analyst career tips. Produced
+each morning by the Daily Short Bot; Frank sees it in chat and can veto.
+The Wed 7 PM / Fri 11 AM slots remain the week's two feature reels.
