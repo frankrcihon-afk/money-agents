@@ -68,3 +68,18 @@ All 8 products in one download: resume template, SQL cheat sheet, tracker, panda
 **Title:** LinkedIn Profile Optimization for Data Analysts
 **Description:** Headline formulas, the About structure, what to pin in Featured, before/after experience-bullet rewrites that quantify your work, the exact skills recruiters filter on, and a 15-minute weekly visibility routine. Built for analysts and data students job-hunting now.
 **Tags:** linkedin, job search, data analyst, career
+
+## 15. Complete Data Analyst Library — $99 (all 13 products, $193 value)
+**Title:** Complete Data Analyst Library — All 13 Guides, Templates & Packs
+**Description:** Every product in the store in one download: resume template, SQL cheat sheet, internship tracker, pandas pattern pack, Excel Power Query guide, interview prep pack, freelance starter kit, portfolio templates, Excel formulas guide, Python visualization pack, statistics workbook, cybersecurity checklist, and LinkedIn optimization guide. The full shelf, at half the combined price.
+**Tags:** bundle, data analyst, library, career
+
+## 16. Analyst Pro Bundle — $199 (library + cleanup service, $343 value)
+**Title:** Analyst Pro Bundle — Complete Library + Done-for-You Data Cleanup
+**Description:** The Complete Data Analyst Library (all 13 products) PLUS one Data Cleanup & Spreadsheet Rescue service: send one messy spreadsheet and get back a clean, analysis-ready file within 48 hours, with a change log of every fix. The bundle file includes simple redemption instructions.
+**Tags:** bundle, data cleaning, service, data analyst
+
+## 17. Business Bundle — $499 (library + dashboard build, $943 value)
+**Title:** Business Bundle — Complete Library + KPI Dashboard Build
+**Description:** The Complete Data Analyst Library (all 13 products) PLUS one Small Business KPI Dashboard Build: a one-page dashboard from your sales, inventory, or customer data, with up to 8 KPIs, a walkthrough, the clean dataset behind it, and 2 revision rounds. The bundle file includes simple redemption instructions.
+**Tags:** bundle, dashboard, small business, service
