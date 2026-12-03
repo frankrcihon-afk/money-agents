@@ -67,3 +67,9 @@ Targets: long-form thumbnail CTR 5%+ and rising; long-form average view duration
 - Length 20–35 seconds (long enough to matter, short enough to finish). One mid-video pattern interrupt at the halfway point (new angle, zoom, or "but here's the catch…").
 - Loop ending: the last line flows straight back into the first line so a replay feels seamless — replays are the strongest Shorts signal.
 - One idea per Short. If it needs a second idea, it's two Shorts.
+
+## Lessons from long-form #1 (Dec 3, 2026 — keep for all future videos)
+- Baseline: 13 views / 20 impressions on day 1; average view duration 21s of 2:42 (~13%). Small sample — do NOT redesign on day-1 numbers; recheck at 24–48 hours when the retention graph unlocks (Sunday review owns the recheck).
+- FRONT-LOAD VISUAL PROOF: viewers clicked expecting a visual, step-by-step spreadsheet walkthrough. Every tutorial now opens with a quick BEFORE → AFTER of the finished spreadsheet result inside the first 10 seconds, before any syntax or explanation. Show the destination first, then teach the route.
+- The intro must end by ~10 seconds; the first real content (formula 1, step 1) starts immediately after the proof shot — no rapid-fire preamble.
+- Pin the question comment on every video ("Which formula saves you the most time?") — comments are engagement and keep viewers on the page.
