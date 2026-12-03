@@ -1,0 +1,1 @@
+=TEXTSPLIT(text, delimiter)        =TRIM(text)

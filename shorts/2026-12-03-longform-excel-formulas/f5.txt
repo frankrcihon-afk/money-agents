@@ -1,0 +1,1 @@
+=IFERROR(formula, value_if_error)        =IFS(test1, value1, ...)

@@ -1,0 +1,28 @@
+# Weekly Long-Form #1 — Excel Formulas Field Guide walkthrough
+# SumThing Data — recorded Thu Dec 3, 2026 (first long-form; weekly Wed cadence continues after)
+# Topic rotation (a): full walkthrough of an Excel guide product
+# Narration: one TTS file per section so visuals can be timed exactly.
+
+## HOOK
+By the end of this video, you'll know the six formula groups that cover ninety percent of real analyst work, and exactly which one to reach for first. No more Googling the same formula for the third time this week.
+
+## 1 — LOOKUPS (XLOOKUP)
+First, lookups. Stop using VLOOKUP. XLOOKUP does the same job with one formula: XLOOKUP, what you're looking for, where to look, what to return. It searches left or right, and if nothing matches, you can hand it a fallback value instead of an ugly N-A error. One formula, no column counting.
+
+## 2 — CONDITIONAL SUMS (SUMIFS)
+Second, conditional sums. SUMIFS adds up only the rows that match your rules. SUMIFS, the numbers to add, the first condition range, the condition, and repeat as needed. Sales in the East region, in March, over five hundred dollars. One formula, instant answer.
+
+## 3 — MESSY TEXT (TEXTSPLIT, TRIM)
+Third, messy text. Real data arrives dirty. Extra spaces, names and codes jammed into one cell. TRIM strips the extra spaces. TEXTSPLIT breaks one cell into many, so full names become first and last in a single step. Clean text in, clean analysis out.
+
+## 4 — DATES (EOMONTH, NETWORKDAYS)
+Fourth, dates. EOMONTH gives you the last day of any month, perfect for month-end reporting. NETWORKDAYS counts working days between two dates, skipping weekends. Deadlines and aging reports stop being manual calendar math.
+
+## 5 — LOGIC (IFERROR, IFS)
+Fifth, logic. IFERROR wraps any formula and swaps the error for something useful: a zero, a dash, or the words not found. And IFS replaces those nested IF formulas that nobody can read six months later. Cleaner formulas, fewer broken sheets.
+
+## 6 — DYNAMIC ARRAYS (FILTER, UNIQUE)
+Sixth, dynamic arrays, the modern superpower. FILTER pulls out only the rows that match, and the list updates itself when the data changes. UNIQUE gives you a de-duplicated list in one step. SORT orders it. Three functions, and your report practically builds itself.
+
+## RECAP + CTA
+Quick recap. Looking something up? XLOOKUP. Adding with conditions? SUMIFS. Cleaning text? TRIM and TEXTSPLIT. Dates? EOMONTH and NETWORKDAYS. Errors? IFERROR. A live, self-updating list? FILTER and UNIQUE. The full guide has all thirty formulas with worked examples, the common error for each, and the fix, plus a one-page chart that tells you which formula you need. The link is in the description. If this saved you a Google search, like the video and subscribe. I post daily data tips that make your numbers make sense. Follow SumThing Data. Your numbers, explained.

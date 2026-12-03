@@ -1,0 +1,8 @@
+file 'narration-hook.mp3'
+file 'narration-1-lookups.mp3'
+file 'narration-2-sumifs.mp3'
+file 'narration-3-text.mp3'
+file 'narration-4-dates.mp3'
+file 'narration-5-logic.mp3'
+file 'narration-6-arrays.mp3'
+file 'narration-7-recap.mp3'

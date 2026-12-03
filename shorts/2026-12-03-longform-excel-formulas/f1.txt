@@ -1,0 +1,1 @@
+=XLOOKUP(lookup_value, lookup_range, return_range, [if_not_found])
