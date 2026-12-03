@@ -37,3 +37,9 @@ iteration, not one perfect video.
 
 ## Standing CTA rule (Frank, Dec 3, 2026)
 Every reel/short, no exceptions: end card on screen reading "Follow @SumThingData", a spoken/on-screen ask to like the video and subscribe/follow for daily tips, and the caption carries the line "Follow / subscribe / like @SumThingData for daily data tips" with the linktr.ee/sumthingdata link.
+
+## Punchy titles (Frank, Dec 3, 2026)
+Every title — Shorts and long-form — earns the click: curiosity gap + concrete payoff, a number when honest, the payoff word in CAPS, no clickbait the video doesn't deliver. Shorts: keep it tight. Long-form: under ~60 characters. Examples of the house style: "You're Wasting HOURS in Excel — Use These 3 Formulas Instead", "Your ENTIRE Business on ONE Page (Do This)".
+
+## Long-form (weekly, Wednesdays)
+One 2–5 minute landscape tutorial per week on YouTube (deep-dive rotation in the weekly-long-form job): hook in the first 5 seconds, clear sections, recap payoff, same CTA rule as shorts. Long-form builds watch hours toward full Partner Program eligibility while shorts build reach.
