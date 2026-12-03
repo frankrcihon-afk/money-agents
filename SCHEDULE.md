@@ -1,30 +1,21 @@
-# CihonWorks — Weekly Posting Schedule (all times ET)
-Same slots every week. Consistency is the strategy: the algorithms reward
-accounts that show up on a rhythm, and every post follows the same rules —
-hook in the first line / first 2 seconds, one clear call to action, reply to
-every comment within the first hour, store link in bio/comments.
+# CihonWorks — Posting Schedule (all times ET)
+Updated Dec 3, 2026: Frank's rule — post DAILY on every platform, automatically,
+at each platform's peak-view window. Same slots every day; the algorithms
+reward rhythm. Every post: hook first line / first 2 seconds, one CTA, reply
+to comments within the first hour, Linktree in bio.
 
-| Day | Time | Platform | Format |
-|---|---|---|---|
-| Mon | 9:00 AM | Reddit (r/smallbusiness rotation) | Value-first community post |
-| Tue | 8:00 AM | LinkedIn (CihonWorks page) | Story/lesson post |
-| Tue | 12:00 PM | X | Short punchy post |
-| Wed | 9:00 AM | Facebook (CihonWorks page) | Offer post |
-| Wed | 7:00 PM | Instagram + TikTok + YouTube Shorts | Reel (one video, three platforms) |
-| Thu | 8:00 AM | LinkedIn | Tips post |
-| Thu | 12:00 PM | X | Short punchy post |
-| Fri | 11:00 AM | Instagram + TikTok + YouTube Shorts | Reel (one video, three platforms) |
-| Fri | 5:00 PM | Reddit (r/excel rotation) | Value-first community post |
-| Sat | 10:00 AM | X | Weekend learner post |
+## Daily grid (7 days a week)
+| Time | Platform | Format |
+|---|---|---|
+| 8:00 AM | LinkedIn (page) | Tip/story post (rotating promo packs) |
+| 9:00 AM | Facebook (page) | Offer/tip post |
+| 12:00 PM | TikTok + YouTube Shorts + Instagram Reels | Daily short #1 |
+| 12:00 PM | X | Short punchy post |
+| 5:00 PM | Reddit | Value-first post (community rotation Mon/Wed/Fri; profile other days — new-account safe) |
+| 6:00 PM | TikTok + YouTube Shorts + Instagram Reels | Daily short #2 |
+| 7:00 PM | Instagram + Facebook | Feature reel Wed/Fri; story/reshare other days |
 
-10 posts/week PLUS a daily short (below). The Posting Scheduler Bot fills each slot from the promo packs
-on rotation; the Monday plan goes to Frank for one-tap approval, then each
-post fires at its slot. Sunday: review the week's numbers and double down on
-whatever format performed best.
-
-## Daily short-form video (approved Dec 3)
-Every day at 12:00 PM ET one new short posts to TikTok, YouTube Shorts and
-Instagram Reels — rotating topics: Excel tips, SQL patterns, spreadsheet
-cleanup before/afters, dashboard teardowns, analyst career tips. Produced
-each morning by the Daily Short Bot; Frank sees it in chat and can veto.
-The Wed 7 PM / Fri 11 AM slots remain the week's two feature reels.
+That's 7+ posts/day across 7 platforms. The Monday run builds the week's
+queue from the promo packs; each post fires automatically at its slot and
+reports to the main chat (Frank can veto from the delivery). Sunday evening:
+iteration review — rank the week, double down on the winner.
