@@ -46,3 +46,24 @@ One 2–5 minute landscape tutorial per week on YouTube (deep-dive rotation in t
 
 ## Thumbnail A/B testing (Frank, Dec 3, 2026)
 Every long-form video ships with FOUR thumbnail variants (Frank, Dec 3, 2026: test all 4): the payoff, the number/stat, the pain point/time save, and an illustrated shocked-face variant (generic illustrated person, never a real creator's face). YouTube's Test & compare caps at 3 per test, so they run in two rounds: A/B/D first, then the winner against C. Brand theme (navy/green), huge bold text, max ~4 words. YouTube picks the winner by watch-time share; the Sunday review reports the winning angle and future thumbnails lean into it. If Test & compare is unavailable, rotate variants manually week to week and judge by CTR. Shorts can't A/B test thumbnails (YouTube doesn't offer it) — for Shorts the first frame IS the thumbnail, so the first-frame payoff rule above is the test.
+
+## CTR & retention system (Frank, Dec 3, 2026 — push both much higher)
+
+Targets: long-form thumbnail CTR 5%+ and rising; long-form average view duration 50%+ of runtime; Shorts average percentage viewed 80%+ (100%+ with loops is the goal). The Sunday review measures every video against these and names the weakest metric + the fix applied next week.
+
+### Click-through (long-form)
+- Title and thumbnail are ONE unit, designed together: the thumbnail must NOT repeat the title's words — it adds the missing piece of the curiosity gap (title asks, thumbnail teases the answer, or the reverse).
+- One focal point per thumbnail: one face OR one number OR one object, huge. Max ~4 words, readable at phone size. Bright accent against dark navy; no clutter, no small text.
+- The video's first 10 seconds must pay off the exact promise the thumbnail/title made — a mismatch kills CTR on the NEXT video, not just this one.
+
+### Retention (long-form)
+- No intro, no logo sting. Open mid-action with the payoff ("Watch me turn this mess into a one-page dashboard"), then open a loop: name the best item and save it for last ("…and formula 6 is the one nobody uses — it's at the end").
+- Re-hook every 30–45 seconds: a new question, a progress marker ("tip 3 of 6"), a zoom cut or visual change. Never let 45 seconds pass with the same frame and tone.
+- Cut every pause; captions burned in; each section ends on a mini-cliffhanger into the next.
+- End on the payoff recap in under 15 seconds, then an end screen pointing to the most related video (session time is a ranking signal).
+
+### Retention (Shorts)
+- Frame 1 IS the thumbnail: the payoff or the mess, with the hook text, before any setup. No "hey guys", no context first.
+- Length 20–35 seconds (long enough to matter, short enough to finish). One mid-video pattern interrupt at the halfway point (new angle, zoom, or "but here's the catch…").
+- Loop ending: the last line flows straight back into the first line so a replay feels seamless — replays are the strongest Shorts signal.
+- One idea per Short. If it needs a second idea, it's two Shorts.
