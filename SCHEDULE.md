@@ -1,4 +1,4 @@
-# CihonWorks — Posting Schedule (all times ET)
+# SumThing Data — Posting Schedule (all times ET)
 Updated Dec 3, 2026: Frank's rule — post DAILY on every platform, automatically,
 at each platform's peak-view window. Same slots every day; the algorithms
 reward rhythm. Every post: hook first line / first 2 seconds, one CTA, reply

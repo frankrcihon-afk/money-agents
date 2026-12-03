@@ -1,4 +1,4 @@
-# CihonWorks — Monetization Roadmap
+# SumThing Data — Monetization Roadmap
 Goal: get every platform to paying status. Thresholds are the platforms' own
 rules (checked Dec 2026); status starts at 0 on every platform. No bought
 followers or engagement pods — those get accounts banned and demonetized.

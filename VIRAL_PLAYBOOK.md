@@ -1,4 +1,4 @@
-# CihonWorks — Viral Playbook (organic only, no bought engagement)
+# SumThing Data — Viral Playbook (organic only, no bought engagement)
 Verification "the real way" = genuine notability: YouTube's badge unlocks at
 100,000 subscribers; TikTok/Meta verify accounts that are broadly searched
 and covered. Every tactic below serves watch time, shares and follows —
