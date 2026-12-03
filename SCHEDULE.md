@@ -10,10 +10,10 @@ every comment within the first hour, store link in bio/comments.
 | Tue | 8:00 AM | LinkedIn (CihonWorks page) | Story/lesson post |
 | Tue | 12:00 PM | X | Short punchy post |
 | Wed | 9:00 AM | Facebook (CihonWorks page) | Offer post |
-| Wed | 7:00 PM | Instagram | Reel |
+| Wed | 7:00 PM | Instagram + TikTok + YouTube Shorts | Reel (one video, three platforms) |
 | Thu | 8:00 AM | LinkedIn | Tips post |
 | Thu | 12:00 PM | X | Short punchy post |
-| Fri | 11:00 AM | Instagram | Reel |
+| Fri | 11:00 AM | Instagram + TikTok + YouTube Shorts | Reel (one video, three platforms) |
 | Fri | 5:00 PM | Reddit (r/excel rotation) | Value-first community post |
 | Sat | 10:00 AM | X | Weekend learner post |
 
