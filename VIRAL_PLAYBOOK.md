@@ -34,3 +34,6 @@ Numbered series build follow-intent: "Excel in 30 Seconds", "Fix My Sheet",
 Sunday review: keep the top format, kill the bottom one, remake the best
 video's hook for the new week. Virality is a numbers game — volume +
 iteration, not one perfect video.
+
+## Standing CTA rule (Frank, Dec 3, 2026)
+Every reel/short, no exceptions: end card on screen reading "Follow @SumThingData", a spoken/on-screen ask to like the video and subscribe/follow for daily tips, and the caption carries the line "Follow / subscribe / like @SumThingData for daily data tips" with the linktr.ee/sumthingdata link.
