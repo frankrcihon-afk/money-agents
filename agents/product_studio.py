@@ -56,3 +56,70 @@ open("products/ats-resume-template.md", "w").write(RESUME)
 open("products/sql-cheat-sheet.md", "w").write(SQL_GUIDE)
 open("products/internship-tracker.csv", "w").write(TRACKER)
 print("products written: ats-resume-template.md, sql-cheat-sheet.md, internship-tracker.csv")
+
+# ---- wave 2: five more products (added Dec 3, 2026) ----
+PANDAS = """# Python (pandas) for Data Analysis — Pattern Pack
+## The 15 patterns behind most analyst work
+1. Load + inspect: pd.read_csv(), .head(), .info(), .describe()
+2. Clean: .dropna(), .fillna(), .drop_duplicates(), .str.strip()
+3. Filter: df[df.col > x], .query(), .isin()
+4. Group + aggregate: df.groupby('segment').agg(revenue=('price','sum'), n=('id','count'))
+5. Merge: pd.merge(a, b, on='key', how='left') — and how to check row counts after
+6. Pivot: df.pivot_table(index=, columns=, values=, aggfunc=)
+7. Sort + rank: .sort_values(), .rank(), top-N per group with groupby().head()
+8. Dates: pd.to_datetime(), .dt.month, resample('ME')
+9. Apply + lambda for row logic; when to vectorize instead
+10. Rolling windows: .rolling(7).mean()
+11. String work: .str.contains(), .str.extract() with regex
+12. Categorical cleanup: .replace(), .map()
+13. Export: .to_csv(index=False), .to_excel()
+14. Quick charts: .plot(kind='bar'), matplotlib basics
+15. Sanity checks: assert row counts, totals, and null rates after every step
+Each pattern ships with a worked example on a sample dataset in the full edition.
+"""
+EXCEL = """# Excel Power Query + PivotTables — Analyst Field Guide
+## Power Query (Get & Transform)
+- Import from CSV/folder/web; the Applied Steps pane is your audit trail
+- Split/merge columns, unpivot (the #1 interview skill), data types, replace errors
+- Append vs Merge queries (= SQL UNION vs JOIN)
+- Load to Data Model for multi-table pivots
+## PivotTables that answer questions
+- Rows/Columns/Values/Filters layout; % of total, running totals, difference-from
+- Grouping dates by month/quarter; slicers + timelines for dashboards
+- Calculated fields and when to use Power Pivot/DAX instead
+## 10 practice builds with before/after screenshots in the full edition.
+"""
+INTERVIEW = """# Data Analyst Interview Prep Pack
+## 25 questions with model answers
+SQL (8): joins, window functions, dedup, top-N per group, funnel query...
+Python/pandas (6): cleaning, groupby, merge pitfalls, a churn walkthrough...
+Excel (4): pivot vs formula, Power Query steps, VLOOKUP vs INDEX/MATCH...
+Statistics (4): p-values in plain English, A/B test design, correlation traps...
+Behavioral (3): STAR stories — a hard dataset, a wrong result you caught, a stakeholder pushback...
+Plus: a 7-day study plan and a one-page cheat sheet for the morning of.
+"""
+FREELANCE = """# Freelance Data Analyst — Starter Kit
+## Pricing guide (2026, US remote)
+- Data cleaning / one-off analysis: $35–$60/hr or $250–$600 fixed
+- Recurring dashboard/report: $500–$1,500 build + $150–$400/mo upkeep
+- Rule: price the outcome (hours saved, decisions made), not the keystrokes
+## Proposal templates (3)
+Short (job boards), warm (referrals), and upsell (past clients) — fill-in versions inside.
+## Scope checklist
+Data access, deliverable format, revision rounds, deadline, payment terms (50% upfront on fixed work), kill fee.
+## First-client playbook: where to find them, what to send, what to never promise.
+"""
+PORTFOLIO = """# GitHub Portfolio README Templates (3 styles)
+## Style A — Analyst: projects table with dataset, tools, result metric, and link per row
+## Style B — Storyteller: one hero project, narrative README, charts embedded
+## Style C — Minimal: skills matrix + project cards
+Each template includes: headline formula, project description formula
+("Question → Data → Method → Result"), and a checklist for what recruiters scan in 30 seconds.
+Copy-paste Markdown included for all three.
+"""
+open("products/pandas-pattern-pack.md", "w").write(PANDAS)
+open("products/excel-power-query-guide.md", "w").write(EXCEL)
+open("products/interview-prep-pack.md", "w").write(INTERVIEW)
+open("products/freelance-starter-kit.md", "w").write(FREELANCE)
+open("products/github-portfolio-templates.md", "w").write(PORTFOLIO)
+print("wave 2 written: pandas-pattern-pack, excel-power-query-guide, interview-prep-pack, freelance-starter-kit, github-portfolio-templates")
