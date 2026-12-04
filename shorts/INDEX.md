@@ -16,6 +16,16 @@ Dec 3, 2026 (first 3 Shorts, published via browser to YouTube):
 - "Your Business Numbers, One Page" — https://youtube.com/shorts/EigM4Sy-Y-s
 - "Monthly Reports You'll Actually Read" — https://youtube.com/shorts/Eo2K7dSPVXw
 
+Dec 4, 2026 (Shorts #4–5; rotation (b) SQL + (e) pandas — next up: (c) cleanup, (f) interview-prep):
+- #4 — "SQL in 30 Seconds" Ep 1 — "Your Sales Report Is LYING — One SQL JOIN Finds the Missing Customers" — 34.8s, 720x1280 — `2026-12-04-sql-left-join/2026-12-04-sql-left-join.mp4` — LEFT JOIN + WHERE o.id IS NULL finds zero-order customers; loop ending "...and that's why your report was lying to you". Post 12:00 PM ET.
+  - Caption: "Your sales report only shows customers who bought something. LEFT JOIN + WHERE orders.id IS NULL finds the ones with zero orders. Which customers are missing from YOUR reports? Follow / subscribe / like @SumThingData for daily data tips — https://linktr.ee/sumthingdata #SQL #DataAnalytics #LearnSQL #DataAnalyst"
+  - Pin comment: "Which customers are missing from YOUR reports — have you ever found a zero-order customer hiding in your data?"
+  - Instagram: QUEUED for Frank's picker click (web picker does not open for automated clicks — verified Dec 3 limit; do not retry). Caption saved here.
+- #5 — "Python in 30 Seconds" Ep 1 (new series) — "Stop Looping Through Rows in Pandas — groupby Does It in ONE Line" — 34.8s, 720x1280 — `2026-12-04-pandas-groupby/2026-12-04-pandas-groupby.mp4` — df.groupby('segment').agg(...) totals every segment in one line; loop ending "...and that's why you should stop looping through rows". Post 6:00 PM ET.
+  - Caption: "If you're writing a for loop over a DataFrame, you're doing it the slow way. df.groupby('segment').agg(...) totals every segment in one line. What's the first pandas trick that made you ditch loops? Follow / subscribe / like @SumThingData for daily data tips — https://linktr.ee/sumthingdata #Python #pandas #DataAnalytics #DataScience #LearnPython"
+  - Pin comment: "What's the first pandas trick that made you ditch loops?"
+  - Instagram: QUEUED for Frank's picker click (same verified limit). Caption saved here.
+
 ## Long-form rotation (weekly, Wednesdays ~4:00 PM ET)
 Do not repeat a topic until the rotation is exhausted.
 - (a) Full walkthrough of an Excel guide product
