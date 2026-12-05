@@ -17,14 +17,19 @@ Dec 3, 2026 (first 3 Shorts, published via browser to YouTube):
 - "Monthly Reports You'll Actually Read" — https://youtube.com/shorts/Eo2K7dSPVXw
 
 Dec 4, 2026 (Shorts #4–5; rotation (b) SQL + (e) pandas — next up: (c) cleanup, (f) interview-prep):
-- #4 — "SQL in 30 Seconds" Ep 1 — "Your Sales Report Is LYING — One SQL JOIN Finds the Missing Customers" — 34.8s, 720x1280 — `2026-12-04-sql-left-join/2026-12-04-sql-left-join.mp4` — LEFT JOIN + WHERE o.id IS NULL finds zero-order customers; loop ending "...and that's why your report was lying to you". Post 12:00 PM ET.
+- #4 — "SQL in 30 Seconds" Ep 1 — "Your Sales Report Is LYING — One SQL JOIN Finds the Missing Customers" — 34.8s, 720x1280 — `2026-12-04-sql-left-join/2026-12-04-sql-left-join.mp4` — LEFT JOIN + WHERE o.id IS NULL finds zero-order customers; loop ending "...and that's why your report was lying to you". Posted 12:00 PM ET Dec 4, 2026 — YouTube: https://www.youtube.com/shorts/nVuAr9sLUWE (public, @SumThingData verified before upload, pin comment posted). TikTok: SKIPPED — no signed-in @SumThingData session in browser; profile shows "Couldn't find this account" while signed out. Needs Frank to sign in to TikTok (retry was already Frank's step for Dec 4).
   - Caption: "Your sales report only shows customers who bought something. LEFT JOIN + WHERE orders.id IS NULL finds the ones with zero orders. Which customers are missing from YOUR reports? Follow / subscribe / like @SumThingData for daily data tips — https://linktr.ee/sumthingdata #SQL #DataAnalytics #LearnSQL #DataAnalyst"
   - Pin comment: "Which customers are missing from YOUR reports — have you ever found a zero-order customer hiding in your data?"
   - Instagram: QUEUED for Frank's picker click (web picker does not open for automated clicks — verified Dec 3 limit; do not retry). Caption saved here.
-- #5 — "Python in 30 Seconds" Ep 1 (new series) — "Stop Looping Through Rows in Pandas — groupby Does It in ONE Line" — 34.8s, 720x1280 — `2026-12-04-pandas-groupby/2026-12-04-pandas-groupby.mp4` — df.groupby('segment').agg(...) totals every segment in one line; loop ending "...and that's why you should stop looping through rows". Post 6:00 PM ET.
+- #5 — "Python in 30 Seconds" Ep 1 (new series) — "Stop Looping Through Rows in Pandas — groupby Does It in ONE Line" — 34.8s, 720x1280 — `2026-12-04-pandas-groupby/2026-12-04-pandas-groupby.mp4` — df.groupby('segment').agg(...) totals every segment in one line; loop ending "...and that's why you should stop looping through rows". Posted 6:00 PM ET Dec 4, 2026 — YouTube: https://www.youtube.com/shorts/hRdFv4Y3CgI (public, @SumThingData verified before upload, pin comment posted). TikTok: SKIPPED — no signed-in @SumThingData session in browser; upload page redirected to login. Needs Frank to sign in to TikTok (same as #4).
   - Caption: "If you're writing a for loop over a DataFrame, you're doing it the slow way. df.groupby('segment').agg(...) totals every segment in one line. What's the first pandas trick that made you ditch loops? Follow / subscribe / like @SumThingData for daily data tips — https://linktr.ee/sumthingdata #Python #pandas #DataAnalytics #DataScience #LearnPython"
   - Pin comment: "What's the first pandas trick that made you ditch loops?"
   - Instagram: QUEUED for Frank's picker click (same verified limit). Caption saved here.
+
+## New channels — launch Shorts (Dec 5, 2026)
+- Coupler & Cockpit (@CouplerAndCockpit) #1 — "This Train Has a PLANE Engine 🚂✈️" — `2026-12-03-coupler-cockpit-01-jet-train.mp4` — posted Dec 5, 2026: https://youtube.com/shorts/Il9jjzSNjbU
+- InkSprocket (@InkSprocket) #1 — "Pip the Sprocket Bot — Ep. 1: The Key That Wouldn't Fit 🔑🤖" — `2026-12-03-inksprocket-01-pip-key.mp4` — posted Dec 5, 2026: https://youtube.com/shorts/BJI-VrpFbzM
+- SumThing Math (@SumThingMath) — created + branded Dec 5, 2026; first Shorts come from the daily-shorts-new-channels job.
 
 ## Long-form rotation (weekly, Wednesdays ~4:00 PM ET)
 Do not repeat a topic until the rotation is exhausted.

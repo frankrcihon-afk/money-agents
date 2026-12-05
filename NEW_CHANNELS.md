@@ -72,6 +72,12 @@ creation). Content: AI-generated planes & trains content, and AI animations.
   creators (MrBeast, Stokes Twins) with a numbers angle.
 - Logo: ~/workspace/imagine_media/sumthingmath-logo.png (orange-red π + plus on purple).
 
+## Launch status — CREATED Dec 5, 2026 (Advanced features verified Enabled by Frank)
+- Coupler & Cockpit — @CouplerAndCockpit — https://www.youtube.com/@CouplerAndCockpit (UCeakZm1KY6fBEpah7fil8Rg); logo + description + links live. Launch Short: "This Train Has a PLANE Engine" https://youtube.com/shorts/Il9jjzSNjbU
+- InkSprocket — @InkSprocket — https://www.youtube.com/@InkSprocket (UCnjKQ3S14f-AOCUv1R9vVCQ); logo + description + links live. Launch Short: Pip Ep. 1 https://youtube.com/shorts/BJI-VrpFbzM
+- SumThing Math — @SumThingMath — https://www.youtube.com/@SumThingMath (UCv7uG-7_WBBa_whcLiFBLFQ); logo + description + links live; no upload yet (daily-shorts-new-channels job produces its first Shorts).
+- Daily automation: `daily-shorts-new-channels` cron (~10:50 AM ET) makes + posts 2 Shorts/channel/day; outreach-peak covers discovery comments for all four channels.
+
 ## Launch checklist (when Frank says the limit reset)
 1. Create both Brand channels on the Google account; set names + handles above.
 2. Logo + banner for each (match the fleet's clean style, distinct colors per channel).
