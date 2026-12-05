@@ -74,6 +74,13 @@ Targets: long-form thumbnail CTR 5%+ and rising; long-form average view duration
 - The intro must end by ~10 seconds; the first real content (formula 1, step 1) starts immediately after the proof shot — no rapid-fire preamble.
 - Pin the question comment on every video ("Which formula saves you the most time?") — comments are engagement and keep viewers on the page.
 
+## Studio recommendations (relayed by Frank Dec 4, 2026 — applied Dec 5, 2026)
+YouTube Studio's own channel-performance analysis for SumThing Data; these are binding on all new videos:
+- SHORTS HOOK IN 0–1 SECONDS: no introductory phrases ("Here's how to…"), no channel greetings. Start on-screen INSIDE Excel or SQL with the problem already visible (Studio's example: "Stop doing this: =VLOOKUP breaks here. Use =XLOOKUP instead"). Frame 1 = the problem, mid-action.
+- BRIDGE CTR INTO LONG-FORM WATCH TIME: our packaging gets clicks — the long-form intro must jump into Formula #1 within the first 5 seconds, showing the completed result first so viewers know what they're staying for.
+- DOUBLE DOWN ON WORKFLOW PAIN POINTS: spreadsheet and SQL efficiency tips clearly outperform general channel announcements. Topic priority = specific daily tasks people struggle with at work; announcement/launch content is the exception, never the staple.
+- LET DATA SETTLE: most metrics take a few days to stabilize across audience segments. Judge a video on a consistent month, not its first 48 hours — no redesigns on early numbers (reinforces the long-form #1 lesson).
+
 ## Outreach comments (Frank, Dec 3, 2026)
 - 3–5 comments/day on recent videos from bigger niche creators (Excel/data/business), handled by the evening engagement sweep.
 - Value only: reference a specific moment, add a real tip or example. NO links, NO self-promo, NO sub-begging — YouTube filters those and they hurt the channel. The channel name + a genuinely expert comment is the whole play: viewers click through on their own.
