@@ -111,3 +111,11 @@ creation). Content: AI-generated planes & trains content, and AI animations.
 3. Channel description + links (linktr.ee/sumthingdata until separate pages exist).
 4. Generate + post the first 2 Shorts per channel on launch day; schedule the rest.
 5. Add both channels to the posting grid, watchdog, and Sunday review.
+
+## SumThing Sports (@SumThingSports) — created Dec 5, 2026 at Frank's request ("about athletes")
+- **Niche:** athletes — the numbers, stories, and money behind the athletes themselves (not game recaps).
+- **Logo:** orange basketball whose seams form a white plus, on deep navy (`~/workspace/imagine_media/sumthingsports-logo.png`).
+- **Pillars:** (1) Athlete money — contracts, endorsements, salary-cap math, "what does X actually take home"; (2) Records & stats — the numbers behind legendary performances, streaks, and milestones; (3) Athlete stories — comebacks, late bloomers, walk-ons, career pivots; (4) Training & body science — the measurable side of performance (VO2 max, sprint times, jump numbers); (5) Draft & rankings math — how picks, trades, and rankings actually get valued.
+- **First 5 Shorts:** 1) "The Contract That Pays Him to NOT Play" (guaranteed-money math) 2) "This Record Has Stood for 60 Years — Here's the Math" 3) "He Was Cut 3 Times. Then He Broke the League." (comeback story) 4) "Your Favorite Athlete's Salary, Per Minute" 5) "The Fastest Human Ever — By the Numbers"
+- **First long-form topics:** "Athlete Money, Explained: Where a $200M Contract Actually Goes" · "The 10 Most Unbreakable Records in Sports, Ranked by Math" · "Walk-Ons and Late Bloomers: 5 Careers That Beat the Odds"
+- **Cadence:** 2 Shorts + 1 long-form per day, same fleet automation; discovery comments in the sports niche + MrBeast/Stokes Twins playful set.
