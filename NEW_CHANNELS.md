@@ -22,10 +22,11 @@ creation). Content: AI-generated planes & trains content, and AI animations.
   5. "Why Planes Board From the Left (Ships Started It)"
 - First long-form: "Plane vs Train: New York to Boston, Door to Door — Which Actually Wins?"
 - Cadence (Frank, Dec 3, 2026; updated Dec 5, 2026): content EVERY DAY — **TWO
-  Shorts per day**, plus long-form TWICE a week per channel. Same posting
-  discipline as the fleet (watchdog-verified). Shorts follow the Studio formulas
-  in VIRAL_PLAYBOOK.md: 0–1s hook with the problem/curiosity on screen in frame 1,
-  no intros or greetings, result/payoff shown first.
+  Shorts + ONE long-form video per day** per channel (Frank raised long-form
+  from twice a week to daily on Dec 5). Automated by the
+  `daily-shorts-new-channels` and `daily-long-form-all-channels` crons.
+  Shorts follow the Studio formulas in VIRAL_PLAYBOOK.md: 0–1s hook with the
+  problem/curiosity on screen in frame 1, no intros or greetings, result first.
 
 ## 2. InkSprocket — animation
 - Handle target: @InkSprocket (fallbacks: @InkSprocketToons, @InkSprocketStudio)
@@ -43,8 +44,9 @@ creation). Content: AI-generated planes & trains content, and AI animations.
   5. Ep. 2 — "Pip Meets a Train With a Secret"
 - First long-form: a 3–5 minute compiled story arc of the first episodes + one new finale.
 - Cadence (Frank, Dec 3, 2026; updated Dec 5, 2026): content EVERY DAY — **TWO
-  Shorts per day**, plus long-form TWICE a week. Same retention rules as the fleet
-  playbook: hook in frame 1 (0–1s, no intros), loop endings, CTA end cards.
+  Shorts + ONE long-form video per day** (long-form raised from twice a week to
+  daily, Dec 5). Same retention rules as the fleet playbook: hook in frame 1
+  (0–1s, no intros), loop endings, CTA end cards.
 
 ## 3. SumThing Math — math (added Dec 5, 2026, name picked by Muse at Frank's request)
 - Handle target: @SumThingMath (fallbacks: @SumThingMathHQ, @GetSumThingMath).
@@ -66,7 +68,7 @@ creation). Content: AI-generated planes & trains content, and AI animations.
   5. "Why 0.999… Is EXACTLY 1 (Not Almost)"
 - First long-form: "10 Mental Math Tricks School Never Taught You" (result-first
   per the Studio rules: trick #1 inside 5 seconds).
-- Cadence: same as the fleet — TWO Shorts daily + long-form twice a week,
+- Cadence: same as the fleet — TWO Shorts + ONE long-form video daily,
   Studio formulas (0–1s hook, problem on screen in frame 1, no intros),
   discovery comments daily in the math niche + playful comments on big
   creators (MrBeast, Stokes Twins) with a numbers angle.
