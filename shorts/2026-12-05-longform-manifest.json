@@ -1,0 +1,47 @@
+{
+  "data-sql-interview": {
+    "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-05-longform-data-sql-interview/2026-12-05-longform-data-sql-interview.mp4",
+    "duration": 129.0,
+    "title": "6 SQL Patterns That ACE Your Next Interview",
+    "channel": "SumThing Data",
+    "handle": "@SumThingData",
+    "question": "Which SQL pattern trips YOU up most in interviews?",
+    "dir": "2026-12-05-longform-data-sql-interview"
+  },
+  "coupler-plane-vs-train": {
+    "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-05-longform-coupler-plane-vs-train/2026-12-05-longform-coupler-plane-vs-train.mp4",
+    "duration": 124.71,
+    "title": "NYC to Boston: Plane vs Train \u2014 Who ACTUALLY Wins?",
+    "channel": "Coupler & Cockpit",
+    "handle": "@CouplerAndCockpit",
+    "question": "Plane or train \u2014 what would YOU pick for NYC to Boston?",
+    "dir": "2026-12-05-longform-coupler-plane-vs-train"
+  },
+  "inksprocket-pip-finale": {
+    "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-05-longform-inksprocket-pip-finale/2026-12-05-longform-inksprocket-pip-finale.mp4",
+    "duration": 149.56,
+    "title": "Pip's Lost Key Led to a SECRET Train",
+    "channel": "InkSprocket",
+    "handle": "@InkSprocket",
+    "question": "What do you think is behind Pip's secret door?",
+    "dir": "2026-12-05-longform-inksprocket-pip-finale"
+  },
+  "math-10-tricks": {
+    "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-05-longform-math-10-tricks/2026-12-05-longform-math-10-tricks.mp4",
+    "duration": 158.4,
+    "title": "10 Mental Math Tricks School NEVER Taught You",
+    "channel": "SumThing Math",
+    "handle": "@SumThingMath",
+    "question": "Which trick are you trying first?",
+    "dir": "2026-12-05-longform-math-10-tricks"
+  },
+  "travel-10-mistakes": {
+    "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-05-longform-travel-10-mistakes/2026-12-05-longform-travel-10-mistakes.mp4",
+    "duration": 145.09,
+    "title": "10 Flight Mistakes That Cost You $100+ EVERY Trip",
+    "channel": "SumThing Travel",
+    "handle": "@SumThingTravel",
+    "question": "Which of these mistakes has cost YOU the most?",
+    "dir": "2026-12-05-longform-travel-10-mistakes"
+  }
+}

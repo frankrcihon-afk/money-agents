@@ -1,0 +1,55 @@
+=== 15:27:08 START specs/2026-12-05-coupler-cockpit-04-round-windows.json
+[2026-12-05-coupler-cockpit-04-round-windows] TTS (7 segments)...
+  segment 0: 2.592s
+  segment 1: 8.560s
+  tts attempt 1 failed rc=1: Error: TTS refused this request and returned no audio. The speech service gives no reason; the usual causes are a language it doesn't support for this voice or 
+  tts attempt 2 failed rc=1: Error: TTS refused this request and returned no audio. The speech service gives no reason; the usual causes are a language it doesn't support for this voice or 
+  tts attempt 3 failed rc=1: Error: TTS refused this request and returned no audio. The speech service gives no reason; the usual causes are a language it doesn't support for this voice or 
+  segment 2: 1.128s
+  tts attempt 1 failed rc=1: Error: TTS backend stopped partway: it sent 32017 bytes of audio and then an error, so the audio is cut off and was not saved. This usually means a later senten
+  tts attempt 2 failed rc=1: Error: TTS refused this request and returned no audio. The speech service gives no reason; the usual causes are a language it doesn't support for this voice or 
+  tts attempt 3 failed rc=1: Error: TTS refused this request and returned no audio. The speech service gives no reason; the usual causes are a language it doesn't support for this voice or 
+  tts attempt 4 failed rc=1: Error: TTS backend stopped partway: it sent 29876 bytes of audio and then an error, so the audio is cut off and was not saved. This usually means a later senten
+  tts attempt 5 failed rc=1: Error: TTS backend stopped partway: it sent 32121 bytes of audio and then an error, so the audio is cut off and was not saved. This usually means a later senten
+  falling back to sentence-by-sentence (2 sentences)
+  segment 3: 8.042s
+  tts attempt 1 failed rc=1: Error: TTS refused this request and returned no audio. The speech service gives no reason; the usual causes are a language it doesn't support for this voice or 
+  tts attempt 2 failed rc=1: Error: TTS refused this request and returned no audio. The speech service gives no reason; the usual causes are a language it doesn't support for this voice or 
+  tts attempt 3 failed rc=1: Error: TTS backend stopped partway: it sent 25703 bytes of audio and then an error, so the audio is cut off and was not saved. This usually means a later senten
+  tts attempt 4 failed rc=1: Error: TTS refused this request and returned no audio. The speech service gives no reason; the usual causes are a language it doesn't support for this voice or 
+  segment 4: 6.720s
+  tts attempt 1 failed rc=1: Error: TTS backend stopped partway: it sent 18932 bytes of audio and then an error, so the audio is cut off and was not saved. This usually means a later senten
+  tts attempt 2 failed rc=1: Error: TTS refused this request and returned no audio. The speech service gives no reason; the usual causes are a language it doesn't support for this voice or 
+  tts attempt 3 failed rc=1: Error: TTS refused this request and returned no audio. The speech service gives no reason; the usual causes are a language it doesn't support for this voice or 
+  segment 5: 5.928s
+  tts attempt 1 failed rc=1: Error: TTS refused this request and returned no audio. The speech service gives no reason; the usual causes are a language it doesn't support for this voice or 
+  tts attempt 2 failed rc=1: Error: TTS backend stopped partway: it sent 15092 bytes of audio and then an error, so the audio is cut off and was not saved. This usually means a later senten
+  segment 6: 5.712s
+[2026-12-05-coupler-cockpit-04-round-windows] total narration: 38.682s
+[2026-12-05-coupler-cockpit-04-round-windows] cards...
+codec_name=h264
+codec_type=video
+width=720
+height=1280
+codec_name=aac
+codec_type=audio
+duration=38.682000
+size=725642
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/projects/money-agents/shorts/build_short.py", line 272, in <module>
+    main()
+  File "/home/hatch/workspace/projects/money-agents/shorts/build_short.py", line 256, in main
+    assert 20.0 <= dur <= 35.0, f"DURATION OUT OF RANGE: {dur:.2f}s"
+           ^^^^^^^^^^^^^^^^^^^
+AssertionError: DURATION OUT OF RANGE: 38.68s
+=== FAILED specs/2026-12-05-coupler-cockpit-04-round-windows.json (see log)
+=== 15:35:59 START specs/2026-12-05-coupler-cockpit-05-mallard-126.json
+[2026-12-05-coupler-cockpit-05-mallard-126] TTS (7 segments)...
+  segment 0: 5.112s
+  segment 1: 5.208s
+  segment 2: 1.128s
+  tts attempt 1 failed rc=1: Error: TTS refused this request and returned no audio. The speech service gives no reason; the usual causes are a language it doesn't support for this voice or 
+  segment 3: 7.608s
+  tts attempt 1 failed rc=1: Error: TTS backend stopped partway: it sent 9875 bytes of audio and then an error, so the audio is cut off and was not saved. This usually means a later sentenc
+  tts attempt 2 failed rc=1: Error: TTS backend stopped partway: it sent 10292 bytes of audio and then an error, so the audio is cut off and was not saved. This usually means a later senten
