@@ -1,0 +1,7 @@
+file 'seg00_hook.mp4'
+file 'seg01_clip.mp4'
+file 'seg02_interrupt.mp4'
+file 'seg03_formula.mp4'
+file 'seg04_clip.mp4'
+file 'seg05_loop.mp4'
+file 'seg06_end.mp4'

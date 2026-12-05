@@ -1,0 +1,1 @@
+The duplicate-rows question comes up in almost every data analyst interview. GROUP BY the columns, HAVING COUNT(*) > 1 — every duplicate, one query. Which interview question tripped you up? Follow / subscribe / like @SumThingData for daily data tips — https://linktr.ee/sumthingdata #SQL #DataAnalyst #InterviewPrep #DataAnalytics #LearnSQL

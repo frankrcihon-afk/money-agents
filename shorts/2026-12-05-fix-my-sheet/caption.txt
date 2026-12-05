@@ -1,0 +1,1 @@
+Same customer, three spellings. TRIM kills the extra spaces, PROPER fixes the capitals, then Data → Remove Duplicates. Three clicks and your totals finally add up. What's the messiest spreadsheet you've ever had to fix? Follow / subscribe / like @SumThingData for daily data tips — https://linktr.ee/sumthingdata #Excel #DataAnalytics #Spreadsheet #DataCleaning #LearnExcel
