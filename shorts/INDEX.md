@@ -30,6 +30,7 @@ Dec 4, 2026 (Shorts #4–5; rotation (b) SQL + (e) pandas — next up: (c) clean
 - Coupler & Cockpit (@CouplerAndCockpit) #1 — "This Train Has a PLANE Engine 🚂✈️" — `2026-12-03-coupler-cockpit-01-jet-train.mp4` — posted Dec 5, 2026: https://youtube.com/shorts/Il9jjzSNjbU
 - InkSprocket (@InkSprocket) #1 — "Pip the Sprocket Bot — Ep. 1: The Key That Wouldn't Fit 🔑🤖" — `2026-12-03-inksprocket-01-pip-key.mp4` — posted Dec 5, 2026: https://youtube.com/shorts/BJI-VrpFbzM
 - SumThing Math (@SumThingMath) — created + branded Dec 5, 2026; first Shorts come from the daily-shorts-new-channels job.
+- Coupler & Cockpit (@CouplerAndCockpit) #2 — "Where Do Airplane Seats GO TO DIE? 💺✈️" — 32.2s, 720x1280 — `2026-12-05-coupler-cockpit-02-old-seats/2026-12-05-coupler-cockpit-02-old-seats.mp4` — Frank-requested topic; retention build (0-1s hook card, pattern interrupt, loop ending). Posted Dec 5, 2026: https://www.youtube.com/shorts/DdIeYlrTWx0 — question comment posted; PIN blocked: YouTube wants a phone-number verification for pinning (Frank-only step, pending his call).
 
 ## Long-form rotation (weekly, Wednesdays ~4:00 PM ET)
 Do not repeat a topic until the rotation is exhausted.

@@ -1,0 +1,8 @@
+file 'narration-00.mp3'
+file 'narration-01.mp3'
+file 'narration-02.mp3'
+file 'narration-03.mp3'
+file 'narration-04.mp3'
+file 'narration-05a.mp3'
+file 'narration-05b.mp3'
+file 'narration-06.mp3'
