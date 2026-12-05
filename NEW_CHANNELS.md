@@ -21,8 +21,11 @@ creation). Content: AI-generated planes & trains content, and AI animations.
   4. "A Train Runs THROUGH This Airport" (Gisborne, NZ)
   5. "Why Planes Board From the Left (Ships Started It)"
 - First long-form: "Plane vs Train: New York to Boston, Door to Door — Which Actually Wins?"
-- Cadence (Frank, Dec 3, 2026): content EVERY DAY — daily Shorts, plus long-form
-  TWICE a week per channel. Same posting discipline as the fleet (watchdog-verified).
+- Cadence (Frank, Dec 3, 2026; updated Dec 5, 2026): content EVERY DAY — **TWO
+  Shorts per day**, plus long-form TWICE a week per channel. Same posting
+  discipline as the fleet (watchdog-verified). Shorts follow the Studio formulas
+  in VIRAL_PLAYBOOK.md: 0–1s hook with the problem/curiosity on screen in frame 1,
+  no intros or greetings, result/payoff shown first.
 
 ## 2. InkSprocket — animation
 - Handle target: @InkSprocket (fallbacks: @InkSprocketToons, @InkSprocketStudio)
@@ -39,9 +42,9 @@ creation). Content: AI-generated planes & trains content, and AI animations.
   4. "The Moon Forgot to Set Its Alarm"
   5. Ep. 2 — "Pip Meets a Train With a Secret"
 - First long-form: a 3–5 minute compiled story arc of the first episodes + one new finale.
-- Cadence (Frank, Dec 3, 2026): content EVERY DAY — daily Shorts, plus long-form
-  TWICE a week. Same retention rules as the fleet playbook: hook in frame 1, loop
-  endings, CTA end cards.
+- Cadence (Frank, Dec 3, 2026; updated Dec 5, 2026): content EVERY DAY — **TWO
+  Shorts per day**, plus long-form TWICE a week. Same retention rules as the fleet
+  playbook: hook in frame 1 (0–1s, no intros), loop endings, CTA end cards.
 
 ## Launch checklist (when Frank says the limit reset)
 1. Create both Brand channels on the Google account; set names + handles above.
