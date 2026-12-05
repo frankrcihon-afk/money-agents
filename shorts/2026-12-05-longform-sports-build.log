@@ -1,0 +1,42 @@
+=== relaunch 1 18:23:53 ===
+[mp3 @ 0x5cc7cc24b480] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 203551488 >= 203212800
+[mp3 @ 0x5cc7cc24b480] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 203551488 >= 203551488
+[mp3 @ 0x5cc7cc24b480] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 513451008 >= 513112320
+[mp3 @ 0x5cc7cc24b480] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 513451008 >= 513451008
+[mp3 @ 0x5cc7cc24b480] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 721744128 >= 721405440
+[mp3 @ 0x5cc7cc24b480] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 721744128 >= 721744128
+[mp3 @ 0x5cc7cc24b480] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1068560640 >= 1067996160
+[mp3 @ 0x5cc7cc24b480] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1068560640 >= 1068334848
+[mp3 @ 0x5cc7cc24b480] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1367735040 >= 1367170560
+[mp3 @ 0x5cc7cc24b480] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1367735040 >= 1367509248
+[mp3 @ 0x5cc7cc24b480] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1645910784 >= 1645459200
+[mp3 @ 0x5cc7cc24b480] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1645910784 >= 1645797888
+[mp3 @ 0x5cc7cc24b480] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 2003791104 >= 2003339520
+[mp3 @ 0x5cc7cc24b480] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 2003791104 >= 2003678208
+[mp3 @ 0x5cc7cc24b480] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 2179457280 >= 2178892800
+[mp3 @ 0x5cc7cc24b480] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 2179457280 >= 2179231488
+=== SumThing Sports: /home/hatch/workspace/projects/money-agents/shorts/2026-12-05-longform-sports-athlete-money/2026-12-05-longform-sports-athlete-money.mp4 ===
+codec_name=h264
+codec_type=video
+width=1280
+height=720
+codec_name=aac
+codec_type=audio
+duration=162.916667
+size=2912383
+
+thumb A /home/hatch/workspace/projects/money-agents/shorts/2026-12-05-longform-sports-athlete-money/thumbs/thumb-A.png
+thumb B /home/hatch/workspace/projects/money-agents/shorts/2026-12-05-longform-sports-athlete-money/thumbs/thumb-B.png
+thumb C /home/hatch/workspace/projects/money-agents/shorts/2026-12-05-longform-sports-athlete-money/thumbs/thumb-C.png
+thumb D /home/hatch/workspace/projects/money-agents/shorts/2026-12-05-longform-sports-athlete-money/thumbs/thumb-D.png
+{
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-05-longform-sports-athlete-money/2026-12-05-longform-sports-athlete-money.mp4",
+  "duration": 162.88,
+  "title": "Where a $200M Contract ACTUALLY Goes",
+  "channel": "SumThing Sports",
+  "handle": "@SumThingSports",
+  "question": "Which athlete's contract blows your mind most \u2014 Bonilla's or Ohtani's?",
+  "dir": "2026-12-05-longform-sports-athlete-money"
+}
+SPORTS DONE 18:27:49
+wrapper finished 18:27:49

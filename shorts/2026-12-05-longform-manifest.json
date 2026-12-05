@@ -43,5 +43,14 @@
     "handle": "@SumThingTravel",
     "question": "Which of these mistakes has cost YOU the most?",
     "dir": "2026-12-05-longform-travel-10-mistakes"
+  },
+  "sports-athlete-money": {
+    "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-05-longform-sports-athlete-money/2026-12-05-longform-sports-athlete-money.mp4",
+    "duration": 162.88,
+    "title": "Where a $200M Contract ACTUALLY Goes",
+    "channel": "SumThing Sports",
+    "handle": "@SumThingSports",
+    "question": "Which athlete's contract blows your mind most \u2014 Bonilla's or Ohtani's?",
+    "dir": "2026-12-05-longform-sports-athlete-money"
   }
 }
