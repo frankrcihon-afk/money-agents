@@ -75,7 +75,7 @@ creation). Content: AI-generated planes & trains content, and AI animations.
 - Logo: ~/workspace/imagine_media/sumthingmath-logo.png (orange-red π + plus on purple).
 
 ## 4. GateGlobe — travel (added Dec 5, 2026, name picked by Muse)
-- Handle target: @GateGlobe (fallbacks: @GateGlobeTravel, @TheGateGlobe).
+- Handle: **@GateGlobeTravel** — LIVE Dec 5, 2026: https://www.youtube.com/@GateGlobeTravel (UCAUOgpH0dIdn-95sJHVsyJA). @GateGlobe itself was taken at creation, so the first fallback was used. Logo + description + links live; first videos via the daily automation.
   Name search-checked Dec 5, 2026: no existing channel with this exact name
   surfaced (Layover Lab and RoamReady were rejected — both already in use).
 - Idea: travel smarter — flight hacks, layover guides, airport secrets, and
@@ -102,6 +102,7 @@ creation). Content: AI-generated planes & trains content, and AI animations.
 - Coupler & Cockpit — @CouplerAndCockpit — https://www.youtube.com/@CouplerAndCockpit (UCeakZm1KY6fBEpah7fil8Rg); logo + description + links live. Launch Short: "This Train Has a PLANE Engine" https://youtube.com/shorts/Il9jjzSNjbU
 - InkSprocket — @InkSprocket — https://www.youtube.com/@InkSprocket (UCnjKQ3S14f-AOCUv1R9vVCQ); logo + description + links live. Launch Short: Pip Ep. 1 https://youtube.com/shorts/BJI-VrpFbzM
 - SumThing Math — @SumThingMath — https://www.youtube.com/@SumThingMath (UCv7uG-7_WBBa_whcLiFBLFQ); logo + description + links live; no upload yet (daily-shorts-new-channels job produces its first Shorts).
+- GateGlobe — @GateGlobeTravel — https://www.youtube.com/@GateGlobeTravel (UCAUOgpH0dIdn-95sJHVsyJA); logo + description (incl. flight-agent link) + links live; first videos via the daily automation.
 - Daily automation: `daily-shorts-new-channels` cron (~10:50 AM ET) makes + posts 2 Shorts/channel/day; outreach-peak covers discovery comments for all four channels.
 
 ## Launch checklist (when Frank says the limit reset)
