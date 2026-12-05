@@ -35,6 +35,7 @@ Dec 5, 2026 (Shorts #6–7; rotation (c) cleanup + (f) interview-prep — next u
   - Caption: "The duplicate-rows question comes up in almost every data analyst interview. GROUP BY the columns, HAVING COUNT(*) > 1 — every duplicate, one query. Which interview question tripped you up? Follow / subscribe / like @SumThingData for daily data tips — https://linktr.ee/sumthingdata #SQL #DataAnalyst #InterviewPrep #DataAnalytics #LearnSQL"
   - Pin comment: "Which interview question tripped you up — and how did you answer it?" — posted + pinned as @SumThingData.
   - Instagram: QUEUED for Frank's picker click (same verified limit). Caption saved here.
+- Scheduled 15:31 ET occurrence of the `daily-short` job (this run): found the day's two-short quota already filled — NO new Shorts produced (volume rule: two/day; next rotation slots (d)/(g) stay for Dec 6). Both URLs re-verified live at 15:33 ET; TikTok/Instagram items unchanged (Frank-only).
 
 ## New channels — launch Shorts (Dec 5, 2026)
 - Coupler & Cockpit (@CouplerAndCockpit) #1 — "This Train Has a PLANE Engine 🚂✈️" — `2026-12-03-coupler-cockpit-01-jet-train.mp4` — posted Dec 5, 2026: https://youtube.com/shorts/Il9jjzSNjbU
