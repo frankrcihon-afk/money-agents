@@ -82,6 +82,11 @@ YouTube Studio's own channel-performance analysis for SumThing Data; these are b
 - LET DATA SETTLE: most metrics take a few days to stabilize across audience segments. Judge a video on a consistent month, not its first 48 hours — no redesigns on early numbers (reinforces the long-form #1 lesson).
 
 ## Outreach comments (Frank, Dec 3, 2026)
+- ALL CHANNELS (Frank, Dec 5, 2026): discovery comments run daily from EVERY channel in the fleet, not just SumThing Data. Each channel comments in its OWN niche, signed in as that channel — VERIFY the active channel before every comment (three channels on one account now; a comment posted as the wrong channel gets deleted and reposted):
+  - SumThing Data → Excel/data/business creators (value) + mega creators (silly), per the rules below.
+  - Coupler & Cockpit → aviation and train/rail creators: useful, specific-moment comments on recent plane/train videos (facts, corrections offered kindly, genuine questions). A couple of playful ones on big aviation/transport videos are fine.
+  - InkSprocket → animation/art/storytelling creators: specific-moment comments on craft (timing, expressions, sound), playful ones on big animation channels.
+  Same hard rules on every channel: NO links, NO self-promo, NO sub-begging, never twice on the same video, log every comment (channel + video + date + type) in INDEX.md.
 - 3–5 comments/day on recent videos from bigger niche creators (Excel/data/business), handled by the evening engagement sweep.
 - Value only: reference a specific moment, add a real tip or example. NO links, NO self-promo, NO sub-begging — YouTube filters those and they hurt the channel. The channel name + a genuinely expert comment is the whole play: viewers click through on their own.
 - Silly comments (Frank, Dec 3, 2026): plus 2–3/day on other big creators (any topic) — mega channels included (Frank named MrBeast and Stokes Twins) — short, genuinely funny, tied to a specific moment in the video, ideally with a playful numbers/data angle. Same no-promo rules; total outreach under ~8/day. Honest expectation: mega-channel comment sections move too fast for a small channel to surface often — treat those as lottery tickets; the niche value comments are where discovery actually converts.
