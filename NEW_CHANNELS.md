@@ -74,6 +74,30 @@ creation). Content: AI-generated planes & trains content, and AI animations.
   creators (MrBeast, Stokes Twins) with a numbers angle.
 - Logo: ~/workspace/imagine_media/sumthingmath-logo.png (orange-red π + plus on purple).
 
+## 4. GateGlobe — travel (added Dec 5, 2026, name picked by Muse)
+- Handle target: @GateGlobe (fallbacks: @GateGlobeTravel, @TheGateGlobe).
+  Name search-checked Dec 5, 2026: no existing channel with this exact name
+  surfaced (Layover Lab and RoamReady were rejected — both already in use).
+- Idea: travel smarter — flight hacks, layover guides, airport secrets, and
+  60-second destination highlights. Ties into Frank's flight-agent site.
+- Content pillars:
+  1. Flight hacks & booking mistakes (cheapest day myths, error fares, seat picks)
+  2. Layover & airport guides (what to do in 4 hours at a hub, lounge basics)
+  3. 60-second destination highlights (one city, the 3 things that matter)
+  4. Packing & travel-gear systems (carry-on only, the 5-4-3-2-1 rule)
+- First 5 Shorts:
+  1. "The Cheapest Day to Book a Flight Is NOT Tuesday"
+  2. "Window or Aisle? The Seat Math Nobody Does"
+  3. "4 Hours in Denver Airport — Do THIS, Not That"
+  4. "Pack 7 Days in a Carry-On (The 5-4-3-2-1 Rule)"
+  5. "This Airport Has a FOREST Inside It" (Singapore Changi)
+- First long-form: "10 Flight Booking Mistakes That Cost You $100+ Every Trip"
+  (result-first per the Studio rules).
+- Cadence: same as the fleet — TWO Shorts + ONE long-form video daily,
+  Studio formulas, discovery comments daily in the travel niche + playful
+  comments on big creators (MrBeast, Stokes Twins) with a travel angle.
+- Logo: ~/workspace/imagine_media/gateglobe-logo.png (teal globe, plane, orange arc).
+
 ## Launch status — CREATED Dec 5, 2026 (Advanced features verified Enabled by Frank)
 - Coupler & Cockpit — @CouplerAndCockpit — https://www.youtube.com/@CouplerAndCockpit (UCeakZm1KY6fBEpah7fil8Rg); logo + description + links live. Launch Short: "This Train Has a PLANE Engine" https://youtube.com/shorts/Il9jjzSNjbU
 - InkSprocket — @InkSprocket — https://www.youtube.com/@InkSprocket (UCnjKQ3S14f-AOCUv1R9vVCQ); logo + description + links live. Launch Short: Pip Ep. 1 https://youtube.com/shorts/BJI-VrpFbzM
