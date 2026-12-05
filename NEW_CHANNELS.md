@@ -75,7 +75,7 @@ creation). Content: AI-generated planes & trains content, and AI animations.
 - Logo: ~/workspace/imagine_media/sumthingmath-logo.png (orange-red π + plus on purple).
 
 ## 4. SumThing Travel — travel (added Dec 5, 2026, name picked by Muse)
-- Handle: **@SumThingTravel** — LIVE Dec 5, 2026: https://www.youtube.com/@SumThingTravel (UCAUOgpH0dIdn-95sJHVsyJA). @SumThing Travel itself was taken at creation, so the first fallback was used. Logo + description + links live; first videos via the daily automation.
+- Handle: **@SumThingTravel** — LIVE Dec 5, 2026: https://www.youtube.com/@SumThingTravel (UCAUOgpH0dIdn-95sJHVsyJA). Created as GateGlobe (@GateGlobeTravel, since @GateGlobe was taken), then renamed to SumThing Travel the same day at Frank's request; @SumThingTravel was available. Logo + description + links live; first videos via the daily automation.
   Name search-checked Dec 5, 2026: no existing channel with this exact name
   surfaced (Layover Lab and RoamReady were rejected — both already in use).
 - Idea: travel smarter — flight hacks, layover guides, airport secrets, and
