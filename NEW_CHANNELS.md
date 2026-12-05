@@ -46,6 +46,32 @@ creation). Content: AI-generated planes & trains content, and AI animations.
   Shorts per day**, plus long-form TWICE a week. Same retention rules as the fleet
   playbook: hook in frame 1 (0–1s, no intros), loop endings, CTA end cards.
 
+## 3. SumThing Math — math (added Dec 5, 2026, name picked by Muse at Frank's request)
+- Handle target: @SumThingMath (fallbacks: @SumThingMathHQ, @GetSumThingMath).
+  Name search-checked Dec 5, 2026: no existing channel with this exact name
+  surfaced (Number Nook and Pi Society were rejected — both already exist).
+  Sister channel to SumThing Data; purple/orange brand vs the flagship's navy/green.
+- Idea: math that feels like a magic trick — mental-math shortcuts, puzzles
+  everyone gets wrong, and the math hiding in everyday life and money.
+- Content pillars:
+  1. Mental-math tricks (multiply by 11, squaring numbers ending in 5, fast percentages)
+  2. "Everyone gets this wrong" puzzles (order of operations, probability traps)
+  3. Math in real life (tips, discounts, loans, sports stats)
+  4. Beautiful patterns (pi, Fibonacci, infinity) in 30 seconds
+- First 5 Shorts:
+  1. "Multiply ANY 2-Digit Number by 11 in 3 Seconds"
+  2. "99% Get This Wrong: 6 ÷ 2(1 + 2)"
+  3. "Square Any Number Ending in 5 — Instantly"
+  4. "The 15% Tip Trick Restaurants Don't Teach You"
+  5. "Why 0.999… Is EXACTLY 1 (Not Almost)"
+- First long-form: "10 Mental Math Tricks School Never Taught You" (result-first
+  per the Studio rules: trick #1 inside 5 seconds).
+- Cadence: same as the fleet — TWO Shorts daily + long-form twice a week,
+  Studio formulas (0–1s hook, problem on screen in frame 1, no intros),
+  discovery comments daily in the math niche + playful comments on big
+  creators (MrBeast, Stokes Twins) with a numbers angle.
+- Logo: ~/workspace/imagine_media/sumthingmath-logo.png (orange-red π + plus on purple).
+
 ## Launch checklist (when Frank says the limit reset)
 1. Create both Brand channels on the Google account; set names + handles above.
 2. Logo + banner for each (match the fleet's clean style, distinct colors per channel).
