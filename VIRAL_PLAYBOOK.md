@@ -41,6 +41,11 @@ Every reel/short, no exceptions: end card on screen reading "Follow @SumThingDat
 ## Punchy titles (Frank, Dec 3, 2026)
 Every title — Shorts and long-form — earns the click: curiosity gap + concrete payoff, a number when honest, the payoff word in CAPS, no clickbait the video doesn't deliver. Shorts: keep it tight. Long-form: under ~60 characters. Examples of the house style: "You're Wasting HOURS in Excel — Use These 3 Formulas Instead", "Your ENTIRE Business on ONE Page (Do This)".
 
+## Fleet cadence (Frank, Dec 5, 2026 — REPLACES the 2-Shorts daily batch)
+- **Shorts:** the old "2 Shorts + 1 long-form per channel per day" batch is RETIRED. Instead, ONE Short is posted on EACH of the six channels every 3 hours, run by the `shorts-every-3-hours` job — subject to YouTube's upload limits ("if it allows it," per Frank). The unverified channels (Coupler & Cockpit, InkSprocket, SumThing Math) will cap out sooner; a capped channel is skipped that round, never forced or retried until its limit resets.
+- **Long-form:** unchanged — ONE long-form per channel per day via the `daily-long-form-all-channels` job, with mandatory Test & compare on every long-form at post time (see the thumbnail section below).
+- The two old daily Shorts jobs (`daily-short`, `daily-shorts-new-channels`) were removed Dec 5, 2026.
+
 ## Long-form (DAILY per channel — Frank, Dec 5, 2026)
 One 2–5 minute landscape video per channel per day (automated by the daily-long-form-all-channels job; the old Wed/Sat weekly jobs are retired). Per the Studio rules: completed result on screen first, item #1 within the first 5 seconds, no intro/logo sting, open loop, recap payoff, same CTA rule as shorts. Long-form builds watch hours toward full Partner Program eligibility while shorts build reach. Each channel draws topics from its own rotation/plan (INDEX.md for SumThing Data, NEW_CHANNELS.md for the others) and never repeats until the rotation is exhausted.
 
