@@ -1,0 +1,98 @@
+{
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "caption": "Excel swears February 29, 1900 was a real day. It never existed — 1900 was NOT a leap year. The bug came from Lotus 1-2-3, Microsoft copied it on purpose for compatibility, and fixing it now would break millions of spreadsheets. Did YOU know Excel had a fake day? Follow / subscribe / like @SumThingData for daily data tips — https://linktr.ee/sumthingdata #Excel #MicrosoftExcel #DataAnalytics #Spreadsheet",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "pin_comment": "Did you know Excel had a fake day hiding in it — or is this news to you?",
+ "segments": [
+  {
+   "callout": [
+    "FEB 29, 1900",
+    "NEVER EXISTED"
+   ],
+   "clip": "coverr-close-up-of-a-man-typing-on-the-keyboard-4926.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "kicker": "SUMTHING DATA",
+   "narration": "Excel thinks February twenty-ninth, nineteen hundred, was a real day. It wasn't."
+  },
+  {
+   "callout": [
+    "TYPE 60",
+    "GET FEB 29"
+   ],
+   "clip": "coverr-a-busy-worker-working-on-a-modern-laptop-2893.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "narration": "Type sixty into a cell, format it as a date, and there it is."
+  },
+  {
+   "callout": [
+    "1900 WAS",
+    "NOT A LEAP YEAR"
+   ],
+   "clip": "coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "narration": "But nineteen hundred was no leap year. February had twenty-eight days."
+  },
+  {
+   "callout": [
+    "INHERITED FROM",
+    "LOTUS 1-2-3"
+   ],
+   "clip": "coverr-focused-worker-working-on-a-laptop-6221.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "kicker": "WAIT, WHAT?",
+   "narration": "Not Microsoft's bug. Excel inherited it from Lotus 1-2-3, king of eighties spreadsheets."
+  },
+  {
+   "callout": [
+    "COPIED",
+    "ON PURPOSE"
+   ],
+   "clip": "coverr-a-young-man-showing-results-in-a-meeting-726.mp4",
+   "clip_start": 3,
+   "crop": "center",
+   "narration": "Microsoft copied it on purpose, so Lotus files opened with identical dates."
+  },
+  {
+   "callout": [
+    "TOO RISKY",
+    "TO FIX"
+   ],
+   "clip": "coverr-a-man-working-on-a-laptop-at-the-office-9085.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "narration": "Fixing it would shift dates in millions of spreadsheets, so Microsoft leaves it. Forever."
+  },
+  {
+   "callout": [
+    "FEB 29, 1900",
+    "STILL IN EXCEL"
+   ],
+   "clip": "coverr-close-up-of-a-man-typing-on-the-keyboard-4926.mp4",
+   "clip_start": 8,
+   "crop": "center",
+   "narration": "So yes, your Excel still swears February twenty-ninth, nineteen hundred, was a real day."
+  }
+ ],
+ "slug": "2026-12-05-sumthing-data-broll-fun",
+ "tagline": "daily data tips",
+ "title": "Excel Thinks 1900 Was a Leap Year — On Purpose"
+}

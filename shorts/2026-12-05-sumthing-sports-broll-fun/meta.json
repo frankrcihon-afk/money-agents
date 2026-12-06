@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-05-sumthing-sports-broll-fun",
+  "title": "He Won the Marathon\u2026 by Taking a CAR",
+  "channel": "SumThing Sports",
+  "handle": "@SumThingSports",
+  "duration": 29.125,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-05-sumthing-sports-broll-fun/2026-12-05-sumthing-sports-broll-fun.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "St. Louis, 1904: Fred Lorz 'won' the Olympic marathon after riding 11 miles in his manager's car. He broke the tape first, got hailed as champion \u2014 then spectators who saw the ride exposed him, and the gold went to Thomas Hicks. Biggest cheat in sports history? Follow / subscribe / like @SumThingSports for daily athlete stories \u2014 https://linktr.ee/sumthingdata #Olympics #Marathon #SportsHistory #1904",
+  "pin_comment": "Biggest cheat in sports history \u2014 Lorz and his 11-mile car ride, or can you top it?",
+  "format": "broll-v2",
+  "segment_durations": [
+    3.111,
+    4.363,
+    3.945,
+    4.154,
+    4.919,
+    4.676,
+    3.91
+  ],
+  "clips": [
+    {
+      "file": "commons-marathon-1950.ogv",
+      "source": "commons-marathon-1950.ogv"
+    },
+    {
+      "file": "commons-marathon-1950.ogv",
+      "source": "commons-marathon-1950.ogv"
+    },
+    {
+      "file": "coverr-jogger-resting-after-a-run.mp4",
+      "source": "coverr-jogger-resting-after-a-run.mp4"
+    },
+    {
+      "file": "coverr-vintage-car-on-the-street-5900.mp4",
+      "source": "coverr-vintage-car-on-the-street-5900.mp4"
+    },
+    {
+      "file": "commons-marathon-1950.ogv",
+      "source": "commons-marathon-1950.ogv"
+    },
+    {
+      "file": "coverr-cheering-soccer-fans-5833.mp4",
+      "source": "coverr-cheering-soccer-fans-5833.mp4"
+    },
+    {
+      "file": "coverr-athletics-field-7207.mp4",
+      "source": "coverr-athletics-field-7207.mp4"
+    }
+  ]
+}

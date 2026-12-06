@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-05-sumthing-data-broll-fun",
+  "title": "Excel Thinks 1900 Was a Leap Year \u2014 On Purpose",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "duration": 33.008,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-05-sumthing-data-broll-fun/2026-12-05-sumthing-data-broll-fun.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "Excel swears February 29, 1900 was a real day. It never existed \u2014 1900 was NOT a leap year. The bug came from Lotus 1-2-3, Microsoft copied it on purpose for compatibility, and fixing it now would break millions of spreadsheets. Did YOU know Excel had a fake day? Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata #Excel #MicrosoftExcel #DataAnalytics #Spreadsheet",
+  "pin_comment": "Did you know Excel had a fake day hiding in it \u2014 or is this news to you?",
+  "format": "broll-v2",
+  "segment_durations": [
+    4.884,
+    3.876,
+    4.084,
+    5.406,
+    4.676,
+    5.197,
+    4.884
+  ],
+  "clips": [
+    {
+      "file": "coverr-close-up-of-a-man-typing-on-the-keyboard-4926.mp4",
+      "source": "coverr-close-up-of-a-man-typing-on-the-keyboard-4926.mp4"
+    },
+    {
+      "file": "coverr-a-busy-worker-working-on-a-modern-laptop-2893.mp4",
+      "source": "coverr-a-busy-worker-working-on-a-modern-laptop-2893.mp4"
+    },
+    {
+      "file": "coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981.mp4",
+      "source": "coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981.mp4"
+    },
+    {
+      "file": "coverr-focused-worker-working-on-a-laptop-6221.mp4",
+      "source": "coverr-focused-worker-working-on-a-laptop-6221.mp4"
+    },
+    {
+      "file": "coverr-a-young-man-showing-results-in-a-meeting-726.mp4",
+      "source": "coverr-a-young-man-showing-results-in-a-meeting-726.mp4"
+    },
+    {
+      "file": "coverr-a-man-working-on-a-laptop-at-the-office-9085.mp4",
+      "source": "coverr-a-man-working-on-a-laptop-at-the-office-9085.mp4"
+    },
+    {
+      "file": "coverr-close-up-of-a-man-typing-on-the-keyboard-4926.mp4",
+      "source": "coverr-close-up-of-a-man-typing-on-the-keyboard-4926.mp4"
+    }
+  ]
+}
