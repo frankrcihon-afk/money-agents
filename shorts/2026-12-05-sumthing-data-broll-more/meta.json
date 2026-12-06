@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-05-sumthing-data-broll-more",
+  "title": "Scientists Renamed 27 Genes Because of EXCEL",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "duration": 34.833,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-05-sumthing-data-broll-more/2026-12-05-sumthing-data-broll-more.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "Type SEPT2 into Excel and it becomes September 2. MARCH1 becomes March 1. A 2016 scan of 35,175 published Excel files found gene-name errors in about 1 in 5 papers \u2014 so in 2020 the gene committee renamed 27 genes instead of fighting the spreadsheet. SEPT1 is now SEPTIN1. Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata #Excel #DataAnalytics #Science #Spreadsheet",
+  "pin_comment": "Excel vs. the human genome \u2014 what's the wildest autocorrect fail you've ever seen in a spreadsheet?",
+  "format": "broll-v2",
+  "segment_durations": [
+    4.78,
+    5.406,
+    4.258,
+    5.337,
+    4.293,
+    6.38,
+    4.363
+  ],
+  "clips": [
+    {
+      "file": "coverr-typing-on-a-laptop-keyboard-8013.mp4",
+      "source": "coverr-typing-on-a-laptop-keyboard-8013.mp4"
+    },
+    {
+      "file": "coverr-male-hands-typing-7847.mp4",
+      "source": "coverr-male-hands-typing-7847.mp4"
+    },
+    {
+      "file": "coverr-student-typing-on-her-laptop-8175.mp4",
+      "source": "coverr-student-typing-on-her-laptop-8175.mp4"
+    },
+    {
+      "file": "coverr-science-experiment-6978.mp4",
+      "source": "coverr-science-experiment-6978.mp4"
+    },
+    {
+      "file": "coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981.mp4",
+      "source": "coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981.mp4"
+    },
+    {
+      "file": "coverr-a-busy-worker-working-on-a-modern-laptop-2893.mp4",
+      "source": "coverr-a-busy-worker-working-on-a-modern-laptop-2893.mp4"
+    },
+    {
+      "file": "coverr-typing-on-a-laptop-keyboard-8013.mp4",
+      "source": "coverr-typing-on-a-laptop-keyboard-8013.mp4"
+    }
+  ]
+}
