@@ -1,0 +1,257 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "duration_range": [
+  120,
+  300
+ ],
+ "longform": true,
+ "endcard_line": "New videos every day.",
+ "channel": "SumThing Sports",
+ "handle": "@SumThingSports",
+ "tagline": "daily athlete stories",
+ "bg": [
+  10,
+  26,
+  54
+ ],
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "slug": "2026-12-06-longform-sports-unbreakable-records-broll",
+ "title": "10 Records That Will NEVER Be Broken",
+ "caption": "The 10 most unbreakable records in sports, ranked by the math: Petty's 200 wins, Nicklaus's 18 majors, Ripken's 2,632 straight games, Bolt's 9.58, Russell's 11 rings, Rice's 22,895 yards, Phelps's 28 Olympic medals, Cy Young's 511 wins, Wilt's 100 points — and Gretzky's 2,857 points. Follow / subscribe / like @SumThingSports for daily athlete stories — https://linktr.ee/sumthingdata #Sports #Records #NBA #NFL #Olympics",
+ "pin_comment": "Which of the 10 falls first — or are they ALL untouchable forever?",
+ "segments": [
+  {
+   "narration": "Some records get chased for decades. These ten barely get chased at all — they get admired from a safe distance. We ranked the ten most unbreakable records in sports by the numbers, and the lead at number one is so ridiculous it sounds invented. It isn't.",
+   "callout": [
+    "10 Records",
+    "Never Falling"
+   ],
+   "kicker": "THE COUNTDOWN",
+   "caption_text": "Ten records ranked by the math. #1 sounds invented.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-cheering-soccer-fans-5833/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-soccer-match-with-a-view-4337/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-athletics-field-7207/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Number ten: Richard Petty won two hundred NASCAR races. The driver in second place has a hundred and five — barely half. Number nine: Jack Nicklaus, eighteen major golf championships. The most famous chase of all stalled three short, at fifteen.",
+   "callout": [
+    "#10 Petty: 200 Wins",
+    "#9 Nicklaus: 18 Majors"
+   ],
+   "kicker": "10 AND 9",
+   "caption_text": "#10 and #9: the runner-up isn't even close.",
+   "clips": [
+    {
+     "clip": "https://upload.wikimedia.org/wikipedia/commons/9/96/Stockcar-races_in_de_regen-522052.ogv",
+     "clip_start": 1,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-friends-playing-golf-8856/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-muriwai-golf-course-in-new-zealand-9942/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Number eight: Cal Ripken Junior played two thousand six hundred and thirty-two consecutive games — sixteen seasons without one day off. Number seven: Usain Bolt, nine point five eight seconds for a hundred metres. Set in two thousand nine, and nobody has come within a tenth of a second since.",
+   "callout": [
+    "#8 Ripken: 2,632 Straight",
+    "#7 Bolt: 9.58"
+   ],
+   "kicker": "8 AND 7",
+   "caption_text": "#8 and #7: durability and speed, both untouchable.",
+   "clips": [
+    {
+     "clip": "https://upload.wikimedia.org/wikipedia/commons/4/4f/What%27s_new_at_Great_American_Ball_Park_ahead_of_Reds_Opening_Day.webm",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://upload.wikimedia.org/wikipedia/commons/7/78/Internationale_athletiekwedstrijden_in_het_stadion.webm",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://upload.wikimedia.org/wikipedia/commons/7/78/Internationale_athletiekwedstrijden_in_het_stadion.webm",
+     "clip_start": 60,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Number six: Bill Russell won eleven NBA championships in thirteen seasons — eleven rings, and only ten fingers to wear them on. Number five: Jerry Rice, twenty-two thousand eight hundred and ninety-five receiving yards. Second place trails him by more than five thousand yards.",
+   "callout": [
+    "#6 Russell: 11 Rings",
+    "#5 Rice: 22,895 Yards"
+   ],
+   "kicker": "6 AND 5",
+   "caption_text": "#6 and #5: rings and yards, miles ahead.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-basketball-hoop-9848/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-empty-basketball-court-3935/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-cheering-soccer-fans-5833/1080p.mp4",
+     "clip_start": 10,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Number four: Michael Phelps, twenty-eight Olympic medals, twenty-three of them gold. The next best gold count in history is nine. Number three: Cy Young won five hundred and eleven games as a pitcher. Today's aces are celebrated for reaching two hundred — this record has stood since nineteen eleven.",
+   "callout": [
+    "#4 Phelps: 23 Golds",
+    "#3 Cy Young: 511 Wins"
+   ],
+   "kicker": "4 AND 3",
+   "caption_text": "#4 and #3: a century-old record and a medal mountain.",
+   "clips": [
+    {
+     "clip": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Swimming_competitions.webm",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://upload.wikimedia.org/wikipedia/commons/4/4f/What%27s_new_at_Great_American_Ball_Park_ahead_of_Reds_Opening_Day.webm",
+     "clip_start": 20,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-lifting-weights-1745/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Number two: Wilt Chamberlain scored one hundred points in a single NBA game in nineteen sixty-two. The closest anyone has ever come since is eighty-three. Seventeen points short — in the highest-scoring era the league has ever seen.",
+   "callout": [
+    "#2 Wilt: 100 Points",
+    "Closest Ever: 83"
+   ],
+   "kicker": "NUMBER TWO",
+   "caption_text": "#2: 100 points. Closest since: 83.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-basketball-court-in-auckland-new-zealand-7996/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-basketball-hoop-9848/1080p.mp4",
+     "clip_start": 6,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-basketball-courts-in-mexico-city-8850/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "And number one: Wayne Gretzky, two thousand eight hundred and fifty-seven points. Here is the statistic that ends every argument. Delete all eight hundred and ninety-four goals he ever scored — every single one — and his assists alone still outscore the second-highest point total in hockey history.",
+   "callout": [
+    "#1 Gretzky: 2,857",
+    "Assists Alone Still Win"
+   ],
+   "kicker": "NUMBER ONE",
+   "caption_text": "#1: delete 894 goals — he STILL holds the record.",
+   "clips": [
+    {
+     "clip": "https://upload.wikimedia.org/wikipedia/commons/9/93/Penalty_shot_%28ice_hockey%29.ogv",
+     "clip_start": 0,
+     "crop": "center"
+    },
+    {
+     "clip": "https://upload.wikimedia.org/wikipedia/commons/4/46/Slovakia_Sweden_IIHF_World_Junior_Hockey_2015.webm",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-cheering-soccer-fans-5833/1080p.mp4",
+     "clip_start": 9,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Recap: two hundred race wins, eighteen majors, a hundred-point game, and a points record that survives deleting eight hundred and ninety-four goals. These aren't records waiting to be broken. They're landmarks.",
+   "callout": [
+    "Not Records.",
+    "Landmarks."
+   ],
+   "kicker": "RECAP",
+   "caption_text": "Not records waiting to fall. Landmarks.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-cheering-soccer-fans-5833/1080p.mp4",
+     "clip_start": 11,
+     "crop": "center"
+    },
+    {
+     "clip": "https://upload.wikimedia.org/wikipedia/commons/7/78/Internationale_athletiekwedstrijden_in_het_stadion.webm",
+     "clip_start": 100,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-soccer-match-with-a-view-4337/1080p.mp4",
+     "clip_start": 4,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "So which one falls first — or are all ten untouchable forever? Like and subscribe for the numbers behind the athletes, every single day. Follow at SumThing Sports.",
+   "callout": [
+    "Follow @SumThingSports"
+   ],
+   "kicker": "",
+   "caption_text": "Like + subscribe for daily athlete numbers.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-basketball-court-in-auckland-new-zealand-7996/1080p.mp4",
+     "clip_start": 12,
+     "crop": "center"
+    }
+   ]
+  }
+ ]
+}

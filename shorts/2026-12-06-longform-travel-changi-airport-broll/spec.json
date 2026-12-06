@@ -1,0 +1,257 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "duration_range": [
+  120,
+  300
+ ],
+ "longform": true,
+ "endcard_line": "New videos every day.",
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "bg": [
+  10,
+  61,
+  84
+ ],
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "slug": "2026-12-06-longform-travel-changi-airport-broll",
+ "title": "This Airport Has a WATERFALL Inside It",
+ "caption": "Singapore Changi Airport has a 40-metre indoor waterfall (the Rain Vortex at Jewel), a butterfly garden with around 1,000 butterflies, free cinemas, gardens everywhere, and a rooftop pool overlooking the runway. No wonder Skytrax has named it World's Best Airport 13 times. Follow / subscribe / like @SumThingTravel for daily travel hacks — https://linktr.ee/sumthingdata #Travel #Singapore #ChangiAirport #Airport #TravelTips",
+ "pin_comment": "Would you book a LONGER layover just to explore an airport — or is that crazy?",
+ "segments": [
+  {
+   "narration": "This is not a shopping mall. This is an airport — Singapore Changi — and that is a forty-metre waterfall pouring through the middle of it. Stay with me, because by the end you'll understand why frequent flyers book longer layovers here on purpose.",
+   "callout": [
+    "40-Metre Waterfall",
+    "Inside an Airport"
+   ],
+   "kicker": "THE RESULT",
+   "caption_text": "A waterfall. In an airport. On purpose.",
+   "clips": [
+    {
+     "clip": "vortex01_ext.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    },
+    {
+     "clip": "vortex02_ext.mp4",
+     "clip_start": 4,
+     "crop": "center"
+    },
+    {
+     "clip": "wonderfall_ext.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "That waterfall is the Rain Vortex, the centrepiece of Jewel, the complex linking Changi's terminals. It's the tallest indoor waterfall on the planet, dropping seven storeys through an indoor forest of around two thousand trees — inside an airport.",
+   "callout": [
+    "The Rain Vortex",
+    "Tallest Indoor Waterfall"
+   ],
+   "kicker": "STOP 1 OF 5 • JEWEL",
+   "caption_text": "The Rain Vortex: 40 metres, seven storeys of forest.",
+   "clips": [
+    {
+     "clip": "vortex07_ext.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    },
+    {
+     "clip": "jungle_ext.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-fountain-in-a-green-park-4027/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Stop two: Terminal Three hides a butterfly garden. Roughly a thousand butterflies drift between tropical plants and a small grotto waterfall while passengers sit a few metres away, waiting for their gate to open like this is completely normal.",
+   "callout": [
+    "1,000 Butterflies",
+    "in Terminal 3"
+   ],
+   "kicker": "STOP 2 OF 5 • BUTTERFLY GARDEN",
+   "caption_text": "A thousand butterflies, one gate away.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-flowers-and-butterflies-on-a-field-2927/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "jungle_ext.mp4",
+     "clip_start": 9,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-fountain-in-a-green-park-4027/1080p.mp4",
+     "clip_start": 7,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Stop three: the movies. Terminals Two and Three run free cinemas showing recent releases around the clock. Your layover blockbuster comes with comfortable seats and a ticket price of exactly zero dollars.",
+   "callout": [
+    "Free Cinema",
+    "$0 Tickets"
+   ],
+   "kicker": "STOP 3 OF 5 • THE MOVIES",
+   "caption_text": "Recent releases, around the clock, for $0.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-popcorn-flying-from-a-box-with-a-red-background-9217/1080p.mp4",
+     "clip_start": 1,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-striped-colored-black-box-slowly-falls-and-popcorn-falls-out-3024/1080p.mp4",
+     "clip_start": 1,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-couple-spending-time-together-5136/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Stop four: head up. Terminal One has a rooftop swimming pool — jacuzzi, poolside bar, the works — overlooking the runway. You can genuinely watch your own plane roll in while you're floating in the water.",
+   "callout": [
+    "Rooftop Pool",
+    "Over the Runway"
+   ],
+   "kicker": "STOP 4 OF 5 • THE POOL",
+   "caption_text": "Swim while your plane lands. Only at Changi.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-pool-at-the-airport-2384/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-infinity-pool-4276/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-hotel-pool-8931/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "And it keeps going. A sunflower garden blooms on the roof of Terminal Two, a cactus garden sits in Terminal One, and Terminal Three hides a twelve-metre slide — the tallest in Singapore — built purely for fun.",
+   "callout": [
+    "Gardens +",
+    "a 12-Metre Slide"
+   ],
+   "kicker": "STOP 5 OF 5 • EVEN MORE",
+   "caption_text": "Sunflowers, cacti, and a 12-metre slide.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-big-green-tree-8607/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "jungle_ext.mp4",
+     "clip_start": 13,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-fountain-in-a-green-park-4027/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Here's why it works. Skytrax has named Changi the World's Best Airport thirteen times, more than any airport in history. The gardens aren't decoration — they're strategy. Calm passengers spend more, stress less, and rank you number one.",
+   "callout": [
+    "World's Best Airport",
+    "13 Times"
+   ],
+   "kicker": "THE CROWN",
+   "caption_text": "World's Best Airport, 13 times. The gardens are why.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-marina-bay-308/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Recap: a forty-metre waterfall, a thousand butterflies, a free cinema, and a rooftop pool — all of it before your flight has even started boarding. At Changi, the layover isn't the wait. The layover is the destination.",
+   "callout": [
+    "The Layover Is",
+    "The Destination"
+   ],
+   "kicker": "RECAP",
+   "caption_text": "The layover isn't the wait. It's the destination.",
+   "clips": [
+    {
+     "clip": "vortex02_ext.mp4",
+     "clip_start": 10,
+     "crop": "center"
+    },
+    {
+     "clip": "vortex01_ext.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "wonderfall_ext.mp4",
+     "clip_start": 6,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "If you'd plan a trip around an airport, like and subscribe — new travel hacks and airport secrets land here every day. Follow at SumThing Travel.",
+   "callout": [
+    "Follow @SumThingTravel"
+   ],
+   "kicker": "",
+   "caption_text": "Like + subscribe for daily travel hacks.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/1080p.mp4",
+     "clip_start": 1,
+     "crop": "center"
+    }
+   ]
+  }
+ ]
+}

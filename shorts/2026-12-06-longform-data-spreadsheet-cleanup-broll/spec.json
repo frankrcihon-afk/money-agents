@@ -1,0 +1,257 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "duration_range": [
+  120,
+  300
+ ],
+ "longform": true,
+ "endcard_line": "New videos every day.",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "slug": "2026-12-06-longform-data-spreadsheet-cleanup-broll",
+ "title": "I Cleaned a DISASTER Spreadsheet in Excel",
+ "caption": "195 rows of chaos — ALL CAPS names, extra spaces, three date formats, dollar signs typed in as text, 4 blank rows and 15 orders duplicated. Five moves fix everything: TRIM+PROPER, Remove Duplicates, one date format, real numbers, and a real table with dropdowns. Follow / subscribe / like @SumThingData for daily data tips — https://linktr.ee/sumthingdata #Excel #DataAnalytics #Spreadsheet #DataCleaning #LearnExcel",
+ "pin_comment": "Be honest — does YOUR spreadsheet look like the before or the after?",
+ "segments": [
+  {
+   "narration": "This is the finished version — one clean table where every total can be trusted. Two minutes ago, this exact file was a crime scene: a hundred and ninety-five rows of chaos. Watch the whole cleanup happen, because step one takes about ten seconds.",
+   "callout": [
+    "195 Rows of Chaos",
+    "One Clean Table"
+   ],
+   "kicker": "THE RESULT",
+   "caption_text": "The finished table — now watch the mess it came from.",
+   "clips": [
+    {
+     "clip": "clip_stage5_final.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage1_messy.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage5_final.mp4",
+     "clip_start": 12,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Here's the starting point, and it's ugly. Names shouted in ALL CAPS, random extra spaces, dates written three different ways, dollar signs typed into the amounts as text, four completely blank rows — and hiding in there, fifteen orders that appear twice.",
+   "callout": [
+    "The Mess:",
+    "Caps, Spaces, Dupes"
+   ],
+   "kicker": "THE STARTING POINT",
+   "caption_text": "Caps, spaces, three date formats, dupes, blanks.",
+   "clips": [
+    {
+     "clip": "clip_stage1_messy.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage1_messy.mp4",
+     "clip_start": 12,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage1_messy.mp4",
+     "clip_start": 22,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step one: the names. One formula fixes all of it — equals TRIM, PROPER. TRIM strips the extra spaces, PROPER repairs the capitals, and one drag down the column cleans every single name. Paste the values back over the originals, and the whole column suddenly reads like a human typed it.",
+   "callout": [
+    "=TRIM(PROPER())",
+    "Every Name Fixed"
+   ],
+   "kicker": "STEP 1 OF 5 • NAMES",
+   "caption_text": "One formula: TRIM + PROPER, dragged down once.",
+   "clips": [
+    {
+     "clip": "clip_stage2_names.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-typing-on-a-laptop-keyboard-8013/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage2_names.mp4",
+     "clip_start": 14,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step two: the duplicates. Select the whole table, open the Data tab, and hit Remove Duplicates. Excel finds fifteen exact copies — fifteen orders that were about to be counted twice, shipped twice, maybe billed twice. One click, and they're gone. A hundred and ninety-five rows become a hundred and eighty real orders.",
+   "callout": [
+    "15 Duplicates",
+    "One Click: Gone"
+   ],
+   "kicker": "STEP 2 OF 5 • DUPLICATES",
+   "caption_text": "Remove Duplicates: 195 rows become 180 real orders.",
+   "clips": [
+    {
+     "clip": "clip_stage3_dedup.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage3_dedup.mp4",
+     "clip_start": 10,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage3_dedup.mp4",
+     "clip_start": 20,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step three: the dates. When one column holds three different date formats, sorting quietly lies to you — February can land after November. Select the column, apply one real date format, and every date becomes an actual date: sortable, filterable, chartable.",
+   "callout": [
+    "3 Date Formats",
+    "Now Just One"
+   ],
+   "kicker": "STEP 3 OF 5 • DATES",
+   "caption_text": "One format, and sorting finally tells the truth.",
+   "clips": [
+    {
+     "clip": "clip_stage4_fixed.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage4_fixed.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage4_fixed.mp4",
+     "clip_start": 16,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step four: the money. Half of these amounts are text wearing a dollar-sign costume. They look like numbers, but SUM skips text without a warning, so the totals have been wrong for months. Strip the symbols, convert everything to real numbers, and the total finally tells the truth.",
+   "callout": [
+    "Text Isn't Numbers",
+    "SUM Skipped Them"
+   ],
+   "kicker": "STEP 4 OF 5 • AMOUNTS",
+   "caption_text": "Text amounts look right — SUM ignores them.",
+   "clips": [
+    {
+     "clip": "clip_stage4_fixed.mp4",
+     "clip_start": 18,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage4_fixed.mp4",
+     "clip_start": 23,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage5_final.mp4",
+     "clip_start": 4,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step five: make it stay clean. Control T turns the range into a real Excel table — filters switch on, rows band themselves, and the totals row expands as new orders land. Then add a dropdown list for Status, so nobody can ever type 'pyad' again.",
+   "callout": [
+    "Ctrl+T + Dropdowns",
+    "It Stays Clean"
+   ],
+   "kicker": "STEP 5 OF 5 • LOCK IT IN",
+   "caption_text": "A real table + dropdowns, so the mess can't return.",
+   "clips": [
+    {
+     "clip": "clip_stage5_final.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage5_final.mp4",
+     "clip_start": 10,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage5_final.mp4",
+     "clip_start": 18,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Recap, five moves: TRIM and PROPER for the names, Remove Duplicates for the copies, one format for the dates, real numbers for the money, and a table with dropdowns so the mess never comes back. Same file, same data — completely different level of trust.",
+   "callout": [
+    "5 Moves",
+    "Mess to Trustworthy"
+   ],
+   "kicker": "RECAP",
+   "caption_text": "Five moves. Same file, trustworthy totals.",
+   "clips": [
+    {
+     "clip": "clip_stage5_final.mp4",
+     "clip_start": 6,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage5_final.mp4",
+     "clip_start": 14,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage5_final.mp4",
+     "clip_start": 22,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "If your spreadsheets look like the before picture, like and subscribe — there's a new cleanup or formula fix here every day. Follow at SumThing Data.",
+   "callout": [
+    "Follow @SumThingData"
+   ],
+   "kicker": "",
+   "caption_text": "Like + subscribe for a daily data fix.",
+   "clips": [
+    {
+     "clip": "clip_stage5_final.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    }
+   ]
+  }
+ ]
+}

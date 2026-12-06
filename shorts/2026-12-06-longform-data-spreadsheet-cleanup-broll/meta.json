@@ -1,0 +1,126 @@
+{
+  "slug": "2026-12-06-longform-data-spreadsheet-cleanup-broll",
+  "title": "I Cleaned a DISASTER Spreadsheet in Excel",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "duration": 174.127,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-06-longform-data-spreadsheet-cleanup-broll/2026-12-06-longform-data-spreadsheet-cleanup-broll.mp4",
+  "width": 1920,
+  "height": 1080,
+  "caption": "195 rows of chaos \u2014 ALL CAPS names, extra spaces, three date formats, dollar signs typed in as text, 4 blank rows and 15 orders duplicated. Five moves fix everything: TRIM+PROPER, Remove Duplicates, one date format, real numbers, and a real table with dropdowns. Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata #Excel #DataAnalytics #Spreadsheet #DataCleaning #LearnExcel",
+  "pin_comment": "Be honest \u2014 does YOUR spreadsheet look like the before or the after?",
+  "format": "broll-v2",
+  "segment_durations": [
+    16.809,
+    20.809,
+    21.698,
+    24.543,
+    20.276,
+    20.098,
+    19.076,
+    20.098,
+    10.72
+  ],
+  "clips": [
+    {
+      "file": "clip_stage5_final.mp4",
+      "source": "clip_stage5_final.mp4"
+    },
+    {
+      "file": "clip_stage1_messy.mp4",
+      "source": "clip_stage1_messy.mp4"
+    },
+    {
+      "file": "clip_stage5_final.mp4",
+      "source": "clip_stage5_final.mp4"
+    },
+    {
+      "file": "clip_stage1_messy.mp4",
+      "source": "clip_stage1_messy.mp4"
+    },
+    {
+      "file": "clip_stage1_messy.mp4",
+      "source": "clip_stage1_messy.mp4"
+    },
+    {
+      "file": "clip_stage1_messy.mp4",
+      "source": "clip_stage1_messy.mp4"
+    },
+    {
+      "file": "clip_stage2_names.mp4",
+      "source": "clip_stage2_names.mp4"
+    },
+    {
+      "file": "coverr-typing-on-a-laptop-keyboard-8013.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-typing-on-a-laptop-keyboard-8013/1080p.mp4"
+    },
+    {
+      "file": "clip_stage2_names.mp4",
+      "source": "clip_stage2_names.mp4"
+    },
+    {
+      "file": "clip_stage3_dedup.mp4",
+      "source": "clip_stage3_dedup.mp4"
+    },
+    {
+      "file": "clip_stage3_dedup.mp4",
+      "source": "clip_stage3_dedup.mp4"
+    },
+    {
+      "file": "clip_stage3_dedup.mp4",
+      "source": "clip_stage3_dedup.mp4"
+    },
+    {
+      "file": "clip_stage4_fixed.mp4",
+      "source": "clip_stage4_fixed.mp4"
+    },
+    {
+      "file": "clip_stage4_fixed.mp4",
+      "source": "clip_stage4_fixed.mp4"
+    },
+    {
+      "file": "clip_stage4_fixed.mp4",
+      "source": "clip_stage4_fixed.mp4"
+    },
+    {
+      "file": "clip_stage4_fixed.mp4",
+      "source": "clip_stage4_fixed.mp4"
+    },
+    {
+      "file": "clip_stage4_fixed.mp4",
+      "source": "clip_stage4_fixed.mp4"
+    },
+    {
+      "file": "clip_stage5_final.mp4",
+      "source": "clip_stage5_final.mp4"
+    },
+    {
+      "file": "clip_stage5_final.mp4",
+      "source": "clip_stage5_final.mp4"
+    },
+    {
+      "file": "clip_stage5_final.mp4",
+      "source": "clip_stage5_final.mp4"
+    },
+    {
+      "file": "clip_stage5_final.mp4",
+      "source": "clip_stage5_final.mp4"
+    },
+    {
+      "file": "clip_stage5_final.mp4",
+      "source": "clip_stage5_final.mp4"
+    },
+    {
+      "file": "clip_stage5_final.mp4",
+      "source": "clip_stage5_final.mp4"
+    },
+    {
+      "file": "clip_stage5_final.mp4",
+      "source": "clip_stage5_final.mp4"
+    },
+    {
+      "file": "clip_stage5_final.mp4",
+      "source": "clip_stage5_final.mp4"
+    }
+  ]
+}
