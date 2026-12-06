@@ -106,3 +106,11 @@ YouTube Studio's own channel-performance analysis for SumThing Data; these are b
 - 3–5 comments/day on recent videos from bigger niche creators (Excel/data/business), handled by the evening engagement sweep.
 - Value only: reference a specific moment, add a real tip or example. NO links, NO self-promo, NO sub-begging — YouTube filters those and they hurt the channel. The channel name + a genuinely expert comment is the whole play: viewers click through on their own.
 - Silly comments (Frank, Dec 3, 2026): plus 2–3/day on other big creators (any topic) — mega channels included (Frank named MrBeast and Stokes Twins) — short, genuinely funny, tied to a specific moment in the video, ideally with a playful numbers/data angle. Same no-promo rules; total outreach under ~8/day. Honest expectation: mega-channel comment sections move too fast for a small channel to surface often — treat those as lottery tickets; the niche value comments are where discovery actually converts.
+
+## Experimentation — test what works (Frank, Dec 6, 2026)
+Frank's directive: "Try that and if it doesn't work use other strategies and test what works."
+- The viral mold (one hidden/surprising verified fact, one big number, curiosity-gap CAPS title, hook in frame 1, B-roll) is the current LEADING hypothesis, not a fixed rule. Keep producing it as the default.
+- MEASURE: the Sunday iteration review compares formats/angles by settled data (views, average % viewed, comments, subs gained) — never judge a video before its data settles (see the LET DATA SETTLE rule above).
+- If the mold underperforms across a settled batch, ROTATE strategies and test alternatives, e.g.: trend-jacking the day's niche trend, series/Part 2 formats, question-first hooks, longer 45–60s Shorts, duet-style myth-vs-fact, list-in-one-video formats. Change ONE variable at a time where possible so results are readable.
+- Winning variations get folded back into this playbook as the new default; losers get dropped. Log each experiment and its outcome in shorts/INDEX.md.
+- All experiments still obey the hard rules: verified facts only, B-roll format, no bought engagement, channel verification before posting.
