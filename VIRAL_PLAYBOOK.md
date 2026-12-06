@@ -74,6 +74,9 @@ Targets: long-form thumbnail CTR 5%+ and rising; long-form average view duration
 - The intro must end by ~10 seconds; the first real content (formula 1, step 1) starts immediately after the proof shot — no rapid-fire preamble.
 - Pin the question comment on every video ("Which formula saves you the most time?") — comments are engagement and keep viewers on the page.
 
+## Follow trends — for ADDITIONAL videos (Frank, Dec 5, 2026)
+Additional/extra videos beyond the daily rotation are TREND-FIRST: check what is trending TODAY in that channel's niche (news, results, viral stories, seasonal moments) and anchor the extra video to a live trend — trend-anchored videos (Spotify Wrapped, championship games, holiday travel peaks) outperform evergreen topics. Verify every trend fact from a real, dated source; NEVER invent stats, scores, or events. If no real trend fits the channel today, use a pillar topic — never force a trend. (The daily rotation videos keep their planned topics; a trend may swap in when it fits the channel just as well.)
+
 ## Production format — B-ROLL + ON-SCREEN TEXT (Frank, Dec 5, 2026 — BINDING on all future videos)
 - EVERY video and Short, every channel: the picture is **real B-roll footage matched to what the narration is talking about at that moment** — NOT a slideshow of static cards. The card/zoompan slideshow format is RETIRED.
 - **On-screen text states what is being talked about**: big keyword/callout text synced to the voiceover line it belongs to (the term, number, or step being explained appears on screen while it's spoken), on top of the burned-in captions. Text pops are the pattern interrupts.
