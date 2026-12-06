@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-06-sumthing-data-coalesce",
+  "title": "Your Totals Are WRONG Because of NULLs \u2014 Fix It in ONE Word",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "duration": 31.5,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-06-sumthing-data-coalesce/2026-12-06-sumthing-data-coalesce.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "Your totals are wrong because of NULLs \u2014 and one word fixes it. In SQL, any math with NULL gives NULL, so price plus a blank discount means the total vanishes. COALESCE returns the first value that isn't NULL, so COALESCE(discount, 0) turns blanks into zeros and your totals add up. Have NULLs ever silently broken YOUR totals? Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata #SQL #DataAnalytics #LearnSQL #DataAnalyst #COALESCE",
+  "pin_comment": "Have NULLs ever silently broken YOUR totals \u2014 what did you find when you checked?",
+  "format": "broll-v2",
+  "segment_durations": [
+    2.971,
+    5.65,
+    4.363,
+    5.128,
+    3.737,
+    5.058,
+    4.571
+  ],
+  "clips": [
+    {
+      "file": "calculating-finances-close-up.mp4",
+      "source": "calculating-finances-close-up.mp4"
+    },
+    {
+      "file": "a-girl-using-a-calculator-while-sitting-at-her-desk-553.mp4",
+      "source": "a-girl-using-a-calculator-while-sitting-at-her-desk-553.mp4"
+    },
+    {
+      "file": "calculating-expenses-with-cash-and-calculator.mp4",
+      "source": "calculating-expenses-with-cash-and-calculator.mp4"
+    },
+    {
+      "file": "a-young-man-showing-results-in-a-meeting-726.mp4",
+      "source": "a-young-man-showing-results-in-a-meeting-726.mp4"
+    },
+    {
+      "file": "close-up-of-a-man-typing-on-the-keyboard-4926.mp4",
+      "source": "close-up-of-a-man-typing-on-the-keyboard-4926.mp4"
+    },
+    {
+      "file": "a-casual-man-typing-on-a-laptop-9754.mp4",
+      "source": "a-casual-man-typing-on-a-laptop-9754.mp4"
+    },
+    {
+      "file": "a-man-working-on-a-laptop-at-the-office-9085.mp4",
+      "source": "a-man-working-on-a-laptop-at-the-office-9085.mp4"
+    }
+  ]
+}
