@@ -1,0 +1,98 @@
+{
+ "slug": "2026-12-05-sumthing-travel-broll-extra",
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "bg": [
+  10,
+  61,
+  84
+ ],
+ "title": "Pack a Week in a Carry-On: The 5-4-3-2-1 Rule",
+ "caption": "The 5-4-3-2-1 rule: 5 tops, 4 bottoms, 3 shoes, 2 layers, 1 hat \u2014 a full week in one carry-on, no checked bag. Could YOU travel with carry-on only? Follow / subscribe / like @SumThingTravel for daily travel hacks \u2014 https://linktr.ee/sumthingdata #Travel #PackingTips #CarryOn #TravelHacks",
+ "pin_comment": "Could you do a full week with carry-on only \u2014 or are you team checked bag?",
+ "segments": [
+  {
+   "narration": "A whole week of outfits fits in one carry-on. Count with me.",
+   "callout": [
+    "1 CARRY-ON",
+    "1 WEEK"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-man-zipping-his-suitcase-4197/720p.mp4",
+   "clip_start": 4,
+   "crop": "center",
+   "kicker": "SUMTHING TRAVEL"
+  },
+  {
+   "narration": "The rule is five, four, three, two, one, and it starts with five tops.",
+   "callout": [
+    "5 TOPS",
+    "START HERE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-folding-baby-clothes-9894/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "Four bottoms, because pants and skirts repeat without anyone noticing.",
+   "callout": [
+    "4 BOTTOMS",
+    "REPEAT THEM"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-packing-up-for-a-road-trip/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "Three pairs of shoes, and yes, the pair on your feet counts.",
+   "callout": [
+    "3 SHOES",
+    "FEET COUNT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-woman-walking-with-a-suitcase-to-the-hotel-9939/720p.mp4",
+   "clip_start": 6,
+   "crop": "center",
+   "kicker": "HALFWAY THERE"
+  },
+  {
+   "narration": "Two layers for cold planes and colder nights: a jacket and one warm layer.",
+   "callout": [
+    "2 LAYERS",
+    "STAY WARM"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-man-adjusting-his-jacket-4268/720p.mp4",
+   "clip_start": 0.5,
+   "crop": "center"
+  },
+  {
+   "narration": "And one hat, because it fixes bad hair days and bad weather in one move.",
+   "callout": [
+    "1 HAT",
+    "PROBLEM SOLVED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-girl-wearing-a-hat-on-a-boat-926/720p.mp4",
+   "clip_start": 1.5,
+   "crop": "center"
+  },
+  {
+   "narration": "Five, four, three, two, one \u2014 that's how a whole week fits in one carry-on.",
+   "callout": [
+    "5-4-3-2-1",
+    "IT FITS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ready-for-travel-solo-suitcase/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  }
+ ]
+}

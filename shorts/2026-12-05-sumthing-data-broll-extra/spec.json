@@ -1,0 +1,98 @@
+{
+ "slug": "2026-12-05-sumthing-data-broll-extra",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "title": "Your Excel Formula BREAKS When You Drag It \u2014 The F4 Fix",
+ "caption": "Your formula works in row 1 and breaks by row 50 because Excel drags the reference cell down with it. F4 adds the $ signs and locks it. Which Excel shortcut saves YOU the most time? Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata #Excel #DataAnalytics #LearnExcel #SpreadsheetTips",
+ "pin_comment": "Which Excel shortcut saves you the most time \u2014 F4, or something else?",
+ "segments": [
+  {
+   "narration": "Your Excel formula works once, then breaks the second you drag it down.",
+   "callout": [
+    "IT WORKS ONCE,",
+    "THEN BREAKS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-man-working-on-a-laptop-at-the-office-9085/720p.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "kicker": "EXCEL IN 30 SECONDS"
+  },
+  {
+   "narration": "The total is right in row one, and total nonsense by row fifty.",
+   "callout": [
+    "RIGHT IN ROW 1",
+    "WRONG BY ROW 50"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-organizing-monthly-bills/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "Excel drags the tax-rate cell down too, one row for every row you drag.",
+   "callout": [
+    "EXCEL DRAGS",
+    "THE CELL TOO"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-fingers-typing-on-a-laptop-775/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "But one key freezes it solid: F4.",
+   "callout": [
+    "ONE KEY:",
+    "F4"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-male-hands-typing-7847/720p.mp4",
+   "clip_start": 4,
+   "crop": "center",
+   "kicker": "THE FIX"
+  },
+  {
+   "narration": "Tap F4 and dollar signs lock the cell, so B2 never moves again.",
+   "callout": [
+    "$B$2",
+    "LOCKED FOREVER"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-a-man-typing-on-the-keyboard-4926/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "Drag it down ten thousand rows, and every row still uses the same tax rate.",
+   "callout": [
+    "10,000 ROWS",
+    "ONE TAX RATE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Lock the cell that must never move, and your formula stops breaking when you drag it.",
+   "callout": [
+    "LOCK IT",
+    "NO MORE BREAKING"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-woman-typing-on-a-laptop-3645/720p.mp4",
+   "clip_start": 8,
+   "crop": "right"
+  }
+ ]
+}

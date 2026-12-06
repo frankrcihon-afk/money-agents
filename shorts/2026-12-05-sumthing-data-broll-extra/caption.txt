@@ -1,0 +1,1 @@
+Your formula works in row 1 and breaks by row 50 because Excel drags the reference cell down with it. F4 adds the $ signs and locks it. Which Excel shortcut saves YOU the most time? Follow / subscribe / like @SumThingData for daily data tips — https://linktr.ee/sumthingdata #Excel #DataAnalytics #LearnExcel #SpreadsheetTips

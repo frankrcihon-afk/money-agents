@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-05-inksprocket-broll-extra",
+  "title": "Cartoons Only Move at 12 Frames a Second \u2014 On Purpose",
+  "channel": "InkSprocket",
+  "handle": "@InkSprocket",
+  "duration": 30.417,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-05-inksprocket-broll-extra/2026-12-05-inksprocket-broll-extra.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "Classic cartoons were drawn 'on twos' \u2014 12 drawings per second instead of 24 \u2014 and squash & stretch did the rest. Did you ever notice? Which cartoon's movement do YOU love most? Follow / subscribe / like @InkSprocket for daily cartoons & stories \u2014 https://linktr.ee/sumthingdata #Animation #Cartoon #Drawing #AnimationFacts",
+  "pin_comment": "Which cartoon's movement do you love most \u2014 and can you spot the squash & stretch now?",
+  "format": "broll-v2",
+  "segment_durations": [
+    2.902,
+    5.232,
+    4.084,
+    4.154,
+    5.58,
+    3.597,
+    4.85
+  ],
+  "clips": [
+    {
+      "file": "coverr-drawing-a-portrait-1909.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-drawing-a-portrait-1909/720p.mp4"
+    },
+    {
+      "file": "coverr-drawing-in-a-notebook-6453.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-drawing-in-a-notebook-6453/720p.mp4"
+    },
+    {
+      "file": "coverr-sketching-on-paper-6751.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-sketching-on-paper-6751/720p.mp4"
+    },
+    {
+      "file": "coverr-flicking-through-notebook-pages-827.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-flicking-through-notebook-pages-827/720p.mp4"
+    },
+    {
+      "file": "coverr-sketching-a-3d-rectangle-547.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-sketching-a-3d-rectangle-547/720p.mp4"
+    },
+    {
+      "file": "coverr-girl-drawing-in-a-notebook-7110.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-girl-drawing-in-a-notebook-7110/720p.mp4"
+    },
+    {
+      "file": "coverr-drawing-a-cube-1525.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-drawing-a-cube-1525/720p.mp4"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-05-coupler-cockpit-broll-extra",
+  "title": "Why the 737's Engines Are FLAT on the Bottom",
+  "channel": "Coupler & Cockpit",
+  "handle": "@CouplerAndCockpit",
+  "duration": 29.375,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-05-coupler-cockpit-broll-extra/2026-12-05-coupler-cockpit-broll-extra.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "The 737 sits so low that a bigger round engine would scrape the runway \u2014 so Boeing squashed the bottom of the nacelle flat. Pilots call it the hamster engine. What's the weirdest design fix YOU know of? Follow / subscribe / like @CouplerAndCockpit for daily planes & trains \u2014 https://linktr.ee/sumthingdata #Aviation #Boeing737 #Planes #Engineering",
+  "pin_comment": "What's the weirdest design fix you know of on a plane or train?",
+  "format": "broll-v2",
+  "segment_durations": [
+    4.397,
+    4.78,
+    3.98,
+    3.597,
+    4.258,
+    3.702,
+    4.606
+  ],
+  "clips": [
+    {
+      "file": "coverr-plane-engine-in-the-air-2809.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-plane-engine-in-the-air-2809/720p.mp4"
+    },
+    {
+      "file": "coverr-delta-air-lines-7276.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-delta-air-lines-7276/720p.mp4"
+    },
+    {
+      "file": "1d.webm",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Boeing_737%27s_Reverse_Thrust.webm"
+    },
+    {
+      "file": "coverr-planes-heading-to-the-runway-8804.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-planes-heading-to-the-runway-8804/720p.mp4"
+    },
+    {
+      "file": "coverr-boarding-a-plane-5868.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-boarding-a-plane-5868/720p.mp4"
+    },
+    {
+      "file": "6e.webm",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Boeing_737-8AS%2C_Ryanair%2C_MXP-SOF.webm"
+    },
+    {
+      "file": "coverr-planes-at-the-airport-1097.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/720p.mp4"
+    }
+  ]
+}

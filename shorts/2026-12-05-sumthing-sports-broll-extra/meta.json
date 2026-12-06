@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-05-sumthing-sports-broll-extra",
+  "title": "The Fastest Human EVER \u2014 By the Numbers",
+  "channel": "SumThing Sports",
+  "handle": "@SumThingSports",
+  "duration": 34.333,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-05-sumthing-sports-broll-extra/2026-12-05-sumthing-sports-broll-extra.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "Usain Bolt's 9.58 (Berlin 2009) peaked at 27.8 mph between 60-80 m, with 8-foot strides \u2014 nearly house-cat speed. Will anyone EVER break 9.58? Follow / subscribe / like @SumThingSports for daily athlete stories \u2014 https://linktr.ee/sumthingdata #UsainBolt #Sprinting #Sports #Records #Athletes",
+  "pin_comment": "Will anyone ever break Bolt's 9.58 \u2014 and if so, when?",
+  "format": "broll-v2",
+  "segment_durations": [
+    4.154,
+    5.893,
+    5.093,
+    4.432,
+    3.98,
+    5.337,
+    5.441
+  ],
+  "clips": [
+    {
+      "file": "clip-00-00.mp4",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9a/100_m_female_Athletissima_2012.ogv"
+    },
+    {
+      "file": "coverr-athletics-field-7207.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-athletics-field-7207/720p.mp4"
+    },
+    {
+      "file": "clip-02-00.mp4",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/5c/100_m_hurdles_female_-_starting_blocks.ogv"
+    },
+    {
+      "file": "clip-03-00.mp4",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9a/100_m_female_Athletissima_2012.ogv"
+    },
+    {
+      "file": "clip-04-00.mp4",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9a/100_m_female_Athletissima_2012.ogv"
+    },
+    {
+      "file": "coverr-cheering-soccer-fans-5833.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-cheering-soccer-fans-5833/720p.mp4"
+    },
+    {
+      "file": "clip-06-00.mp4",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9a/100_m_female_Athletissima_2012.ogv"
+    }
+  ]
+}
