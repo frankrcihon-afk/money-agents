@@ -114,3 +114,17 @@ Frank's directive: "Try that and if it doesn't work use other strategies and tes
 - If the mold underperforms across a settled batch, ROTATE strategies and test alternatives, e.g.: trend-jacking the day's niche trend, series/Part 2 formats, question-first hooks, longer 45–60s Shorts, duet-style myth-vs-fact, list-in-one-video formats. Change ONE variable at a time where possible so results are readable.
 - Winning variations get folded back into this playbook as the new default; losers get dropped. Log each experiment and its outcome in shorts/INDEX.md.
 - All experiments still obey the hard rules: verified facts only, B-roll format, no bought engagement, channel verification before posting.
+
+## Hashtags (Frank, Dec 6, 2026)
+Frank's rule: "use hashtags to boost views."
+- EVERY new upload (Shorts and long-forms, all six channels) gets 3–5 relevant hashtags at the END of its description. YouTube surfaces up to 3 above the title — put the 3 strongest first.
+- Always include #Shorts on Shorts. Then niche tags per channel:
+  - SumThing Data: #Excel #DataAnalysis #SQL #Spreadsheets
+  - Coupler & Cockpit: #Aviation #Trains #Airlines #Railroad
+  - InkSprocket: #Animation #Cartoons #Disney #Anime
+  - SumThing Math: #Math #MathTricks #MentalMath
+  - SumThing Travel: #Travel #Flights #Airports #TravelTips
+  - SumThing Sports: #Sports #Olympics #Records
+  - Adapt the last 1–2 tags to the specific video's topic — e.g. #Wimbledon on the tennis video, #ExcelTips on a formula video.
+- Rules: hashtags must match the video's actual topic (no unrelated trending tags — YouTube ignores/penalizes mismatched tags), no more than 5, never in the title itself, keep the existing description format and CTA line intact.
+- Production jobs read this playbook, so caption.txt/description generation must include the hashtag line from now on.
