@@ -142,22 +142,54 @@ of the width. Where the subject sits in the original frame decides `crop`:
 - End-card PNG: channel-navy at ~82% opacity over the footage, FOLLOW /
   @handle / like-&-subscribe / tagline centered.
 
-## 4. Long-form (1920×1080)
+## 4. Long-form (1920×1080) — SUPPORTED since Dec 5, 2026 (broll-v2)
 
-Same recipe, two changes:
+`build_broll.py` is parameterized from the spec (rewritten Dec 5, 2026 for
+the seven-video B-roll rebuild; Shorts behavior unchanged). For long-form,
+add these spec fields:
+
+```json
+{"width": 1920, "height": 1080, "duration_range": [120, 300],
+ "longform": true, "endcard_line": "New videos every day."}
+```
+
 - Download the **1080p** variant of each clip.
-- The crop filter becomes
-  `scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080:0:<Y>`
-  (crop band is now vertical: choose Y for subject height).
-- ⚠️ `build_broll.py` is currently hardcoded to 720×1280 geometry (W/H and
-  the overlay layout constants). Parameterize W/H from the spec before the
-  first automated long-form B-roll build — overlay font sizes/panel
-  positions scale by W/720. Until then, long-form B-roll assembly is a
-  manual ffmpeg job using the same filters.
+- Geometry: the filter becomes
+  `scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080:<X>:<Y>`.
+  `crop` still picks the horizontal band (left/center/right); the new
+  `crop_y` picks the vertical band ("top" | "center" | "bottom", default
+  "center" in landscape, "top" in portrait). Overlay layout constants scale
+  by W/720 horizontally and H/1280 vertically; font sizes scale by W/720.
+- **Sub-clips**: a long segment (~15–20s of narration) must NOT hold one
+  clip. Give the segment a `"clips": [ {clip, clip_start, crop, crop_y},
+  ... ]` list instead of a single `"clip"` — the builder splits the
+  segment duration evenly across the sub-clips under the same
+  callout/caption (3 sub-clips per segment is the house pattern, a cut
+  every ~5–7s). The last segment's end-card continuation reuses its final
+  sub-clip, so make the last segment's clip longer than the segment itself.
+- `"longform": true` lengthens the end-card split on the last segment
+  (35% of it, 3–6s). `"duration_range"` replaces the 20–35s Shorts assert.
+- `"endcard_line"` replaces the end card's "New Shorts every day." line.
+- **Captions**: a long-form segment's narration is a full paragraph —
+  burning it verbatim at landscape scale walls off the frame (learned the
+  hard way, Dec 5). Long-form segments therefore carry `"caption_text"`:
+  a one-line summary of the segment (the old slideshow builds' `cap`
+  lines). The builder burns `caption_text` when present, else the
+  narration. Landscape caption/footer geometry is height-scaled in
+  `caption_png` (footer pinned inside the frame — the naive W-scaled
+  footer font ran off the bottom edge).
+- **Narration speed**: Learned Globe at the Shorts speed (115) reads
+  ~215 wpm — a ~350-word long-form script lands at ~97s, UNDER the 2-min
+  floor. Set `SHORT_SPEED` per build so narration lands ~130–160s
+  (Dec 5 rebuilds: Coupler 84 → 135s, InkSprocket 98, Math 104).
+  Speed scales near-linearly: new_speed ≈ 115 × dur_at_115 / target.
+- Worked examples: `shorts/2026-12-05-longform-*-broll/spec.json`.
+- ⚠️ Staging caution: /tmp on this VM is a 512 MB tmpfs — stage bulk clip
+  downloads under `~/broll_stage/` (home disk), never /tmp.
 
 ## 5. Verification checklist (builder asserts most of this — eyeball the rest)
 
-- [ ] ffprobe: duration **20–35s** (Shorts), video **720×1280** h264, audio AAC present.
+- [ ] ffprobe: duration **20–35s** (Shorts) / **120–300s** (long-form), video **720×1280** (Shorts) / **1920×1080** (long-form) h264, audio AAC present.
 - [ ] `ffmpeg -i final.mp4 -af volumedetect -f null -` → mean_volume ≈ −24 dB (anything > −45 dB = real audio; silence ≈ −inf/−60s).
 - [ ] `check-hook.jpg` (t=0.5s): MOVING footage fills the frame (no card, no
       black bars), subject visible inside the crop, callout readable.

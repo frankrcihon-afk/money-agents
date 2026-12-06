@@ -1,0 +1,257 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "duration_range": [
+  120,
+  300
+ ],
+ "longform": true,
+ "endcard_line": "New videos every day.",
+ "accent": [
+  255,
+  120,
+  200
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "bg": [
+  58,
+  28,
+  92
+ ],
+ "channel": "InkSprocket",
+ "handle": "@InkSprocket",
+ "tagline": "daily cartoons & stories",
+ "slug": "2026-12-05-longform-inksprocket-pip-finale-broll",
+ "title": "Pip's Lost Key Led to a SECRET Train",
+ "caption": "The Pip finale: a lost key, a disco traffic light, a paper plane with a message — and a secret train that was never really lost. What do you think is behind Pip's secret door? Follow @InkSprocket for a new animated story every day! https://linktr.ee/sumthingdata #Animation #Cartoon #Storytime #Pip",
+ "pin_comment": "What do you think is behind Pip's secret door?",
+ "segments": [
+  {
+   "narration": "Here's how it ends: Pip's lost key doesn't open his front door — it opens a secret train. And it all starts in five seconds, with the key that wouldn't fit.",
+   "callout": [
+    "Pip's Key Opens",
+    "a Secret Train"
+   ],
+   "kicker": "THE RESULT",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-mysterious-doorway-at-night/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-train-leaving-a-tunnel-4251/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-sketching-on-paper-6751/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "The key didn't fit his door. It fit a train."
+  },
+  {
+   "narration": "Episode one: Pip the Sprocket Bot loses his key, then finds one that looks exactly right — except it won't turn. He tries every door in town. Nothing opens. So he does what any good robot would do: he follows the key instead.",
+   "callout": [
+    "The Key That",
+    "Wouldn't Fit"
+   ],
+   "kicker": "1 OF 6  •  EPISODE 1",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-unlocking-a-car-with-a-key-8893/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-woman-trying-to-open-a-gate-499/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-old-man-closing-a-door-240/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "He stopped forcing it — and followed it."
+  },
+  {
+   "narration": "Along the way, Pip meets the traffic light that wanted to be a disco ball. It blinks red, yellow, green — then, just for Pip, it flashes a secret rhythm. Three greens, one red. It's not a malfunction. It's a map.",
+   "callout": [
+    "The Traffic Light",
+    "That Wanted Disco"
+   ],
+   "kicker": "2 OF 6  •  THE LIGHT",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-pedestrian-traffic-light-9024/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-pedestrian-crossing-countdown-1881/1080p.mp4",
+     "clip_start": 1.0,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-traffic-lights-in-paris-8923/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "Three greens, one red. A map, not a glitch."
+  },
+  {
+   "narration": "Next, a paper plane on its first day of school folds itself wrong on purpose, just to see what happens. It loops, it stalls, it lands — right on Pip's shoulder — carrying a message: the train leaves at midnight.",
+   "callout": [
+    "A Paper Plane's",
+    "First Day of School"
+   ],
+   "kicker": "3 OF 6  •  THE PLANE",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-man-prepares-to-launch-a-kite-2730/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-bird-flying-in-the-sky-6957/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-pupils-walking-to-school-4093/1080p.mp4",
+     "clip_start": 1.7,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "The message: the train leaves at midnight."
+  },
+  {
+   "narration": "Then the moon forgets to set its alarm, so the whole town stays dark a little longer — long enough for Pip to follow the light's rhythm to the old station, where the tracks end at a wall that isn't a wall.",
+   "callout": [
+    "The Moon Forgot",
+    "Its Alarm"
+   ],
+   "kicker": "4 OF 6  •  THE MOON",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-gloomy-city-at-night-6099/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-city-building-at-night-4149/1080p.mp4",
+     "clip_start": 1.8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-city-view-through-a-window-1190/1080p.mp4",
+     "clip_start": 1.0,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "The tracks end at a wall that isn't a wall."
+  },
+  {
+   "narration": "Episode two: Pip meets a train with a secret. It's been waiting at the old station for years, with one locked door and one keyhole — shaped exactly like Pip's key. The train has been waiting for him all along.",
+   "callout": [
+    "Pip Meets a Train",
+    "With a Secret"
+   ],
+   "kicker": "5 OF 6  •  EPISODE 2",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-train-station-in-buenos-aires-8317/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-train-station-in-buenos-aires-4245/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-train-going-through-a-tunnel-2526/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "One keyhole. Shaped exactly like Pip's key."
+  },
+  {
+   "narration": "And now, the brand-new finale. Pip turns the key. The door swings open — and inside is every lost thing the town ever misplaced: one red balloon, a left sock, and a tiny golden sprocket with Pip's name on it. The train wasn't lost. It was the lost-and-found.",
+   "callout": [
+    "The Door Opens —",
+    "NEW!"
+   ],
+   "kicker": "6 OF 6  •  THE FINALE",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-old-man-entering-his-apartment-9667/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-girl-blowing-up-a-balloon-1797/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-bubbles-in-slow-motion-4154/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "The train was the lost-and-found all along."
+  },
+  {
+   "narration": "Recap: a key that wouldn't fit, a disco traffic light, a paper plane, a sleepy moon, and a train that waited years for the right robot. Pip found his key — and his place.",
+   "callout": [
+    "One Key.",
+    "One Train. One Ending."
+   ],
+   "kicker": "RECAP",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-drawing-in-a-notebook-6453/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-a-drawing-sketchbook-on-a-stony-coast-5284/1080p.mp4",
+     "clip_start": 1.0,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-railway-in-the-park-3475/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "Pip found his key — and his place."
+  },
+  {
+   "narration": "If you loved Pip's adventure, like and subscribe — a new animated story every day. Follow at InkSprocket.",
+   "callout": [
+    "Follow @InkSprocket"
+   ],
+   "kicker": "",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-video-editor-s-production-studio-9994/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "Like + subscribe for a new story daily."
+  }
+ ]
+}

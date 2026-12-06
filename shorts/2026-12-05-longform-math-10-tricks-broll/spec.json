@@ -1,0 +1,257 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "duration_range": [
+  120,
+  300
+ ],
+ "longform": true,
+ "endcard_line": "New videos every day.",
+ "accent": [
+  255,
+  140,
+  40
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "bg": [
+  74,
+  28,
+  110
+ ],
+ "channel": "SumThing Math",
+ "handle": "@SumThingMath",
+ "tagline": "daily math tricks",
+ "slug": "2026-12-05-longform-math-10-tricks-broll",
+ "title": "10 Mental Math Tricks School NEVER Taught You",
+ "caption": "Ten mental math tricks school never taught you: multiply by 11 in 3 seconds, square numbers ending in 5, the 10% trick, finger nines, halve-and-double — and the 97 × 96 finale. Which trick are you trying first? Follow @SumThingMath for a new math trick every day! https://linktr.ee/sumthingdata #Math #MentalMath #MathTricks #LearnMath",
+ "pin_comment": "Which trick are you trying first?",
+ "segments": [
+  {
+   "narration": "Here's the result: by the end of this video you'll multiply two-digit numbers in your head, in seconds, with no calculator. And trick one starts right now — multiply anything by eleven.",
+   "callout": [
+    "10 Tricks.",
+    "Zero Calculator."
+   ],
+   "kicker": "THE RESULT",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-writing-on-a-whiteboard-9156/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-handwriting-in-notebook/1080p.mp4",
+     "clip_start": 1.0,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "Ten tricks. Zero calculator. Trick one starts now."
+  },
+  {
+   "narration": "Trick one: multiply any two-digit number by eleven. Take 23 times 11. Split the digits: 2 and 3. Add them: 5. Put the sum in the middle: 253. That's it — 23 times 11 is 253, in three seconds.",
+   "callout": [
+    "Multiply by 11",
+    "in 3 Seconds"
+   ],
+   "kicker": "1 OF 6  •  TIMES 11",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-female-student-writing-out-notes-4305/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-girl-writes-on-the-sticky-note-2469/1080p.mp4",
+     "clip_start": 1.0,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-erasing-words-on-a-whiteboard-7435/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "Split the digits. Add them. Put the sum in the middle."
+  },
+  {
+   "narration": "Trick two: square any number ending in 5. Take 35 squared. Multiply 3 by the next number up, 4 — that's 12. Then stick 25 on the end: 1225. 35 squared is 1225. Works every single time.",
+   "callout": [
+    "Square Numbers",
+    "Ending in 5"
+   ],
+   "kicker": "2 OF 6  •  SQUARES",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-calculating-expenses-with-cash-and-calculator/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-typing-numbers-on-a-keyboard-2806/1080p.mp4",
+     "clip_start": 1.0,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-student-writing-notes-in-a-notebook-7839/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "Multiply by the next number up. Then add 25."
+  },
+  {
+   "narration": "Tricks three and four: percents. Ten percent of anything is just move the decimal one place: 10% of 240 is 24. And 15% is 10% plus half of 10% — 24 plus 12 is 36. Tips and discounts, done in your head.",
+   "callout": [
+    "Percents: The",
+    "10% Trick"
+   ],
+   "kicker": "3 OF 6  •  PERCENTS",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-woman-counting-her-money-1976/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-calculating-finances-close-up/1080p.mp4",
+     "clip_start": 1.6,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-woman-sorting-out-her-bills-8376/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "10% is one decimal shift. 15% is 10% plus half."
+  },
+  {
+   "narration": "Trick five: multiply by 9 on your fingers. Hold up ten fingers. For 9 times 4, fold down finger four. Three fingers on the left, six on the right: 36. Nine times four is 36 — and it works for any single digit.",
+   "callout": [
+    "Multiply by 9",
+    "on Your Fingers"
+   ],
+   "kicker": "4 OF 6  •  TIMES 9",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-latino-americana-countdown-6291/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-pedestrian-crossing-countdown-1881/1080p.mp4",
+     "clip_start": 1.0,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-taking-numbers-out-of-a-bag-7890/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "Fold a finger. Left is tens, right is ones."
+  },
+  {
+   "narration": "Tricks six, seven and eight: halve and double. 16 times 25 looks hard — halve 16 to 8, double 25 to 50, now it's 8 times 50: 400. And splitting numbers works for addition too: 47 plus 38 is 47 plus 40 minus 2 — 85.",
+   "callout": [
+    "Halve and Double",
+    "to Multiply Faster"
+   ],
+   "kicker": "5 OF 6  •  HALVE & DOUBLE",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-trader-writing-analytical-data-in-a-notebook-652/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-coworkers-make-notes-in-a-notebook-6261/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-guy-erases-writing-from-the-whiteboard-7544/1080p.mp4",
+     "clip_start": 1.0,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "Halve one side, double the other. Same answer."
+  },
+  {
+   "narration": "And the finale, the one that looks like magic: 97 times 96. Both are near 100. 97 is 3 below, 96 is 4 below. Subtract crosswise: 97 minus 4 is 93. Multiply the small numbers: 3 times 4 is 12. Answer: 9312. Ninety-seven times ninety-six is 9312 — in your head.",
+   "callout": [
+    "97 x 96 in Your Head",
+    "— the Finale Trick"
+   ],
+   "kicker": "6 OF 6  •  THE MAGIC ONE",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-man-concentrating-7147/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-writing-on-a-white-board-3096/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "Cross-subtract, multiply the gaps. 97 x 96 = 9312."
+  },
+  {
+   "narration": "Recap: times eleven, squares ending in five, the ten-percent trick, nines on your fingers, halve and double — and the near-a-hundred finale. Practice one a day and your calculator gets lonely.",
+   "callout": [
+    "Ten Tricks.",
+    "One Brain."
+   ],
+   "kicker": "RECAP",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-pupils-studying-outdoors-6413/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-student-doing-her-marketing-homework-835/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-focused-student-with-digital-devices/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "Ten tricks, and your calculator gets lonely."
+  },
+  {
+   "narration": "If your brain feels faster already, like and subscribe — a new math trick every day. Follow at SumThing Math.",
+   "callout": [
+    "Follow @SumThingMath"
+   ],
+   "kicker": "",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-students-studying-outdoors-6203/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "Like + subscribe for a new trick daily."
+  }
+ ]
+}

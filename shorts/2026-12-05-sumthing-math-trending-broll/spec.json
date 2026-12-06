@@ -1,0 +1,104 @@
+{
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "bg": [
+  76,
+  29,
+  149
+ ],
+ "channel": "SumThing Math",
+ "handle": "@SumThingMath",
+ "tagline": "daily math tricks",
+ "slug": "2026-12-05-sumthing-math-trending-broll",
+ "title": "69-Year-Old Math Puzzle SOLVED — The Answer Is Just 8",
+ "caption": "Hadwiger's covering conjecture asked since 1957: how many shrunken copies of a solid shape does it take to cover the original? This month, Google Research and University of Illinois researchers proved the 3D answer is exactly 8 — with help from an experimental Gemini AI system, and the proof computer-checked (a preprint, still awaiting peer review). How many copies would you have guessed? Follow @SumThingMath for daily math! https://linktr.ee/sumthingdata #Math #MathNews #Geometry #AI #Puzzle",
+ "pin_comment": "Before the reveal — how many copies would YOU have guessed: 8, 14, or way more?",
+ "segments": [
+  {
+   "narration": "How many shrunken copies of a shape does it take to cover the original?",
+   "callout": [
+    "SHRINK A SHAPE.",
+    "COVER IT WITH",
+    "TINY COPIES."
+   ],
+   "kicker": "SUMTHING MATH  •  TRENDING",
+   "clip": "https://cdn.coverr.co/videos/coverr-drawing-a-cube-1525/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Mathematicians asked that question in 1957 — and nobody could answer it.",
+   "callout": [
+    "A 69-YEAR-OLD",
+    "PUZZLE"
+   ],
+   "kicker": "SINCE 1957",
+   "clip": "https://cdn.coverr.co/videos/coverr-a-man-carefully-reading-a-book-at-night-5418/720p.mp4",
+   "clip_start": 2,
+   "crop": "left"
+  },
+  {
+   "narration": "Until this month — when an AI helped crack it.",
+   "callout": [
+    "UNTIL",
+    "THIS MONTH..."
+   ],
+   "kicker": "SUMTHING MATH  •  TRENDING",
+   "clip": "https://cdn.coverr.co/videos/coverr-developing-coding-sequences-3909/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "The best proven answer kept dropping: 34 copies, then 20, then 16, then 14.",
+   "callout": [
+    "34, 20, 16,",
+    "THEN 14"
+   ],
+   "kicker": "THE SCOREBOARD",
+   "clip": "https://cdn.coverr.co/videos/coverr-typing-numbers-on-a-keyboard-2806/720p.mp4",
+   "clip_start": 1,
+   "crop": "right"
+  },
+  {
+   "narration": "Researchers at Google and the University of Illinois just proved the answer is 8.",
+   "callout": [
+    "THE ANSWER",
+    "IS 8"
+   ],
+   "kicker": "THE BREAKTHROUGH",
+   "clip": "https://cdn.coverr.co/videos/coverr-writing-on-a-white-board-3096/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Eight shrunken copies can cover any solid shape — and a computer checked every step of the proof.",
+   "callout": [
+    "ANY SOLID SHAPE",
+    "8 COPIES"
+   ],
+   "kicker": "MACHINE-CHECKED",
+   "clip": "https://cdn.coverr.co/videos/coverr-sketching-a-3d-rectangle-547/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "69 years of guessing, and the answer was 8 all along — so tell me, how many copies did YOU guess?",
+   "callout": [
+    "THE ANSWER",
+    "WAS 8..."
+   ],
+   "kicker": "FULL CIRCLE",
+   "clip": "https://cdn.coverr.co/videos/coverr-organizing-flashcards-4670/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  }
+ ]
+}

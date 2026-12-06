@@ -1,0 +1,104 @@
+{
+ "accent": [
+  255,
+  199,
+  0
+ ],
+ "accent2": [
+  255,
+  107,
+  107
+ ],
+ "bg": [
+  30,
+  18,
+  48
+ ],
+ "channel": "InkSprocket",
+ "handle": "@InkSprocket",
+ "tagline": "daily cartoons & stories",
+ "slug": "2026-12-05-inksprocket-trending-broll",
+ "title": "This Cartoon Made $1 BILLION — Then Took Over Netflix",
+ "caption": "The Super Mario Galaxy Movie arrived on Netflix on November 30 and hit #1 on the U.S. movie chart a day later — after a $1.013 billion theatrical run that made it the first film of 2026 to cross a billion and only the 16th animated film ever to do it. Theaters or couch — where did you watch it? Follow @InkSprocket for daily animation! https://linktr.ee/sumthingdata #Animation #Mario #Netflix #Movies #Cartoon",
+ "pin_comment": "Theaters or couch — where did YOU watch Mario's galaxy adventure first?",
+ "segments": [
+  {
+   "narration": "A cartoon movie just beat every live-action film on Netflix.",
+   "callout": [
+    "A CARTOON JUST",
+    "BEAT EVERY",
+    "LIVE-ACTION FILM"
+   ],
+   "kicker": "INKSPROCKET  •  TRENDING",
+   "clip": "https://cdn.coverr.co/videos/coverr-a-man-watches-an-animated-video-1415/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "The Super Mario Galaxy Movie landed on Netflix on November 30th.",
+   "callout": [
+    "MARIO HITS",
+    "NETFLIX"
+   ],
+   "kicker": "NOVEMBER 30",
+   "clip": "https://cdn.coverr.co/videos/coverr-using-a-tv-remote-7585/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "But wait — it gets better.",
+   "callout": [
+    "BUT WAIT...",
+    "IT GETS BETTER"
+   ],
+   "kicker": "INKSPROCKET  •  TRENDING",
+   "clip": "https://cdn.coverr.co/videos/coverr-popcorn-flying-from-a-box-with-a-red-background-9217/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "By December 1st, it was number one on the U.S. movie chart.",
+   "callout": [
+    "#1 IN",
+    "AMERICA"
+   ],
+   "kicker": "DECEMBER 1",
+   "clip": "https://cdn.coverr.co/videos/coverr-a-woman-watching-tv-3282/720p.mp4",
+   "clip_start": 2,
+   "crop": "right"
+  },
+  {
+   "narration": "Before streaming, it earned 1.013 billion dollars in theaters worldwide.",
+   "callout": [
+    "$1.013 BILLION",
+    "WORLDWIDE"
+   ],
+   "kicker": "THE THEATER RUN",
+   "clip": "https://cdn.coverr.co/videos/coverr-a-striped-colored-black-box-slowly-falls-and-popcorn-falls-out-3024/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "It was the first movie of 2026 to cross a billion — and only the 16th cartoon ever to do it.",
+   "callout": [
+    "FIRST OF 2026",
+    "16TH CARTOON EVER"
+   ],
+   "kicker": "THE RECORD BOOK",
+   "clip": "https://cdn.coverr.co/videos/coverr-drawing-in-a-notebook-6453/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "From a billion-dollar theater run to number one at home — which is why everybody's watching it again tonight.",
+   "callout": [
+    "#1 AGAIN",
+    "TONIGHT..."
+   ],
+   "kicker": "FULL CIRCLE",
+   "clip": "https://cdn.coverr.co/videos/coverr-an-old-man-sitting-on-the-couch-watching-television-358/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  }
+ ]
+}

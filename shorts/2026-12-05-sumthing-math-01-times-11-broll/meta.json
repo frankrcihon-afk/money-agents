@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-05-sumthing-math-01-times-11-broll",
+  "title": "Multiply ANY 2-Digit Number by 11 in 3 SECONDS",
+  "channel": "SumThing Math",
+  "handle": "@SumThingMath",
+  "duration": 34.97,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-05-sumthing-math-01-times-11-broll/2026-12-05-sumthing-math-01-times-11-broll.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "42 \u00d7 11 in 3 seconds, no calculator: add the digits (4+2=6) and stick the 6 between them \u2192 462. If the digits add to 10+, carry the one: 67 \u00d7 11 = 737. Try 35 \u00d7 11 in the comments! Follow / subscribe / like @SumThingMath for daily math tricks \u2014 https://linktr.ee/sumthingdata #Math #MentalMath #LearnMath #MathTricks #MathTok",
+  "pin_comment": "What did you get for 35 \u00d7 11? First one right gets a shoutout in my head.",
+  "format": "broll-v2",
+  "segment_durations": [
+    3.816,
+    5.208,
+    0.888,
+    9.072,
+    7.296,
+    3.792,
+    4.92
+  ],
+  "clips": [
+    {
+      "file": "coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/720p.mp4"
+    },
+    {
+      "file": "coverr-close-up-of-handwriting-in-notebook.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-close-up-of-handwriting-in-notebook/720p.mp4"
+    },
+    {
+      "file": "coverr-a-guy-erases-writing-from-the-whiteboard-7544.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-guy-erases-writing-from-the-whiteboard-7544/720p.mp4"
+    },
+    {
+      "file": "coverr-writing-on-a-whiteboard-9156.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-writing-on-a-whiteboard-9156/720p.mp4"
+    },
+    {
+      "file": "coverr-female-student-writing-out-notes-4305.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-female-student-writing-out-notes-4305/720p.mp4"
+    },
+    {
+      "file": "coverr-a-girl-writes-on-the-sticky-note-2469.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-girl-writes-on-the-sticky-note-2469/720p.mp4"
+    },
+    {
+      "file": "coverr-taking-numbers-out-of-a-bag-7890.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-taking-numbers-out-of-a-bag-7890/720p.mp4"
+    }
+  ]
+}

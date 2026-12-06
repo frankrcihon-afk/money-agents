@@ -1,0 +1,257 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "duration_range": [
+  120,
+  300
+ ],
+ "longform": true,
+ "endcard_line": "New videos every day.",
+ "accent": [
+  255,
+  176,
+  32
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "bg": [
+  18,
+  38,
+  66
+ ],
+ "channel": "Coupler & Cockpit",
+ "handle": "@CouplerAndCockpit",
+ "tagline": "daily planes & trains",
+ "slug": "2026-12-05-longform-coupler-plane-vs-train-broll",
+ "title": "NYC to Boston: Plane vs Train — Who ACTUALLY Wins?",
+ "caption": "NYC to Boston, door to door: does the plane or the train actually win? We timed the whole trip — airport tax, security lines, Acela legroom and all. Plane or train — what would YOU pick? Follow @CouplerAndCockpit for daily aviation & trains! https://linktr.ee/sumthingdata #Trains #Aviation #Amtrak #Acela #Travel",
+ "pin_comment": "Plane or train — what would YOU pick for NYC to Boston?",
+ "segments": [
+  {
+   "narration": "Here's the result before we start: door to door, the train beats the plane from New York to Boston. And the reason is step one — the clock doesn't start at the runway, it starts at your front door.",
+   "callout": [
+    "The Train Wins",
+    "Door to Door"
+   ],
+   "kicker": "THE RESULT",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-new-york-city-skyline-2410/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-train-tracks-3223/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-plane-over-manhattan-7270/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "Door to door, the train beats the plane."
+  },
+  {
+   "narration": "Step one: the real clock. A flight is about an hour in the air — but add getting to the airport, security, boarding, and getting out of Logan, and it's three-plus hours of your day. The train leaves from the middle of Manhattan.",
+   "callout": [
+    "The Clock Starts",
+    "at Your Door"
+   ],
+   "kicker": "1 OF 6  •  THE CLOCK",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-grand-central-clock-1793/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-man-checking-the-time-on-his-watch-3435/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "The flight is 1 hour. The trip is 3+."
+  },
+  {
+   "narration": "Step two: the train. Amtrak's Acela runs Penn Station to South Station in about three and a half hours, downtown to downtown. You walk on minutes before departure, and there's real legroom and Wi-Fi the whole way.",
+   "callout": [
+    "Acela: 3.5 Hours",
+    "City Center to Center"
+   ],
+   "kicker": "2 OF 6  •  THE TRAIN",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-grand-central-terminal-6763/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-subway-arriving-in-nyc-4114/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-women-on-a-train-8841/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "Downtown to downtown. Walk on, sit down."
+  },
+  {
+   "narration": "Step three: the plane. The shuttle is genuinely fast once you're airborne — but the airport is the tax. Security lines, boarding queues, taxiing, and the ride back into Boston eat the entire time advantage.",
+   "callout": [
+    "The Shuttle: Fast",
+    "in the Air, Slow Everywhere Else"
+   ],
+   "kicker": "3 OF 6  •  THE PLANE",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-planes-heading-to-the-runway-8804/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-men-waiting-for-a-flight-1204/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-plane-landing-in-india-3496/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "Fast in the air. Slow everywhere else."
+  },
+  {
+   "narration": "Step four: the cost. Booked early, the train is often the cheaper ticket. Booked late, both hurt — but the train never charges you for a bag, a seat choice, or a bottle of water.",
+   "callout": [
+    "Price: It's Closer",
+    "Than You Think"
+   ],
+   "kicker": "4 OF 6  •  THE COST",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-suitcases-at-the-airport-7979/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-man-counting-money-9403/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-walking-with-suitcase-4717/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "Booked early, the train usually wins on price."
+  },
+  {
+   "narration": "Step five: the ride itself. On the train you can open a laptop at your seat from minute one and work for three straight hours. On the plane, you're folded into a middle seat with your tray table up.",
+   "callout": [
+    "Comfort: Work",
+    "the Whole Way"
+   ],
+   "kicker": "5 OF 6  •  THE RIDE",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-texting-on-the-train-2415/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-typing-on-a-laptop-keyboard-8013/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-fastening-seat-belt-on-airplane-7278/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "Three hours of real work — or none."
+  },
+  {
+   "narration": "And the twist, saved for last: the plane does win — when you're connecting onward. If Boston is just a layover to somewhere else, fly. But city center to city center, the train takes the crown.",
+   "callout": [
+    "The Twist: When",
+    "the Plane Wins"
+   ],
+   "kicker": "6 OF 6  •  THE VERDICT",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-airplane-in-the-sky-187/1080p.mp4",
+     "clip_start": 1.6,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-canadian-airplane-flying-8789/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-moving-train-6272/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "Connecting onward? Fly. Otherwise, ride the rails."
+  },
+  {
+   "narration": "Recap: the flight wins the air, the train wins the day. Downtown to downtown, with no security line and room to work, Acela takes New York to Boston.",
+   "callout": [
+    "Train Wins",
+    "Door to Door"
+   ],
+   "kicker": "RECAP",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-timelapse-of-grand-central-station-7681/1080p.mp4",
+     "clip_start": 1.4,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-train-in-the-woods-2841/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-new-york-city-landscape-7247/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "The flight wins the air. The train wins the day."
+  },
+  {
+   "narration": "If you love machines that move, like and subscribe — new plane and train stories every day. Follow at Coupler and Cockpit.",
+   "callout": [
+    "Follow @CouplerAndCockpit"
+   ],
+   "kicker": "",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-sunset-from-a-train-3777/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ],
+   "caption_text": "Like + subscribe for daily machine stories."
+  }
+ ]
+}

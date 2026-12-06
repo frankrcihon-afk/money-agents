@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-05-sumthing-math-trending-broll",
+  "title": "69-Year-Old Math Puzzle SOLVED \u2014 The Answer Is Just 8",
+  "channel": "SumThing Math",
+  "handle": "@SumThingMath",
+  "duration": 33.666,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-05-sumthing-math-trending-broll/2026-12-05-sumthing-math-trending-broll.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "Hadwiger's covering conjecture asked since 1957: how many shrunken copies of a solid shape does it take to cover the original? This month, Google Research and University of Illinois researchers proved the 3D answer is exactly 8 \u2014 with help from an experimental Gemini AI system, and the proof computer-checked (a preprint, still awaiting peer review). How many copies would you have guessed? Follow @SumThingMath for daily math! https://linktr.ee/sumthingdata #Math #MathNews #Geometry #AI #Puzzle",
+  "pin_comment": "Before the reveal \u2014 how many copies would YOU have guessed: 8, 14, or way more?",
+  "format": "broll-v2",
+  "segment_durations": [
+    4.084,
+    4.71,
+    2.902,
+    5.163,
+    4.989,
+    5.337,
+    6.45
+  ],
+  "clips": [
+    {
+      "file": "coverr-drawing-a-cube-1525.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-drawing-a-cube-1525/720p.mp4"
+    },
+    {
+      "file": "coverr-a-man-carefully-reading-a-book-at-night-5418.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-man-carefully-reading-a-book-at-night-5418/720p.mp4"
+    },
+    {
+      "file": "coverr-developing-coding-sequences-3909.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-developing-coding-sequences-3909/720p.mp4"
+    },
+    {
+      "file": "coverr-typing-numbers-on-a-keyboard-2806.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-typing-numbers-on-a-keyboard-2806/720p.mp4"
+    },
+    {
+      "file": "coverr-writing-on-a-white-board-3096.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-writing-on-a-white-board-3096/720p.mp4"
+    },
+    {
+      "file": "coverr-sketching-a-3d-rectangle-547.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-sketching-a-3d-rectangle-547/720p.mp4"
+    },
+    {
+      "file": "coverr-organizing-flashcards-4670.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-organizing-flashcards-4670/720p.mp4"
+    }
+  ]
+}

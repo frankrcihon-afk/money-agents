@@ -1,0 +1,100 @@
+{
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "bg": [
+  76,
+  29,
+  149
+ ],
+ "channel": "SumThing Math",
+ "handle": "@SumThingMath",
+ "tagline": "daily math tricks",
+ "slug": "2026-12-05-sumthing-math-01-times-11-broll",
+ "title": "Multiply ANY 2-Digit Number by 11 in 3 SECONDS",
+ "caption": "42 × 11 in 3 seconds, no calculator: add the digits (4+2=6) and stick the 6 between them → 462. If the digits add to 10+, carry the one: 67 × 11 = 737. Try 35 × 11 in the comments! Follow / subscribe / like @SumThingMath for daily math tricks — https://linktr.ee/sumthingdata #Math #MentalMath #LearnMath #MathTricks #MathTok",
+ "pin_comment": "What did you get for 35 × 11? First one right gets a shoutout in my head.",
+ "segments": [
+  {
+   "narration": "42 times 11. Answer in 3 seconds — no calculator.",
+   "callout": [
+    "42 × 11 = ?",
+    "IN 3 SECONDS"
+   ],
+   "kicker": "SUMTHING MATH",
+   "clip": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Here's the trick: add the two digits. 4 plus 2 is 6. Now stick the 6 between them.",
+   "callout": [
+    "ADD THE DIGITS",
+    "4 + 2 = 6"
+   ],
+   "kicker": "THE TRICK",
+   "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-handwriting-in-notebook/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "But here's the catch.",
+   "callout": [
+    "BUT HERE'S",
+    "THE CATCH..."
+   ],
+   "kicker": "SUMTHING MATH",
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-erases-writing-from-the-whiteboard-7544/720p.mp4",
+   "clip_start": 1,
+   "crop": "right"
+  },
+  {
+   "narration": "42 becomes 4-6-2. That's 462. Check it — 42 times 11 IS 462.",
+   "callout": [
+    "42 → 462"
+   ],
+   "kicker": "THE ANSWER",
+   "clip": "https://cdn.coverr.co/videos/coverr-writing-on-a-whiteboard-9156/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "What if the digits add up to 10 or more? Carry the one. 67 times 11: 6 plus 7 is 13.",
+   "callout": [
+    "6 + 7 = 13"
+   ],
+   "kicker": "WHAT IF IT CARRIES?",
+   "clip": "https://cdn.coverr.co/videos/coverr-female-student-writing-out-notes-4305/720p.mp4",
+   "clip_start": 3,
+   "crop": "right"
+  },
+  {
+   "narration": "Put the 3 in the middle, carry the 1: 737. Done.",
+   "callout": [
+    "PUT 3 IN",
+    "THE MIDDLE"
+   ],
+   "kicker": "CARRY THE ONE",
+   "clip": "https://cdn.coverr.co/videos/coverr-a-girl-writes-on-the-sticky-note-2469/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Try it on 35 times 11… and that's the trick that makes you look like a human calculator.",
+   "callout": [
+    "TRY 35 × 11..."
+   ],
+   "kicker": "YOUR TURN",
+   "clip": "https://cdn.coverr.co/videos/coverr-taking-numbers-out-of-a-bag-7890/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  }
+ ]
+}
