@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-06-sumthing-data-xlookup",
+  "title": "Stop Using VLOOKUP \u2014 XLOOKUP Fixes It in ONE Formula",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "duration": 32.167,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-06-sumthing-data-xlookup/2026-12-06-sumthing-data-xlookup.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "VLOOKUP only looks right, defaults to approximate match, and hands you #N/A when it can't find anything. XLOOKUP \u2014 shipped for Microsoft 365 in 2020 \u2014 searches left or right, defaults to exact match, and lets you write your own 'Not found' message as the fourth argument. One formula: =XLOOKUP(A2, B:B, C:C, \"Not found\"). Are you still on VLOOKUP, or have you switched? Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata #Excel #XLOOKUP #VLOOKUP #DataAnalytics #LearnExcel",
+  "pin_comment": "Are you still on VLOOKUP \u2014 or have you already switched to XLOOKUP?",
+  "format": "broll-v2",
+  "segment_durations": [
+    3.876,
+    3.945,
+    4.85,
+    5.337,
+    4.328,
+    5.824,
+    3.98
+  ],
+  "clips": [
+    {
+      "file": "coverr-close-up-of-a-man-typing-on-the-keyboard-4926.mp4",
+      "source": "coverr-close-up-of-a-man-typing-on-the-keyboard-4926.mp4"
+    },
+    {
+      "file": "coverr-a-man-working-on-a-laptop-at-the-office-9085.mp4",
+      "source": "coverr-a-man-working-on-a-laptop-at-the-office-9085.mp4"
+    },
+    {
+      "file": "coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553.mp4",
+      "source": "coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553.mp4"
+    },
+    {
+      "file": "coverr-a-trader-looking-upset-because-of-a-failure-in-his-analyses-6797.mp4",
+      "source": "coverr-a-trader-looking-upset-because-of-a-failure-in-his-analyses-6797.mp4"
+    },
+    {
+      "file": "coverr-close-up-of-woman-typing-4707.mp4",
+      "source": "coverr-close-up-of-woman-typing-4707.mp4"
+    },
+    {
+      "file": "coverr-a-busy-worker-working-on-a-modern-laptop-2893.mp4",
+      "source": "coverr-a-busy-worker-working-on-a-modern-laptop-2893.mp4"
+    },
+    {
+      "file": "coverr-a-casual-man-typing-on-a-laptop-9754.mp4",
+      "source": "coverr-a-casual-man-typing-on-a-laptop-9754.mp4"
+    }
+  ]
+}
