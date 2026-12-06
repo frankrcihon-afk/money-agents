@@ -1,52 +1,52 @@
 {
   "slug": "2026-12-05-coupler-cockpit-broll-extra",
-  "title": "Why the 737's Engines Are FLAT on the Bottom",
+  "title": "1.26 MILLION People Took the Train for Thanksgiving \u2014 A Record",
   "channel": "Coupler & Cockpit",
   "handle": "@CouplerAndCockpit",
-  "duration": 29.375,
+  "duration": 31.443,
   "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-05-coupler-cockpit-broll-extra/2026-12-05-coupler-cockpit-broll-extra.mp4",
   "width": 720,
   "height": 1280,
-  "caption": "The 737 sits so low that a bigger round engine would scrape the runway \u2014 so Boeing squashed the bottom of the nacelle flat. Pilots call it the hamster engine. What's the weirdest design fix YOU know of? Follow / subscribe / like @CouplerAndCockpit for daily planes & trains \u2014 https://linktr.ee/sumthingdata #Aviation #Boeing737 #Planes #Engineering",
-  "pin_comment": "What's the weirdest design fix you know of on a plane or train?",
+  "caption": "Amtrak just broke its Thanksgiving ridership record for the THIRD straight year: 1,264,000 riders. Penn Station alone moved 416,783, and Washington Union Station passed 200,000 Thanksgiving riders for the first time ever. Did YOU ride? Follow / subscribe / like @CouplerAndCockpit for daily planes & trains \u2014 https://linktr.ee/sumthingdata #Trains #Amtrak #Railway #TrainTravel",
+  "pin_comment": "Did you take the train this Thanksgiving \u2014 or were you stuck in airport lines instead?",
   "format": "broll-v2",
   "segment_durations": [
-    4.397,
-    4.78,
-    3.98,
-    3.597,
     4.258,
-    3.702,
-    4.606
+    5.024,
+    3.458,
+    4.015,
+    5.302,
+    4.432,
+    4.954
   ],
   "clips": [
     {
-      "file": "coverr-plane-engine-in-the-air-2809.mp4",
-      "source": "https://cdn.coverr.co/videos/coverr-plane-engine-in-the-air-2809/720p.mp4"
+      "file": "coverr-crowded-subway-in-new-york-8207.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-crowded-subway-in-new-york-8207/720p.mp4"
     },
     {
-      "file": "coverr-delta-air-lines-7276.mp4",
-      "source": "https://cdn.coverr.co/videos/coverr-delta-air-lines-7276/720p.mp4"
+      "file": "coverr-subway-arriving-in-nyc-4114.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-subway-arriving-in-nyc-4114/720p.mp4"
     },
     {
-      "file": "1d.webm",
-      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Boeing_737%27s_Reverse_Thrust.webm"
+      "file": "coverr-blue-subway-departing-5836.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-blue-subway-departing-5836/720p.mp4"
     },
     {
-      "file": "coverr-planes-heading-to-the-runway-8804.mp4",
-      "source": "https://cdn.coverr.co/videos/coverr-planes-heading-to-the-runway-8804/720p.mp4"
+      "file": "coverr-hoboken-station-946.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-hoboken-station-946/720p.mp4"
     },
     {
-      "file": "coverr-boarding-a-plane-5868.mp4",
-      "source": "https://cdn.coverr.co/videos/coverr-boarding-a-plane-5868/720p.mp4"
+      "file": "coverr-berlin-underground-train-7268.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-berlin-underground-train-7268/720p.mp4"
     },
     {
-      "file": "6e.webm",
-      "source": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Boeing_737-8AS%2C_Ryanair%2C_MXP-SOF.webm"
+      "file": "coverr-a-train-surrounded-by-snow-enters-a-tunnel-5227.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-train-surrounded-by-snow-enters-a-tunnel-5227/720p.mp4"
     },
     {
-      "file": "coverr-planes-at-the-airport-1097.mp4",
-      "source": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/720p.mp4"
+      "file": "coverr-subway-timelapse-7958.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-subway-timelapse-7958/720p.mp4"
     }
   ]
 }

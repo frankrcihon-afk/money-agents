@@ -1,23 +1,23 @@
 {
   "slug": "2026-12-05-sumthing-math-broll-extra",
-  "title": "Multiply 98 x 97 in Your Head \u2014 No Calculator",
+  "title": "An AI Just Claimed to Solve a 100-Year Math Mystery",
   "channel": "SumThing Math",
   "handle": "@SumThingMath",
-  "duration": 31.958,
+  "duration": 33.791,
   "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-05-sumthing-math-broll-extra/2026-12-05-sumthing-math-broll-extra.mp4",
   "width": 720,
   "height": 1280,
-  "caption": "98 x 97 without a calculator: both sit under 100 (2 under, 3 under). Cross-subtract: 98 - 3 = 95. Multiply the gaps: 2 x 3 = 06. Answer: 9506. Try 96 x 98 in the comments! Follow / subscribe / like @SumThingMath for daily math tricks \u2014 https://linktr.ee/sumthingdata #Math #MentalMath #MathTricks #LearnMath",
-  "pin_comment": "What do you get for 96 x 98? First right answer gets bragging rights.",
+  "caption": "On Dec 4, OpenAI posted six papers (177-page lead) claiming the smooth 4D Poincare conjecture is FALSE \u2014 exotic 4D spheres exist. As of Dec 5, no topologist has publicly verified it; an outside automated check did accept the Lean formalization. Claimed is not proven. Do YOU trust it? Follow / subscribe / like @SumThingMath for daily math tricks \u2014 https://linktr.ee/sumthingdata #Math #Poincare #AI #MathNews",
+  "pin_comment": "Do you trust an AI math proof nobody has checked yet \u2014 yes, no, or only with the computer check?",
   "format": "broll-v2",
   "segment_durations": [
-    3.98,
-    4.015,
-    4.154,
-    5.128,
-    4.571,
-    5.232,
-    4.815
+    4.363,
+    6.276,
+    5.337,
+    3.597,
+    4.189,
+    5.302,
+    4.71
   ],
   "clips": [
     {
@@ -25,12 +25,16 @@
       "source": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/720p.mp4"
     },
     {
-      "file": "coverr-calculating-expenses-with-cash-and-calculator.mp4",
-      "source": "https://cdn.coverr.co/videos/coverr-calculating-expenses-with-cash-and-calculator/720p.mp4"
+      "file": "coverr-female-student-writing-out-notes-4305.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-female-student-writing-out-notes-4305/720p.mp4"
     },
     {
       "file": "coverr-close-up-of-handwriting-in-notebook.mp4",
       "source": "https://cdn.coverr.co/videos/coverr-close-up-of-handwriting-in-notebook/720p.mp4"
+    },
+    {
+      "file": "coverr-a-trader-writing-analytical-data-in-a-notebook-652.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-trader-writing-analytical-data-in-a-notebook-652/720p.mp4"
     },
     {
       "file": "coverr-a-guy-erases-writing-from-the-whiteboard-7544.mp4",
@@ -41,12 +45,8 @@
       "source": "https://cdn.coverr.co/videos/coverr-pencil-writing-and-erasing-7073/720p.mp4"
     },
     {
-      "file": "coverr-a-trader-writing-analytical-data-in-a-notebook-652.mp4",
-      "source": "https://cdn.coverr.co/videos/coverr-a-trader-writing-analytical-data-in-a-notebook-652/720p.mp4"
-    },
-    {
-      "file": "coverr-female-student-writing-out-notes-4305.mp4",
-      "source": "https://cdn.coverr.co/videos/coverr-female-student-writing-out-notes-4305/720p.mp4"
+      "file": "coverr-calculating-expenses-with-cash-and-calculator.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-calculating-expenses-with-cash-and-calculator/720p.mp4"
     }
   ]
 }

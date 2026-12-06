@@ -1,25 +1,29 @@
 {
   "slug": "2026-12-05-inksprocket-broll-extra",
-  "title": "Cartoons Only Move at 12 Frames a Second \u2014 On Purpose",
+  "title": "Disney Rebuilt 80% of This Movie \u2014 It Still Flopped",
   "channel": "InkSprocket",
   "handle": "@InkSprocket",
-  "duration": 30.417,
+  "duration": 32.974,
   "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-05-inksprocket-broll-extra/2026-12-05-inksprocket-broll-extra.mp4",
   "width": 720,
   "height": 1280,
-  "caption": "Classic cartoons were drawn 'on twos' \u2014 12 drawings per second instead of 24 \u2014 and squash & stretch did the rest. Did you ever notice? Which cartoon's movement do YOU love most? Follow / subscribe / like @InkSprocket for daily cartoons & stories \u2014 https://linktr.ee/sumthingdata #Animation #Cartoon #Drawing #AnimationFacts",
-  "pin_comment": "Which cartoon's movement do you love most \u2014 and can you spot the squash & stretch now?",
+  "caption": "Disney's Hexed was reportedly reworked 80% over nine months (per The Hollywood Reporter), cost $200M+, then opened to $32M over Thanksgiving against ~$45M expected \u2014 even with an A- CinemaScore. Would YOU give a rebuilt movie a chance? Follow / subscribe / like @InkSprocket for daily cartoons & stories \u2014 https://linktr.ee/sumthingdata #Animation #Disney #Cartoon #BoxOffice",
+  "pin_comment": "If a studio rebuilt 80% of a movie, would you give it a chance \u2014 or is that a red flag?",
   "format": "broll-v2",
   "segment_durations": [
-    2.902,
-    5.232,
-    4.084,
-    4.154,
-    5.58,
-    3.597,
-    4.85
+    4.119,
+    4.293,
+    4.432,
+    4.432,
+    4.606,
+    5.128,
+    5.963
   ],
   "clips": [
+    {
+      "file": "coverr-close-up-of-an-artist-at-a-drawing-process-6147.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-close-up-of-an-artist-at-a-drawing-process-6147/720p.mp4"
+    },
     {
       "file": "coverr-drawing-a-portrait-1909.mp4",
       "source": "https://cdn.coverr.co/videos/coverr-drawing-a-portrait-1909/720p.mp4"
@@ -37,16 +41,12 @@
       "source": "https://cdn.coverr.co/videos/coverr-flicking-through-notebook-pages-827/720p.mp4"
     },
     {
-      "file": "coverr-sketching-a-3d-rectangle-547.mp4",
-      "source": "https://cdn.coverr.co/videos/coverr-sketching-a-3d-rectangle-547/720p.mp4"
-    },
-    {
       "file": "coverr-girl-drawing-in-a-notebook-7110.mp4",
       "source": "https://cdn.coverr.co/videos/coverr-girl-drawing-in-a-notebook-7110/720p.mp4"
     },
     {
-      "file": "coverr-drawing-a-cube-1525.mp4",
-      "source": "https://cdn.coverr.co/videos/coverr-drawing-a-cube-1525/720p.mp4"
+      "file": "coverr-sketching-a-3d-rectangle-547.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-sketching-a-3d-rectangle-547/720p.mp4"
     }
   ]
 }

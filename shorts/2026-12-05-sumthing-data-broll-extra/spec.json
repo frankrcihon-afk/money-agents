@@ -18,80 +18,80 @@
   42,
   74
  ],
- "title": "Your Excel Formula BREAKS When You Drag It \u2014 The F4 Fix",
- "caption": "Your formula works in row 1 and breaks by row 50 because Excel drags the reference cell down with it. F4 adds the $ signs and locks it. Which Excel shortcut saves YOU the most time? Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata #Excel #DataAnalytics #LearnExcel #SpreadsheetTips",
- "pin_comment": "Which Excel shortcut saves you the most time \u2014 F4, or something else?",
+ "title": "Excel Just Killed the Lookup Table \u2014 11 NEW Functions",
+ "caption": "Microsoft announced 11 new Excel functions on Dec 1: ENTITY turns one cell into a whole record (name, price, supplier...), dot functions read its fields \u2014 =A2.Currency \u2014 and .SetFields() adds more. Rolling out to Insiders now. Would YOU ditch the lookup table? Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata #Excel #DataAnalytics #MicrosoftExcel #LearnExcel",
+ "pin_comment": "Would you ditch your lookup tables for ENTITY cells \u2014 or is this a gimmick?",
  "segments": [
   {
-   "narration": "Your Excel formula works once, then breaks the second you drag it down.",
+   "narration": "Excel just got eleven new functions, and one of them kills the lookup table.",
    "callout": [
-    "IT WORKS ONCE,",
-    "THEN BREAKS"
+    "11 NEW",
+    "FUNCTIONS"
    ],
    "clip": "https://cdn.coverr.co/videos/coverr-a-man-working-on-a-laptop-at-the-office-9085/720p.mp4",
-   "clip_start": 2,
+   "clip_start": 4,
    "crop": "center",
-   "kicker": "EXCEL IN 30 SECONDS"
+   "kicker": "EXCEL NEWS"
   },
   {
-   "narration": "The total is right in row one, and total nonsense by row fifty.",
+   "narration": "Announced December first: ENTITY, nine dot functions, and FORMATNUMBER.",
    "callout": [
-    "RIGHT IN ROW 1",
-    "WRONG BY ROW 50"
+    "ENTITY",
+    "IS HERE"
    ],
    "clip": "https://cdn.coverr.co/videos/coverr-organizing-monthly-bills/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "An entity is one cell that secretly holds a whole record: name, price, supplier, region.",
+   "callout": [
+    "1 CELL =",
+    "WHOLE RECORD"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-focused-worker-working-on-a-laptop-6221/720p.mp4",
    "clip_start": 3,
    "crop": "center"
   },
   {
-   "narration": "Excel drags the tax-rate cell down too, one row for every row you drag.",
+   "narration": "No more five lookup columns. Type the cell, add a dot, pick the field.",
    "callout": [
-    "EXCEL DRAGS",
-    "THE CELL TOO"
+    "NO MORE",
+    "LOOKUP COLUMNS"
    ],
    "clip": "https://cdn.coverr.co/videos/coverr-fingers-typing-on-a-laptop-775/720p.mp4",
+   "clip_start": 10,
+   "crop": "center",
+   "kicker": "THE TRICK"
+  },
+  {
+   "narration": "Equals A2 dot Currency pulls the currency straight out of the cell.",
+   "callout": [
+    "=A2.Currency",
+    "JUST LIKE THAT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-a-man-typing-on-the-keyboard-4926/720p.mp4",
    "clip_start": 6,
    "crop": "center"
   },
   {
-   "narration": "But one key freezes it solid: F4.",
+   "narration": "Need another field? Dot SetFields adds it, without touching your source table.",
    "callout": [
-    "ONE KEY:",
-    "F4"
+    ".SetFields()",
+    "ADDS IT"
    ],
    "clip": "https://cdn.coverr.co/videos/coverr-male-hands-typing-7847/720p.mp4",
-   "clip_start": 4,
-   "crop": "center",
-   "kicker": "THE FIX"
-  },
-  {
-   "narration": "Tap F4 and dollar signs lock the cell, so B2 never moves again.",
-   "callout": [
-    "$B$2",
-    "LOCKED FOREVER"
-   ],
-   "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-a-man-typing-on-the-keyboard-4926/720p.mp4",
-   "clip_start": 4,
+   "clip_start": 7,
    "crop": "center"
   },
   {
-   "narration": "Drag it down ten thousand rows, and every row still uses the same tax rate.",
+   "narration": "Rolling out to Insiders now \u2014 one cell just replaced your lookup table.",
    "callout": [
-    "10,000 ROWS",
-    "ONE TAX RATE"
-   ],
-   "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4",
-   "clip_start": 1,
-   "crop": "center"
-  },
-  {
-   "narration": "Lock the cell that must never move, and your formula stops breaking when you drag it.",
-   "callout": [
-    "LOCK IT",
-    "NO MORE BREAKING"
+    "ROLLING OUT",
+    "NOW"
    ],
    "clip": "https://cdn.coverr.co/videos/coverr-a-woman-typing-on-a-laptop-3645/720p.mp4",
-   "clip_start": 8,
+   "clip_start": 12,
    "crop": "right"
   }
  ]

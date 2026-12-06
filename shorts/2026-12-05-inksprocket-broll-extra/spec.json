@@ -18,80 +18,80 @@
   18,
   48
  ],
- "title": "Cartoons Only Move at 12 Frames a Second \u2014 On Purpose",
- "caption": "Classic cartoons were drawn 'on twos' \u2014 12 drawings per second instead of 24 \u2014 and squash & stretch did the rest. Did you ever notice? Which cartoon's movement do YOU love most? Follow / subscribe / like @InkSprocket for daily cartoons & stories \u2014 https://linktr.ee/sumthingdata #Animation #Cartoon #Drawing #AnimationFacts",
- "pin_comment": "Which cartoon's movement do you love most \u2014 and can you spot the squash & stretch now?",
+ "title": "Disney Rebuilt 80% of This Movie \u2014 It Still Flopped",
+ "caption": "Disney's Hexed was reportedly reworked 80% over nine months (per The Hollywood Reporter), cost $200M+, then opened to $32M over Thanksgiving against ~$45M expected \u2014 even with an A- CinemaScore. Would YOU give a rebuilt movie a chance? Follow / subscribe / like @InkSprocket for daily cartoons & stories \u2014 https://linktr.ee/sumthingdata #Animation #Disney #Cartoon #BoxOffice",
+ "pin_comment": "If a studio rebuilt 80% of a movie, would you give it a chance \u2014 or is that a red flag?",
  "segments": [
   {
-   "narration": "Your favorite cartoon only moves twelve times a second.",
+   "narration": "Disney rebuilt eighty percent of its new cartoon, and it still flopped.",
    "callout": [
-    "ONLY 12",
-    "PER SECOND"
+    "80%",
+    "REBUILT"
    ],
-   "clip": "https://cdn.coverr.co/videos/coverr-drawing-a-portrait-1909/720p.mp4",
-   "clip_start": 3,
+   "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-an-artist-at-a-drawing-process-6147/720p.mp4",
+   "clip_start": 2,
    "crop": "center",
    "kicker": "INKSPROCKET"
   },
   {
-   "narration": "Film runs at twenty-four frames a second, but classic cartoons drew only half of them.",
+   "narration": "The movie is Hexed. It opened November twenty-fifth, right before Thanksgiving.",
    "callout": [
-    "24 FRAMES",
-    "HALF DRAWN"
+    "HEXED",
+    "NOV 25"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-drawing-a-portrait-1909/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "Insiders say the studio's animation chief ordered the overhaul early this year.",
+   "callout": [
+    "THE BOSS",
+    "SAID REDO"
    ],
    "clip": "https://cdn.coverr.co/videos/coverr-drawing-in-a-notebook-6453/720p.mp4",
-   "clip_start": 3,
-   "crop": "center"
-  },
-  {
-   "narration": "Animators call it shooting on twos: one drawing, held for two frames.",
-   "callout": [
-    "ON TWOS",
-    "1 DRAWING, HELD"
-   ],
-   "clip": "https://cdn.coverr.co/videos/coverr-sketching-on-paper-6751/720p.mp4",
-   "clip_start": 4,
-   "crop": "center"
-  },
-  {
-   "narration": "Half the drawings meant half the work, and the cartoons still looked alive.",
-   "callout": [
-    "HALF THE WORK",
-    "STILL ALIVE"
-   ],
-   "clip": "https://cdn.coverr.co/videos/coverr-flicking-through-notebook-pages-827/720p.mp4",
-   "clip_start": 2,
-   "crop": "center",
-   "kicker": "THE TRICK"
-  },
-  {
-   "narration": "The secret is squash and stretch: characters squash on landing, and stretch when they leap.",
-   "callout": [
-    "SQUASH",
-    "& STRETCH"
-   ],
-   "clip": "https://cdn.coverr.co/videos/coverr-sketching-a-3d-rectangle-547/720p.mp4",
-   "clip_start": 4,
-   "crop": "center"
-  },
-  {
-   "narration": "That bounce fools your eye into seeing smooth, springy motion.",
-   "callout": [
-    "YOUR EYE",
-    "SEES SMOOTH"
-   ],
-   "clip": "https://cdn.coverr.co/videos/coverr-girl-drawing-in-a-notebook-7110/720p.mp4",
    "clip_start": 6,
    "crop": "center"
   },
   {
-   "narration": "Fewer drawings, more bounce, which is why cartoons only move twelve times a second.",
+   "narration": "Nine months of redraws on a movie that cost over two hundred million dollars.",
    "callout": [
-    "12 x BOUNCE",
-    "= ALIVE"
+    "9 MONTHS",
+    "$200M+"
    ],
-   "clip": "https://cdn.coverr.co/videos/coverr-drawing-a-cube-1525/720p.mp4",
+   "clip": "https://cdn.coverr.co/videos/coverr-sketching-on-paper-6751/720p.mp4",
+   "clip_start": 7,
+   "crop": "center",
+   "kicker": "THE NUMBERS"
+  },
+  {
+   "narration": "Disney expected forty-five million over the Thanksgiving break. It made thirty-two.",
+   "callout": [
+    "WANTED $45M",
+    "GOT $32M"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-flicking-through-notebook-pages-827/720p.mp4",
    "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "Audiences actually liked it: an A-minus CinemaScore. The ticket sales just never came.",
+   "callout": [
+    "A- SCORE",
+    "NO CROWDS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-girl-drawing-in-a-notebook-7110/720p.mp4",
+   "clip_start": 10,
+   "crop": "center"
+  },
+  {
+   "narration": "Rebuilding a cartoon is not like reshooting a scene, which is why eighty percent rebuilt still flopped.",
+   "callout": [
+    "80% REDRAWN",
+    "STILL FLOPPED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-sketching-a-3d-rectangle-547/720p.mp4",
+   "clip_start": 7,
    "crop": "center"
   }
  ]
