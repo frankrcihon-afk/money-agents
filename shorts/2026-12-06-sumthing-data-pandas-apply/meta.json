@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-06-sumthing-data-pandas-apply",
+  "title": "Stop Using .apply() in Pandas \u2014 Do THIS Instead",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "duration": 30.434,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-06-sumthing-data-pandas-apply/2026-12-06-sumthing-data-pandas-apply.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "If you're using .apply() to multiply two columns, you're running a Python loop over every row \u2014 and pandas hates that. Vectorized math like df['total'] = df['price'] * df['qty'] runs in compiled code on the whole column at once. What's the slowest pandas habit you had to unlearn? Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata #Python #pandas #DataAnalytics #DataScience #LearnPython",
+  "pin_comment": "What's the slowest pandas habit you had to unlearn?",
+  "format": "broll-v2",
+  "segment_durations": [
+    4.015,
+    4.258,
+    5.371,
+    4.571,
+    4.224,
+    3.667,
+    4.328
+  ],
+  "clips": [
+    {
+      "file": "coverr-coding-on-a-laptop-2116.mp4",
+      "source": "coverr-coding-on-a-laptop-2116.mp4"
+    },
+    {
+      "file": "coverr-fingers-typing-on-a-laptop-775.mp4",
+      "source": "coverr-fingers-typing-on-a-laptop-775.mp4"
+    },
+    {
+      "file": "coverr-a-trader-looking-upset-because-of-a-failure-in-his-analyses-6797.mp4",
+      "source": "coverr-a-trader-looking-upset-because-of-a-failure-in-his-analyses-6797.mp4"
+    },
+    {
+      "file": "coverr-coding-sequences-9906.mp4",
+      "source": "coverr-coding-sequences-9906.mp4"
+    },
+    {
+      "file": "coverr-programming-on-a-macbook-6399.mp4",
+      "source": "coverr-programming-on-a-macbook-6399.mp4"
+    },
+    {
+      "file": "coverr-woman-coding-8692.mp4",
+      "source": "coverr-woman-coding-8692.mp4"
+    },
+    {
+      "file": "coverr-coding-technology-5974.mp4",
+      "source": "coverr-coding-technology-5974.mp4"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-06-inksprocket-moon-alarm",
+  "title": "The Moon Forgot to Set Its Alarm",
+  "channel": "InkSprocket",
+  "handle": "@InkSprocket",
+  "duration": 29.043,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-06-inksprocket-moon-alarm/2026-12-06-inksprocket-moon-alarm.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "A tiny bedtime story: one night the Moon forgot to set its alarm, slept straight through sunrise, and the Sun had to cover the night shift. The stars filed a complaint. Now the Moon sets three alarms, every single night. If the Moon overslept, what would YOUR night look like? Follow / subscribe / like @InkSprocket for daily cartoons & stories - https://linktr.ee/sumthingdata #Animation #Cartoon #Storytime #Moon #Shorts",
+  "pin_comment": "If the Moon overslept, what would YOUR night look like?",
+  "format": "broll-v2",
+  "segment_durations": [
+    2.937,
+    4.015,
+    4.189,
+    4.537,
+    3.737,
+    3.806,
+    5.824
+  ],
+  "clips": [
+    {
+      "file": "moon-360-animation.webm",
+      "source": "moon-360-animation.webm"
+    },
+    {
+      "file": "a-beautiful-sunrise-in-lisbon-4121.mp4",
+      "source": "a-beautiful-sunrise-in-lisbon-4121.mp4"
+    },
+    {
+      "file": "beach-during-sunset-4905.mp4",
+      "source": "beach-during-sunset-4905.mp4"
+    },
+    {
+      "file": "city-at-night-4382.mp4",
+      "source": "city-at-night-4382.mp4"
+    },
+    {
+      "file": "moon-visible-day.webm",
+      "source": "moon-visible-day.webm"
+    },
+    {
+      "file": "grand-central-clock-1793.mp4",
+      "source": "grand-central-clock-1793.mp4"
+    },
+    {
+      "file": "palm-trees-at-night-821.mp4",
+      "source": "palm-trees-at-night-821.mp4"
+    }
+  ]
+}
