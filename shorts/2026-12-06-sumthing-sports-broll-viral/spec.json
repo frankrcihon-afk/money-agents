@@ -1,0 +1,98 @@
+{
+ "slug": "2026-12-06-sumthing-sports-broll-viral",
+ "title": "The Tennis Match That BROKE the Scoreboard",
+ "channel": "SumThing Sports",
+ "handle": "@SumThingSports",
+ "tagline": "daily athlete stories",
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "bg": [
+  10,
+  26,
+  54
+ ],
+ "caption": "Wimbledon 2010: John Isner beat Nicolas Mahut 6-4, 3-6, 6-7, 7-6, 70-68 — in 11 hours 5 minutes over three days. The final set alone lasted 8 hours 11 minutes, the courtside scoreboard froze at 47-47 (it was only programmed to count that high), and the match produced 183 games and 215 aces. Could you have watched the whole thing? Follow / subscribe / like @SumThingSports for daily athlete stories — https://linktr.ee/sumthingdata #Tennis #Wimbledon #SportsHistory",
+ "pin_comment": "Could you sit through an 11-hour match — or would you have left on day one?",
+ "segments": [
+  {
+   "narration": "This tennis match lasted eleven hours — and it broke the scoreboard.",
+   "callout": [
+    "11 HOURS",
+    "ONE MATCH"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-man-serving-during-tennis-9531/720p.mp4",
+   "clip_start": 2,
+   "crop": "right",
+   "kicker": "SUMTHING SPORTS"
+  },
+  {
+   "narration": "Wimbledon 2010: Isner versus Mahut — just a first-round match.",
+   "callout": [
+    "WIMBLEDON 2010",
+    "ISNER vs MAHUT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-friends-playing-tennis-4227/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "The final set had no tiebreak then, so they just kept going. And going.",
+   "callout": [
+    "NO TIEBREAK",
+    "THEY KEPT GOING"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-woman-serving-during-a-tennis-match-573/720p.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "kicker": "THE CATCH"
+  },
+  {
+   "narration": "At forty-seven all, the scoreboard froze — only programmed to count that high.",
+   "callout": [
+    "47–47",
+    "SCOREBOARD FROZE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-man-serving-in-a-tennis-match-5765/720p.mp4",
+   "clip_start": 2,
+   "crop": "left"
+  },
+  {
+   "narration": "It stretched into a third day. The final set alone: eight hours, eleven minutes.",
+   "callout": [
+    "DAY THREE",
+    "SET: 8H 11M"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-friends-playing-tennis-6562/720p.mp4",
+   "clip_start": 2,
+   "crop": "right"
+  },
+  {
+   "narration": "Isner won, seventy to sixty-eight. One hundred eighty-three games. Two hundred fifteen aces.",
+   "callout": [
+    "70–68 FINAL",
+    "183 GAMES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-male-tennis-player-s-reaction-to-winning-a-tennis-match-4193/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Wimbledon later changed the rules — no match should break the scoreboard.",
+   "callout": [
+    "THEY CHANGED",
+    "THE RULES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-tennis-player-reacts-to-winning-a-tennis-match-8764/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  }
+ ]
+}

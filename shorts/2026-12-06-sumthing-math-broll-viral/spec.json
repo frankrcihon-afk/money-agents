@@ -1,0 +1,98 @@
+{
+ "slug": "2026-12-06-sumthing-math-broll-viral",
+ "title": "0.999… EQUALS 1 — And Here's the Proof",
+ "channel": "SumThing Math",
+ "handle": "@SumThingMath",
+ "tagline": "daily math tricks",
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "bg": [
+  76,
+  29,
+  149
+ ],
+ "caption": "0.999… (nines repeating forever) is exactly equal to 1 — not rounded, not 'basically'. Proof: 1/3 = 0.333…, multiply both sides by 3, and you get 1 = 0.999…. There is no number that fits between them, so they are the same number. Team 'exactly 1' or team 'just under 1'? Follow / subscribe / like @SumThingMath for daily math tricks — https://linktr.ee/sumthingdata #Math #Maths #MathTricks",
+ "pin_comment": "Team 'it's exactly 1' or team 'it's just under 1' — where do you stand?",
+ "segments": [
+  {
+   "narration": "Zero point nine-nine-nine, repeating forever, equals exactly one.",
+   "callout": [
+    "0.999… = 1",
+    "EXACTLY"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-typing-numbers-on-a-keyboard-2806/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "SUMTHING MATH"
+  },
+  {
+   "narration": "Not close, not rounded. No number fits between them — so they're the same number.",
+   "callout": [
+    "NOT ROUNDED",
+    "SAME NUMBER"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Here's the proof. One third equals zero point three-three-three, repeating.",
+   "callout": [
+    "1/3 = 0.333…",
+    "THE PROOF"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-writing-on-a-white-board-3096/720p.mp4",
+   "clip_start": 2,
+   "crop": "left"
+  },
+  {
+   "narration": "Now multiply both sides by three. One third times three is one.",
+   "callout": [
+    "× 3",
+    "BOTH SIDES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-handwriting-in-notebook/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "STEP TWO"
+  },
+  {
+   "narration": "And point three-three-three times three is point nine-nine-nine. So it equals one.",
+   "callout": [
+    "0.999… = 1",
+    "PROVEN"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-female-student-writing-out-notes-4305/720p.mp4",
+   "clip_start": 3,
+   "crop": "right"
+  },
+  {
+   "narration": "Still not buying it? Find a number between them. You can't. Nobody can.",
+   "callout": [
+    "FIND ONE BETWEEN",
+    "YOU CAN'T"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-erasing-words-on-a-whiteboard-7435/720p.mp4",
+   "clip_start": 2,
+   "crop": "left"
+  },
+  {
+   "narration": "Fight it out in the comments — the math is settled: zero point nine-nine-nine repeating is exactly equal to one.",
+   "callout": [
+    "CASE CLOSED",
+    "0.999… = 1"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-drawing-a-cube-1525/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  }
+ ]
+}

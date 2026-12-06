@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-06-sumthing-travel-broll-viral",
+  "title": "Your Boarding Pass Is LEAKING Your Private Data",
+  "channel": "SumThing Travel",
+  "handle": "@SumThingTravel",
+  "duration": 28.958,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-06-sumthing-travel-broll-viral/2026-12-06-sumthing-travel-broll-viral.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "Your boarding pass barcode is not encrypted \u2014 it encodes your name, your six-digit booking code and your frequent flyer number. Security researchers (Krebs on Security) showed that with that code plus your last name, someone can open your reservation, see your future flights, and even change seats or cancel trips. Never post a photo of your boarding pass, and shred it after you land. Have you ever posted one? Follow / subscribe / like @SumThingTravel for daily travel hacks \u2014 https://linktr.ee/sumthingdata #Travel #Flights #TravelTips #CyberSecurity",
+  "pin_comment": "Be honest \u2014 have you ever posted a boarding pass photo online?",
+  "format": "broll-v2",
+  "segment_durations": [
+    3.389,
+    4.154,
+    3.458,
+    4.815,
+    3.841,
+    4.606,
+    4.641
+  ],
+  "clips": [
+    {
+      "file": "coverr-people-boarding-an-airplane-8506.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-people-boarding-an-airplane-8506/720p.mp4"
+    },
+    {
+      "file": "coverr-airport-check-in-6995.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/720p.mp4"
+    },
+    {
+      "file": "coverr-sitting-on-seat-at-the-airport-3965.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-sitting-on-seat-at-the-airport-3965/720p.mp4"
+    },
+    {
+      "file": "coverr-planes-heading-to-the-runway-8804.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-planes-heading-to-the-runway-8804/720p.mp4"
+    },
+    {
+      "file": "coverr-shutting-a-plane-window-2414.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-shutting-a-plane-window-2414/720p.mp4"
+    },
+    {
+      "file": "coverr-ready-for-departure-holding-suitcase-handle.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-ready-for-departure-holding-suitcase-handle/720p.mp4"
+    },
+    {
+      "file": "coverr-fastening-seat-belt-on-airplane-7278.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-fastening-seat-belt-on-airplane-7278/720p.mp4"
+    }
+  ]
+}

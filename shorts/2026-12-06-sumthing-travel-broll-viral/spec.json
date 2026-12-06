@@ -1,0 +1,98 @@
+{
+ "slug": "2026-12-06-sumthing-travel-broll-viral",
+ "title": "Your Boarding Pass Is LEAKING Your Private Data",
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "bg": [
+  10,
+  61,
+  84
+ ],
+ "caption": "Your boarding pass barcode is not encrypted — it encodes your name, your six-digit booking code and your frequent flyer number. Security researchers (Krebs on Security) showed that with that code plus your last name, someone can open your reservation, see your future flights, and even change seats or cancel trips. Never post a photo of your boarding pass, and shred it after you land. Have you ever posted one? Follow / subscribe / like @SumThingTravel for daily travel hacks — https://linktr.ee/sumthingdata #Travel #Flights #TravelTips #CyberSecurity",
+ "pin_comment": "Be honest — have you ever posted a boarding pass photo online?",
+ "segments": [
+  {
+   "narration": "Your boarding pass barcode is leaking your private data.",
+   "callout": [
+    "YOUR BOARDING PASS",
+    "IS LEAKING"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-people-boarding-an-airplane-8506/720p.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "kicker": "SUMTHING TRAVEL"
+  },
+  {
+   "narration": "Inside it: your name, your booking code, and your frequent flyer number.",
+   "callout": [
+    "NAME + BOOKING CODE",
+    "FLYER NUMBER"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "Scan it, add your last name, and your whole reservation opens up.",
+   "callout": [
+    "SCAN IT",
+    "TRIP WIDE OPEN"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-sitting-on-seat-at-the-airport-3965/720p.mp4",
+   "clip_start": 3,
+   "crop": "center",
+   "kicker": "ANYONE CAN"
+  },
+  {
+   "narration": "Researchers proved they could see future flights — even change seats or cancel them.",
+   "callout": [
+    "FUTURE FLIGHTS",
+    "CHANGED OR CANCELLED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-heading-to-the-runway-8804/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "And some barcodes hide even more than what's printed on the pass itself.",
+   "callout": [
+    "MORE THAN",
+    "WHAT'S PRINTED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-shutting-a-plane-window-2414/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "So never post that airport selfie with your pass in it — and shred it after you land.",
+   "callout": [
+    "NEVER POST IT",
+    "SHRED IT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ready-for-departure-holding-suitcase-handle/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "That barcode is a key to your whole trip — which is why it's leaking your private data.",
+   "callout": [
+    "A KEY TO",
+    "YOUR WHOLE TRIP"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-fastening-seat-belt-on-airplane-7278/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  }
+ ]
+}

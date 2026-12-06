@@ -1,0 +1,98 @@
+{
+ "slug": "2026-12-06-sumthing-data-broll-viral",
+ "title": "One Copy-Paste in Excel Cost $24 MILLION",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "caption": "In June 2003, Canadian power company TransAlta lost $24 million because of one cut-and-paste error in an Excel spreadsheet — bid rows pasted out of alignment in the final sort, so high prices landed on the wrong electricity contracts, and New York's rules meant the bids could not be taken back. The CEO's own words: 'literally a cut-and-paste error in an Excel spreadsheet.' What's the worst spreadsheet mistake you've ever seen? Follow / subscribe / like @SumThingData for daily data tips — https://linktr.ee/sumthingdata #Excel #DataAnalytics #Spreadsheet #LearnExcel",
+ "pin_comment": "What's the most expensive spreadsheet mistake you've ever made — or caught just in time?",
+ "segments": [
+  {
+   "narration": "A single copy-paste in Excel cost one company twenty-four million dollars.",
+   "callout": [
+    "$24 MILLION",
+    "ONE COPY-PASTE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-calculating-finances-close-up/720p.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "kicker": "SUMTHING DATA"
+  },
+  {
+   "narration": "In 2003, power giant TransAlta was bidding on electricity contracts in New York.",
+   "callout": [
+    "TRANSALTA, 2003",
+    "POWER BIDS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-high-voltage-power-line-tower-against-blue-sky/720p.mp4",
+   "clip_start": 2,
+   "crop": "left"
+  },
+  {
+   "narration": "During the final sort, someone pasted the bid rows out of alignment.",
+   "callout": [
+    "PASTE GONE WRONG",
+    "ROWS MISALIGNED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-focused-worker-working-on-a-laptop-6221/720p.mp4",
+   "clip_start": 2,
+   "crop": "left",
+   "kicker": "THE MISTAKE"
+  },
+  {
+   "narration": "High prices landed on the wrong contracts — and New York bids can't be taken back.",
+   "callout": [
+    "WRONG CONTRACTS",
+    "NO TAKE-BACKS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-colleagues-discussing-work-351/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "They bought more than they needed, at prices they never meant to pay.",
+   "callout": [
+    "BOUGHT TOO MUCH",
+    "PAID TOO MUCH"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-man-counting-money-9403/720p.mp4",
+   "clip_start": 2,
+   "crop": "right"
+  },
+  {
+   "narration": "The CEO admitted it himself: literally a cut-and-paste error in an Excel spreadsheet.",
+   "callout": [
+    "THE CEO ADMITTED IT",
+    "CUT-AND-PASTE ERROR"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "One row pasted out of place — that's how a copy-paste costs twenty-four million dollars.",
+   "callout": [
+    "$24 MILLION",
+    "ONE COPY-PASTE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-a-man-typing-on-the-keyboard-4926/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  }
+ ]
+}
