@@ -1,0 +1,102 @@
+{
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "bg": [
+  10,
+  61,
+  84
+ ],
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "slug": "2026-12-06-sumthing-travel-01-cheapest-day-broll",
+ "title": "The Cheapest Day to Book a Flight Is NOT Tuesday",
+ "caption": "Tuesday is NOT the cheapest day to book a flight — that rule died when airlines started changing fares constantly. What works: book domestic 1–3 months ahead, fly Tue/Wed, and set a price alert. When do YOU usually book? Follow / subscribe / like @SumThingTravel for daily travel hacks — https://linktr.ee/sumthingdata #Travel #Flights #TravelTips #CheapFlights #TravelHacks",
+ "pin_comment": "When do YOU usually book — and has a price alert ever saved you money?",
+ "segments": [
+  {
+   "narration": "You've heard Tuesday is the cheapest day to book a flight. It's a myth.",
+   "callout": [
+    "TUESDAY IS",
+    "A MYTH"
+   ],
+   "kicker": "SUMTHING TRAVEL",
+   "clip": "coverr-male-hands-typing-7847.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "That rule came from the 2000s, when airlines loaded fares once a week. They don't anymore — prices change constantly.",
+   "callout": [
+    "THE 2000s",
+    "CALLED"
+   ],
+   "kicker": "WHERE IT CAME FROM",
+   "clip": "coverr-airport-departure-board-3419.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "But here's what actually works.",
+   "callout": [
+    "BUT HERE'S",
+    "WHAT WORKS..."
+   ],
+   "clip": "coverr-airplane-in-the-sky-187.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Book domestic flights one to three months ahead. That's usually the sweet spot.",
+   "callout": [
+    "BOOK 1–3",
+    "MONTHS AHEAD"
+   ],
+   "kicker": "THE SWEET SPOT",
+   "clip": "coverr-using-laptop-at-the-airport-8021.mp4",
+   "clip_start": 2,
+   "crop": "left"
+  },
+  {
+   "narration": "And FLY midweek. Tuesday and Wednesday flights are usually cheaper than Friday and Sunday.",
+   "callout": [
+    "TUE & WED",
+    "BEAT FRI & SUN"
+   ],
+   "kicker": "FLY MIDWEEK",
+   "clip": "coverr-flying-through-the-clouds-5275.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Set a price alert, watch it for a week, and book when it dips. Don't wait for a magic Tuesday.",
+   "callout": [
+    "SET A PRICE",
+    "ALERT"
+   ],
+   "kicker": "THE REAL MOVE",
+   "clip": "coverr-taking-out-laptop-on-airplane-7152.mp4",
+   "clip_start": 2,
+   "crop": "left"
+  },
+  {
+   "narration": "So stop refreshing on Tuesdays… and start booking like the fare actually works.",
+   "callout": [
+    "STOP REFRESHING",
+    "ON TUESDAYS..."
+   ],
+   "kicker": "SO STOP",
+   "clip": "coverr-sunset-on-a-flight-5299.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  }
+ ]
+}

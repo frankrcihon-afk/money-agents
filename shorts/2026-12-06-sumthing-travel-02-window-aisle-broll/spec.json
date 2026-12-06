@@ -1,0 +1,102 @@
+{
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "bg": [
+  10,
+  61,
+  84
+ ],
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "slug": "2026-12-06-sumthing-travel-02-window-aisle-broll",
+ "title": "Window or Aisle? The Seat MATH Nobody Does",
+ "caption": "Window or aisle? It's math, not vibes. Under 2 hours: window — you won't get up anyway. Over 4 hours: aisle — you'll stand up five times. Which side are you? Follow / subscribe / like @SumThingTravel for daily travel hacks — https://linktr.ee/sumthingdata #Travel #Flights #TravelTips #WindowSeat #AisleSeat",
+ "pin_comment": "Window or aisle — which side are you, and has it ever backfired?",
+ "segments": [
+  {
+   "narration": "Window or aisle? The answer is math, not vibes.",
+   "callout": [
+    "WINDOW",
+    "OR AISLE?"
+   ],
+   "kicker": "SUMTHING TRAVEL",
+   "clip": "coverr-the-window-seat-7587.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Aisle means freedom. You get up whenever you want, no climbing over strangers. But every cart bumps you.",
+   "callout": [
+    "FREEDOM",
+    "& BRUISES"
+   ],
+   "kicker": "THE AISLE",
+   "clip": "coverr-boarding-a-plane-5868.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "But here's the catch.",
+   "callout": [
+    "BUT HERE'S",
+    "THE CATCH..."
+   ],
+   "clip": "coverr-passenger-opening-plane-window-3751.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Window means the view, the wall to lean on, and nobody climbing over YOU.",
+   "callout": [
+    "THE VIEW",
+    "& THE WALL"
+   ],
+   "kicker": "THE WINDOW",
+   "clip": "coverr-view-from-airplane-window-3707.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "On a flight under two hours, take the window. You won't need to get up, and you get the view.",
+   "callout": [
+    "TAKE THE",
+    "WINDOW"
+   ],
+   "kicker": "UNDER 2 HOURS",
+   "clip": "coverr-nature-through-airplane-window-1639.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Over four hours? Take the aisle. You'll stand up five times — and your seatmates will thank you.",
+   "callout": [
+    "TAKE THE",
+    "AISLE"
+   ],
+   "kicker": "OVER 4 HOURS",
+   "clip": "coverr-people-boarding-an-airplane-8506.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "So short flight: window. Long flight: aisle… and that's the seat math nobody does.",
+   "callout": [
+    "SHORT: WINDOW.",
+    "LONG: AISLE..."
+   ],
+   "kicker": "THE RULE",
+   "clip": "coverr-airplane-flying-through-the-clouds-1025.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  }
+ ]
+}
