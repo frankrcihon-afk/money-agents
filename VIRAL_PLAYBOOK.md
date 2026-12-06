@@ -74,6 +74,12 @@ Targets: long-form thumbnail CTR 5%+ and rising; long-form average view duration
 - The intro must end by ~10 seconds; the first real content (formula 1, step 1) starts immediately after the proof shot — no rapid-fire preamble.
 - Pin the question comment on every video ("Which formula saves you the most time?") — comments are engagement and keep viewers on the page.
 
+## Production format — B-ROLL + ON-SCREEN TEXT (Frank, Dec 5, 2026 — BINDING on all future videos)
+- EVERY video and Short, every channel: the picture is **real B-roll footage matched to what the narration is talking about at that moment** — NOT a slideshow of static cards. The card/zoompan slideshow format is RETIRED.
+- **On-screen text states what is being talked about**: big keyword/callout text synced to the voiceover line it belongs to (the term, number, or step being explained appears on screen while it's spoken), on top of the burned-in captions. Text pops are the pattern interrupts.
+- B-roll sources (license-safe only): royalty-free stock footage (Pexels/Pixabay video), the channel's own recordings, and — for SumThing Data tutorials — actual screen footage of the spreadsheet/code being taught (showing the real sheet IS the B-roll; front-load the before→after per the long-form #1 lesson). For Coupler & Cockpit / Travel / Sports / Math / InkSprocket: footage of the actual subject (the plane, train, stadium, animation, numbers in the real world) whenever stock exists for it.
+- Cut on the narration: a new clip (or a hard zoom/crop change on the same clip) every line or ~3–5 seconds; never hold one clip for a whole video. Vertical 720×1280 for Shorts, landscape 1920×1080 for long-form. Frame 1 = moving footage + hook text (the frame-1 rule still applies — footage mid-motion, not a title card).
+
 ## Studio recommendations (relayed by Frank Dec 4, 2026 — applied Dec 5, 2026)
 YouTube Studio's own channel-performance analysis for SumThing Data; these are binding on all new videos:
 - SHORTS HOOK IN 0–1 SECONDS: no introductory phrases ("Here's how to…"), no channel greetings. Start on-screen INSIDE Excel or SQL with the problem already visible (Studio's example: "Stop doing this: =VLOOKUP breaks here. Use =XLOOKUP instead"). Frame 1 = the problem, mid-action.
