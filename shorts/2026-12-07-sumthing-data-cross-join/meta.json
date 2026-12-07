@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-07-sumthing-data-cross-join",
+  "title": "One Missing Word Turned 100 Rows Into 10,000",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "duration": 33.46,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-07-sumthing-data-cross-join/2026-12-07-sumthing-data-cross-join.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "Your query returned 10,000 rows from two tables of 100. Forget the ON clause and SQL pairs every row with every row \u2014 a CROSS JOIN, the Cartesian product. 100 \u00d7 100 = 10,000 rows, and on real tables 10,000 \u00d7 10,000 is 100 million. Always write your ON clause. Has a missing ON ever blown up YOUR query? Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata #Shorts #SQL #DataAnalytics #LearnSQL #DataAnalyst",
+  "pin_comment": "Has a missing ON clause ever blown up YOUR query \u2014 how many rows did it return?",
+  "format": "broll-v2",
+  "segment_durations": [
+    4.745,
+    5.371,
+    5.058,
+    4.258,
+    5.371,
+    4.119,
+    4.537
+  ],
+  "clips": [
+    {
+      "file": "coverr-typing-on-a-laptop-keyboard-8013.mp4",
+      "source": "coverr-typing-on-a-laptop-keyboard-8013.mp4"
+    },
+    {
+      "file": "coverr-close-up-of-a-man-typing-on-the-keyboard-4926.mp4",
+      "source": "coverr-close-up-of-a-man-typing-on-the-keyboard-4926.mp4"
+    },
+    {
+      "file": "coverr-hands-typing-on-a-laptop-8987.mp4",
+      "source": "coverr-hands-typing-on-a-laptop-8987.mp4"
+    },
+    {
+      "file": "coverr-a-man-working-on-a-laptop-at-the-office-9085.mp4",
+      "source": "coverr-a-man-working-on-a-laptop-at-the-office-9085.mp4"
+    },
+    {
+      "file": "coverr-coding-sequences-9906.mp4",
+      "source": "coverr-coding-sequences-9906.mp4"
+    },
+    {
+      "file": "coverr-coding-on-a-laptop-2116.mp4",
+      "source": "coverr-coding-on-a-laptop-2116.mp4"
+    },
+    {
+      "file": "coverr-typing-on-a-laptop-keyboard-8013.mp4",
+      "source": "coverr-typing-on-a-laptop-keyboard-8013.mp4"
+    }
+  ]
+}
