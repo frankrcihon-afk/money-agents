@@ -1,0 +1,98 @@
+{
+ "accent": [
+  255,
+  199,
+  0
+ ],
+ "accent2": [
+  255,
+  107,
+  107
+ ],
+ "bg": [
+  30,
+  18,
+  48
+ ],
+ "caption": "Pip the Sprocket Bot followed a whistling sound into the dark \u2014 and found a little train that only runs at midnight. Its secret cargo? ONE THOUSAND fallen stars, in little glass jars, carried back up to the sky. What do YOU think the midnight train was carrying? Follow / subscribe / like @InkSprocket for daily cartoons & stories - https://linktr.ee/sumthingdata #Animation #Cartoon #Storytime #Shorts #Pip",
+ "channel": "InkSprocket",
+ "handle": "@InkSprocket",
+ "pin_comment": "What do YOU think the midnight train was carrying?",
+ "segments": [
+  {
+   "callout": [
+    "PIP FOLLOWS",
+    "A WHISTLE"
+   ],
+   "clip": "electric-car-driving-in-the-dark-woods-668.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "kicker": "INKSPROCKET",
+   "narration": "Pip the Sprocket Bot followed a whistling sound into the dark."
+  },
+  {
+   "callout": [
+    "THE MIDNIGHT",
+    "TRAIN"
+   ],
+   "clip": "train-tracks-3223.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "narration": "There, on tracks nobody had used in years, sat a little midnight train."
+  },
+  {
+   "callout": [
+    "ONLY AT",
+    "MIDNIGHT"
+   ],
+   "clip": "train-in-the-woods-2841.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "narration": "It only runs at midnight, the train whispered \u2014 and only for secret cargo."
+  },
+  {
+   "callout": [
+    "1,000",
+    "FALLEN STARS"
+   ],
+   "clip": "stars-milky-way-atlantic.ogv",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "THE SECRET",
+   "narration": "The carriages were full of stars \u2014 a thousand of them, twinkling in little glass jars."
+  },
+  {
+   "callout": [
+    "STARS GO",
+    "BACK UP"
+   ],
+   "clip": "stars-milky-way-atlantic.ogv",
+   "clip_start": 8,
+   "crop": "center",
+   "narration": "Every night, the train carries fallen stars back up to the sky."
+  },
+  {
+   "callout": [
+    "THE SKY",
+    "LIT UP"
+   ],
+   "clip": "sunset-from-a-train-3777.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "narration": "Pip helped load the last jar. The train whistled, and the sky lit up."
+  },
+  {
+   "callout": [
+    "STILL",
+    "RUNNING"
+   ],
+   "clip": "driving-at-night-6089.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "narration": "And somewhere out there, the midnight train is still running \u2014 because Pip followed a whistling sound into the dark."
+  }
+ ],
+ "slug": "2026-12-06-inksprocket-pip-train-secret",
+ "tagline": "daily cartoons & stories",
+ "title": "Pip's Midnight Train Carries 1,000 Fallen Stars"
+}

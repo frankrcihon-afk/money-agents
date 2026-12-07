@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-06-inksprocket-pip-train-secret",
+  "title": "Pip's Midnight Train Carries 1,000 Fallen Stars",
+  "channel": "InkSprocket",
+  "handle": "@InkSprocket",
+  "duration": 33.252,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-06-inksprocket-pip-train-secret/2026-12-06-inksprocket-pip-train-secret.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "Pip the Sprocket Bot followed a whistling sound into the dark \u2014 and found a little train that only runs at midnight. Its secret cargo? ONE THOUSAND fallen stars, in little glass jars, carried back up to the sky. What do YOU think the midnight train was carrying? Follow / subscribe / like @InkSprocket for daily cartoons & stories - https://linktr.ee/sumthingdata #Animation #Cartoon #Storytime #Shorts #Pip",
+  "pin_comment": "What do YOU think the midnight train was carrying?",
+  "format": "broll-v2",
+  "segment_durations": [
+    3.876,
+    4.815,
+    4.71,
+    5.302,
+    3.771,
+    4.363,
+    6.415
+  ],
+  "clips": [
+    {
+      "file": "electric-car-driving-in-the-dark-woods-668.mp4",
+      "source": "electric-car-driving-in-the-dark-woods-668.mp4"
+    },
+    {
+      "file": "train-tracks-3223.mp4",
+      "source": "train-tracks-3223.mp4"
+    },
+    {
+      "file": "train-in-the-woods-2841.mp4",
+      "source": "train-in-the-woods-2841.mp4"
+    },
+    {
+      "file": "stars-milky-way-atlantic.ogv",
+      "source": "stars-milky-way-atlantic.ogv"
+    },
+    {
+      "file": "stars-milky-way-atlantic.ogv",
+      "source": "stars-milky-way-atlantic.ogv"
+    },
+    {
+      "file": "sunset-from-a-train-3777.mp4",
+      "source": "sunset-from-a-train-3777.mp4"
+    },
+    {
+      "file": "driving-at-night-6089.mp4",
+      "source": "driving-at-night-6089.mp4"
+    }
+  ]
+}

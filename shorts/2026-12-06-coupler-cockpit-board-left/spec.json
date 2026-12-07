@@ -1,0 +1,98 @@
+{
+ "accent": [
+  56,
+  189,
+  248
+ ],
+ "accent2": [
+  245,
+  158,
+  11
+ ],
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "caption": "Every plane boards from the left — the port side. Ships docked port-side because the steering oar sat on the right; early aviators borrowed the rulebook. The twist: the first modern airliner, the Boeing 247, first flew in 1933 — and boarded from the RIGHT. Airports locked the left in anyway: the captain sits on the left, so the gate goes where the captain can see it. The right side is the work side — fuel, bags, catering. Did you know boarding side came from ships — or did you think it was random? Follow / subscribe / like @CouplerAndCockpit for daily planes & trains - https://linktr.ee/sumthingdata #Shorts #Aviation #Planes #Airlines #History",
+ "channel": "Coupler & Cockpit",
+ "handle": "@CouplerAndCockpit",
+ "pin_comment": "Did you know boarding side came from ships — or did you think it was random?",
+ "segments": [
+  {
+   "callout": [
+    "YOU BOARD",
+    "FROM THE LEFT"
+   ],
+   "clip": "boarding-a-plane-5868.mp4",
+   "clip_start": 2,
+   "crop": "right",
+   "kicker": "COUPLER & COCKPIT",
+   "narration": "Every plane you've ever boarded — you walked in from the left."
+  },
+  {
+   "callout": [
+    "THE PORT",
+    "SIDE"
+   ],
+   "clip": "cruising-in-the-ocean-5138.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "narration": "It's the port side. And the reason comes from ships, not planes."
+  },
+  {
+   "callout": [
+    "SHIPS DOCKED",
+    "PORT SIDE"
+   ],
+   "clip": "sailing-near-the-yachts-6822.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "narration": "Ships docked left side to the pier, because the steering oar sat on the right."
+  },
+  {
+   "callout": [
+    "NOT ALWAYS",
+    "THE RULE"
+   ],
+   "clip": "people-boarding-an-airplane-8506.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "kicker": "THE TWIST",
+   "narration": "But it wasn't always the rule — the first modern airliner, the Boeing 247, boarded from the right."
+  },
+  {
+   "callout": [
+    "THE CAPTAIN",
+    "SITS LEFT"
+   ],
+   "clip": "planes-at-the-airport-1097.mp4",
+   "clip_start": 2,
+   "crop": "right",
+   "narration": "Then airports locked it in — the captain sits on the left, so the gate goes where he can see it."
+  },
+  {
+   "callout": [
+    "FUEL, BAGS,",
+    "CATERING"
+   ],
+   "clip": "delta-air-lines-7276.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "narration": "And the right side? That's the work side — fuel, bags, catering. Passengers stay clear."
+  },
+  {
+   "callout": [
+    "SHIPS",
+    "STARTED IT"
+   ],
+   "clip": "airplane-flying-through-the-clouds-1025.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "narration": "So every time you board from the left, you're walking a tradition that started on ships."
+  }
+ ],
+ "slug": "2026-12-06-coupler-cockpit-board-left",
+ "tagline": "daily planes & trains",
+ "title": "Why Planes Board From the LEFT — A 1933 Plane Did It BACKWARDS"
+}

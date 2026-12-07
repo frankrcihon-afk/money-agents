@@ -1,0 +1,99 @@
+{
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "bg": [
+  10,
+  26,
+  54
+ ],
+ "caption": "Cal Ripken Jr. played 2,632 consecutive games for the Baltimore Orioles \u2014 May 30, 1982 to September 19, 1998, over 16 years without missing one. He broke Lou Gehrig's record of 2,130, which had stood for 56 years, on September 6, 1995 \u2014 hitting a home run in his 2,131st straight game as Camden Yards cheered for 22 minutes. He ended the streak himself. Which record is more unbreakable \u2014 Ripken's 2,632 or Wilt's 100? Follow / subscribe / like @SumThingSports for daily athlete stories \u2014 https://linktr.ee/sumthingdata #Shorts #MLB #CalRipken #Baseball #IronMan",
+ "channel": "SumThing Sports",
+ "handle": "@SumThingSports",
+ "pin_comment": "Ripken's 2,632 or Wilt's 100 \u2014 which record is more unbreakable?",
+ "segments": [
+  {
+   "callout": [
+    "2,632 GAMES",
+    "IN A ROW"
+   ],
+   "clip": "commons-carpenter-hits-ball.ogv",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "SUMTHING SPORTS",
+   "narration": "Two thousand six hundred thirty-two games in a row \u2014 never missed one."
+  },
+  {
+   "callout": [
+    "CAL RIPKEN JR.",
+    "16 YEARS"
+   ],
+   "clip": "commons-ryu-pitching.webm",
+   "clip_start": 2,
+   "crop": "center",
+   "narration": "Cal Ripken, Baltimore Orioles \u2014 sixteen years without a day off."
+  },
+  {
+   "callout": [
+    "GEHRIG'S 2,130",
+    "56 YEARS"
+   ],
+   "clip": "commons-walter-johnson-pitching.webm",
+   "clip_start": 46,
+   "crop": "center",
+   "kicker": "THE OLD RECORD",
+   "narration": "The record was Gehrig's: two thousand one hundred thirty games, untouched for fifty-six years."
+  },
+  {
+   "callout": [
+    "SEPT 6, 1995",
+    "GAME 2,131"
+   ],
+   "clip": "commons-carpenter-hits-ball.ogv",
+   "clip_start": 8,
+   "crop": "center",
+   "kicker": "THE RECORD BREAKS",
+   "narration": "September sixth, nineteen ninety-five \u2014 two thousand one hundred thirty-one. Ripken broke it with a home run."
+  },
+  {
+   "callout": [
+    "22 MINUTES",
+    "OF CHEERING"
+   ],
+   "clip": "coverr-cheering-soccer-fans-5833.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "narration": "Camden Yards cheered for twenty-two minutes straight."
+  },
+  {
+   "callout": [
+    "2,632",
+    "THEN HE STOPPED"
+   ],
+   "clip": "commons-walter-johnson-pitching.webm",
+   "clip_start": 51,
+   "crop": "center",
+   "narration": "He reached two thousand six hundred thirty-two \u2014 then ended it himself."
+  },
+  {
+   "callout": [
+    "THE IRON MAN",
+    "2,632 GAMES"
+   ],
+   "clip": "coverr-cheering-soccer-fans-5833.mp4",
+   "clip_start": 11,
+   "crop": "center",
+   "narration": "That's why they called him the Iron Man \u2014 two thousand six hundred thirty-two, never missed one."
+  }
+ ],
+ "slug": "2026-12-07-sumthing-sports-ripken-2632",
+ "tagline": "daily athlete stories",
+ "title": "He Played 2,632 Games in a ROW \u2014 Never Missed ONE"
+}
