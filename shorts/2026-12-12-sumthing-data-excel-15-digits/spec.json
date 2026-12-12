@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-12-sumthing-data-excel-15-digits",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "Excel EATS Your 16th Digit \u2014 Card Numbers Break",
+ "caption": "Excel only stores 15 significant digits \u2014 type a 16-digit card or ID number and the last digit gets rounded to zero, permanently. Formatting later can't recover it. Fix: format the cell as Text BEFORE typing, or start with an apostrophe. Has Excel ever eaten yours? Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata #Shorts #Excel #DataAnalysis #Spreadsheets #ExcelTips",
+ "pin_comment": "Has Excel ever eaten the last digit of YOUR card or ID number?",
+ "segments": [
+  {
+   "narration": "Excel eats the sixteenth digit of your card number. Silently. No warning at all.",
+   "callout": [
+    "16TH DIGIT",
+    "EATEN"
+   ],
+   "clip": "coverr-a-woman-s-hands-typing-on-a-keyboard-1187.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "kicker": "EXCEL WARNING"
+  },
+  {
+   "narration": "Type a sixteen digit card or ID number into a cell, then press Enter.",
+   "callout": [
+    "16 DIGITS",
+    "TYPED IN"
+   ],
+   "clip": "coverr-giving-cashier-a-credit-card-9719.mp4",
+   "clip_start": 2,
+   "crop": "right"
+  },
+  {
+   "narration": "Excel only stores fifteen significant digits of precision. That is the hard limit.",
+   "callout": [
+    "ONLY 15",
+    "DIGITS"
+   ],
+   "clip": "coverr-typing-on-a-black-laptop-6507.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "So digit sixteen gets rounded away, replaced with a zero, permanently.",
+   "callout": [
+    "DIGIT 16",
+    "BECOMES 0"
+   ],
+   "clip": "coverr-person-typing-on-a-keyboard-2802.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Wait, formatting later cannot bring it back. The original digit is already gone.",
+   "callout": [
+    "CAN'T UNDO",
+    "IT LATER"
+   ],
+   "clip": "coverr-transferring-card-details-5376.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Fix it first: format the cell as Text before typing, or start with an apostrophe.",
+   "callout": [
+    "FORMAT AS",
+    "TEXT FIRST"
+   ],
+   "clip": "coverr-typing-on-a-white-keyboard-8842.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Protect every long number before Excel eats that sixteenth digit again.",
+   "callout": [
+    "SAVE DIGIT",
+    "SIXTEEN"
+   ],
+   "clip": "coverr-slow-motion-typing-on-a-laptop-7199.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  }
+ ]
+}

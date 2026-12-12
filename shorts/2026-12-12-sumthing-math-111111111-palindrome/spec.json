@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-12-sumthing-math-111111111-palindrome",
+ "channel": "SumThing Math",
+ "handle": "@SumThingMath",
+ "tagline": "daily math tricks",
+ "bg": [
+  76,
+  29,
+  149
+ ],
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "title": "111,111,111 Squared = 12345678987654321",
+ "caption": "11x11=121, 111x111=12,321, and it climbs all the way to nine ones: 111,111,111 squared = 12,345,678,987,654,321. Add a tenth one and it breaks \u2014 column sums hit 10 and carry, giving 1,234,567,900,987,654,321. Follow / subscribe / like @SumThingMath for daily math tricks \u2014 https://linktr.ee/sumthingdata #Shorts #Math #MathTricks #MentalMath #Palindrome",
+ "pin_comment": "Did your calculator show the palindrome \u2014 or did it round the last digit to 0?",
+ "segments": [
+  {
+   "narration": "Nine ones squared makes the most satisfying number in math. Watch.",
+   "callout": [
+    "111,111,111",
+    "SQUARED"
+   ],
+   "clip": "coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "kicker": "PALINDROME"
+  },
+  {
+   "narration": "Eleven squared is one twenty-one. One hundred eleven squared is twelve thousand three hundred twenty-one.",
+   "callout": [
+    "11x11=121",
+    "111x111=12321"
+   ],
+   "clip": "coverr-a-trader-writing-analytical-data-in-a-notebook-652.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Each extra one climbs one higher, then walks straight back down again.",
+   "callout": [
+    "CLIMBS UP",
+    "WALKS DOWN"
+   ],
+   "clip": "coverr-student-writing-notes-in-a-notebook-7839.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Nine ones gives one two three four five six seven eight nine, then back down to one.",
+   "callout": [
+    "123456789",
+    "87654321"
+   ],
+   "clip": "coverr-calculating-expenses-on-smartphone.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Wait, add a tenth one and the pattern breaks. Column sums hit ten and carry.",
+   "callout": [
+    "BUT 10 ONES",
+    "BREAKS IT"
+   ],
+   "clip": "coverr-calculating-expenses-with-cash-and-calculator.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Ten ones squared starts one two three four five six seven nine zero, no palindrome.",
+   "callout": [
+    "12345679",
+    "00987654321"
+   ],
+   "clip": "coverr-female-student-writing-out-notes-4305.mp4",
+   "clip_start": 2,
+   "crop": "right"
+  },
+  {
+   "narration": "So nine ones is the peak. Square it, and watch the palindrome climb.",
+   "callout": [
+    "NINE ONES",
+    "IS THE PEAK"
+   ],
+   "clip": "coverr-teenager-writing-in-a-notebook-1062.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  }
+ ]
+}

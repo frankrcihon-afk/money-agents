@@ -1,0 +1,1 @@
+11x11=121, 111x111=12,321, and it climbs all the way to nine ones: 111,111,111 squared = 12,345,678,987,654,321. Add a tenth one and it breaks — column sums hit 10 and carry, giving 1,234,567,900,987,654,321. Follow / subscribe / like @SumThingMath for daily math tricks — https://linktr.ee/sumthingdata #Shorts #Math #MathTricks #MentalMath #Palindrome

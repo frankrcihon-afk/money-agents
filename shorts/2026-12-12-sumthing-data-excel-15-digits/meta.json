@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-12-sumthing-data-excel-15-digits",
+  "title": "Excel EATS Your 16th Digit \u2014 Card Numbers Break",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "duration": 33.083,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-12-sumthing-data-excel-15-digits/2026-12-12-sumthing-data-excel-15-digits.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "Excel only stores 15 significant digits \u2014 type a 16-digit card or ID number and the last digit gets rounded to zero, permanently. Formatting later can't recover it. Fix: format the cell as Text BEFORE typing, or start with an apostrophe. Has Excel ever eaten yours? Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata #Shorts #Excel #DataAnalysis #Spreadsheets #ExcelTips",
+  "pin_comment": "Has Excel ever eaten the last digit of YOUR card or ID number?",
+  "format": "broll-v2",
+  "segment_durations": [
+    4.815,
+    4.85,
+    4.606,
+    4.293,
+    5.128,
+    5.128,
+    4.224
+  ],
+  "clips": [
+    {
+      "file": "coverr-a-woman-s-hands-typing-on-a-keyboard-1187.mp4",
+      "source": "coverr-a-woman-s-hands-typing-on-a-keyboard-1187.mp4"
+    },
+    {
+      "file": "coverr-giving-cashier-a-credit-card-9719.mp4",
+      "source": "coverr-giving-cashier-a-credit-card-9719.mp4"
+    },
+    {
+      "file": "coverr-typing-on-a-black-laptop-6507.mp4",
+      "source": "coverr-typing-on-a-black-laptop-6507.mp4"
+    },
+    {
+      "file": "coverr-person-typing-on-a-keyboard-2802.mp4",
+      "source": "coverr-person-typing-on-a-keyboard-2802.mp4"
+    },
+    {
+      "file": "coverr-transferring-card-details-5376.mp4",
+      "source": "coverr-transferring-card-details-5376.mp4"
+    },
+    {
+      "file": "coverr-typing-on-a-white-keyboard-8842.mp4",
+      "source": "coverr-typing-on-a-white-keyboard-8842.mp4"
+    },
+    {
+      "file": "coverr-slow-motion-typing-on-a-laptop-7199.mp4",
+      "source": "coverr-slow-motion-typing-on-a-laptop-7199.mp4"
+    }
+  ]
+}

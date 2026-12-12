@@ -1,0 +1,97 @@
+{
+  "slug": "2026-12-12-sumthing-travel-gibraltar-runway",
+  "channel": "SumThing Travel",
+  "handle": "@SumThingTravel",
+  "tagline": "daily travel hacks",
+  "bg": [
+    10,
+    61,
+    84
+  ],
+  "accent": [
+    45,
+    212,
+    191
+  ],
+  "accent2": [
+    249,
+    115,
+    22
+  ],
+  "title": "Cars Drove ACROSS This Runway for 80 Years",
+  "caption": "Cars drove straight across this runway for 80 years! At Gibraltar, the runway crosses Winston Churchill Avenue, the main road to the Spanish border, and barriers closed it for every aircraft movement \u2014 more than 15 times a day. The Kingsway tunnel opened Mar 31, 2023 so vehicles keep moving, but pedestrians and cyclists can still cross the runway when it's open. Would you walk it? Follow / subscribe / like @SumThingTravel for daily travel hacks \u2014 https://linktr.ee/sumthingdata #Shorts #Travel #Airports #Gibraltar #TravelTips",
+  "pin_comment": "Would you walk across a live runway \u2014 or take the tunnel every time?",
+  "segments": [
+    {
+      "narration": "Cars drove straight across this runway for eighty years.",
+      "callout": [
+        "CARS CROSSED",
+        "THIS RUNWAY?!"
+      ],
+      "clip": "coverr-plane-landing-in-india-3496.mp4",
+      "clip_start": 2,
+      "crop": "center",
+      "kicker": "SUMTHING TRAVEL"
+    },
+    {
+      "narration": "At Gibraltar, the runway crosses Winston Churchill Avenue, the main road to the Spanish border.",
+      "callout": [
+        "GIBRALTAR RUNWAY",
+        "CROSSES THE MAIN ROAD"
+      ],
+      "clip": "coverr-cars-driving-on-a-road-near-the-sea-5771.mp4",
+      "clip_start": 1,
+      "crop": "center"
+    },
+    {
+      "narration": "For decades, barriers closed that road for every aircraft movement.",
+      "callout": [
+        "BARRIERS CLOSED",
+        "THE ROAD"
+      ],
+      "clip": "coverr-planes-heading-to-the-runway-8804.mp4",
+      "clip_start": 2,
+      "crop": "left"
+    },
+    {
+      "narration": "That happened over fifteen times a day \u2014 every plane stopped traffic.",
+      "callout": [
+        "15+ TIMES A DAY",
+        "TRAFFIC STOPPED"
+      ],
+      "clip": "coverr-busy-highway-overpass-in-daylight.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "Wait \u2014 the Kingsway tunnel opened March thirty-first, twenty twenty-three, so vehicles keep moving.",
+      "callout": [
+        "KINGSWAY TUNNEL",
+        "OPENED MAR 31, 2023"
+      ],
+      "clip": "coverr-tunnel-in-sao-vicente-4488.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "But pedestrians and cyclists can still cross the runway itself when it's open.",
+      "callout": [
+        "YOU CAN STILL",
+        "WALK THE RUNWAY"
+      ],
+      "clip": "coverr-a-guy-crosses-a-road-in-a-city-1246.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "Eighty years of cars on a runway \u2014 would you walk it?",
+      "callout": [
+        "80 YEARS",
+        "WOULD YOU WALK IT?"
+      ],
+      "clip": "coverr-planes-at-the-airport-1097.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    }
+  ]
+}

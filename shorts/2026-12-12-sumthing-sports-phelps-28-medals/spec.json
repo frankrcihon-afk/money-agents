@@ -1,0 +1,98 @@
+{
+  "accent": [
+    249,
+    115,
+    22
+  ],
+  "accent2": [
+    255,
+    199,
+    0
+  ],
+  "bg": [
+    10,
+    26,
+    54
+  ],
+  "caption": "Michael Phelps is the most decorated Olympian ever: 28 medals, including a record 23 golds (plus 3 silver, 2 bronze), Athens 2004 through Rio 2016 — and 8 golds at Beijing 2008 alone, the most by anyone at a single Olympics. Follow / subscribe / like @SumThingSports for daily athlete stories — https://linktr.ee/sumthingdata #Shorts #Sports #Olympics #Swimming #MichaelPhelps",
+  "channel": "SumThing Sports",
+  "handle": "@SumThingSports",
+  "pin_comment": "Phelps' 28 medals or Gretzky's 2,857 points — which record falls first?",
+  "segments": [
+    {
+      "callout": [
+        "28 OLYMPIC MEDALS",
+        "23 GOLD"
+      ],
+      "clip": "front-crawl-above.webm",
+      "clip_start": 1,
+      "crop": "center",
+      "kicker": "SUMTHING SPORTS",
+      "narration": "One swimmer owns twenty-eight Olympic medals. Twenty-three of them are gold."
+    },
+    {
+      "callout": [
+        "MICHAEL PHELPS",
+        "MOST DECORATED EVER"
+      ],
+      "clip": "front-crawl-under.webm",
+      "clip_start": 1,
+      "crop": "center",
+      "narration": "Michael Phelps is the most decorated Olympian in history, and honestly, it is not even close."
+    },
+    {
+      "callout": [
+        "ATHENS 2004 → RIO 2016",
+        "23G · 3S · 2B"
+      ],
+      "clip": "sprint-crawl-under.webm",
+      "clip_start": 2.5,
+      "crop": "center",
+      "narration": "Athens through Rio: twenty-three gold, three silver, and two bronze medals."
+    },
+    {
+      "callout": [
+        "BEIJING 2008",
+        "8 GOLDS"
+      ],
+      "clip": "dolphin-under.webm",
+      "clip_start": 2.5,
+      "crop": "center",
+      "kicker": "THE INSANE PART",
+      "narration": "Wait for Beijing. In 2008, Phelps won eight gold medals at a single Olympics."
+    },
+    {
+      "callout": [
+        "MOST EVER",
+        "AT ONE GAMES"
+      ],
+      "clip": "coverr-cheering-soccer-fans-5833.mp4",
+      "clip_start": 2,
+      "crop": "center",
+      "narration": "Nobody else has ever won that many golds at one Games."
+    },
+    {
+      "callout": [
+        "28 PODIUMS",
+        "23 ON TOP"
+      ],
+      "clip": "sprint-crawl-under.webm",
+      "clip_start": 5.5,
+      "crop": "center",
+      "narration": "Four straight medal Games. Twenty-eight podiums. Twenty-three times on top."
+    },
+    {
+      "callout": [
+        "28 OLYMPIC MEDALS",
+        "23 GOLD"
+      ],
+      "clip": "front-crawl-under.webm",
+      "clip_start": 5,
+      "crop": "center",
+      "narration": "So yes, one swimmer owns twenty-eight Olympic medals, twenty-three of them gold."
+    }
+  ],
+  "slug": "2026-12-12-sumthing-sports-phelps-28-medals",
+  "tagline": "daily athlete stories",
+  "title": "28 Olympic Medals — 23 of Them GOLD"
+}
