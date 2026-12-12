@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-12-sumthing-data-textjoin-252",
+  "title": "1 Excel Formula Joins 252 Things \u2014 Stop Typing &",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "duration": 34.917,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-12-sumthing-data-textjoin-252/2026-12-12-sumthing-data-textjoin-252.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "Stop chaining A2&\", \"&B2&\", \"&C2. =TEXTJOIN(\", \",TRUE,A2:C2) joins the whole range, writes the delimiter once, and TRUE skips blank cells so you get no double commas. It takes up to 252 text arguments \u2014 but past 32,767 characters Excel returns #VALUE!. Are you still chaining ampersands? Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata #Shorts #Excel #TEXTJOIN #DataAnalysis #Spreadsheets",
+  "pin_comment": "Are you still chaining ampersands \u2014 or have you switched to TEXTJOIN?",
+  "format": "broll-v2",
+  "segment_durations": [
+    5.024,
+    5.024,
+    6.241,
+    4.363,
+    4.328,
+    5.719,
+    4.154
+  ],
+  "clips": [
+    {
+      "file": "coverr-close-up-of-a-man-typing-on-the-keyboard-4926.mp4",
+      "source": "coverr-close-up-of-a-man-typing-on-the-keyboard-4926.mp4"
+    },
+    {
+      "file": "coverr-a-man-working-on-a-laptop-at-the-office-9085.mp4",
+      "source": "coverr-a-man-working-on-a-laptop-at-the-office-9085.mp4"
+    },
+    {
+      "file": "coverr-hands-typing-on-a-laptop-8987.mp4",
+      "source": "coverr-hands-typing-on-a-laptop-8987.mp4"
+    },
+    {
+      "file": "coverr-typing-on-a-laptop-8547.mp4",
+      "source": "coverr-typing-on-a-laptop-8547.mp4"
+    },
+    {
+      "file": "coverr-fingers-typing-on-a-laptop-775.mp4",
+      "source": "coverr-fingers-typing-on-a-laptop-775.mp4"
+    },
+    {
+      "file": "coverr-a-casual-man-typing-on-a-laptop-9754.mp4",
+      "source": "coverr-a-casual-man-typing-on-a-laptop-9754.mp4"
+    },
+    {
+      "file": "coverr-typing-quickly-on-a-laptop-3805.mp4",
+      "source": "coverr-typing-quickly-on-a-laptop-3805.mp4"
+    }
+  ]
+}

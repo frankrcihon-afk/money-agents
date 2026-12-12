@@ -1,0 +1,98 @@
+{
+  "accent": [
+    249,
+    115,
+    22
+  ],
+  "accent2": [
+    255,
+    199,
+    0
+  ],
+  "bg": [
+    10,
+    26,
+    54
+  ],
+  "caption": "Delete all 894 of Wayne Gretzky's goals and he STILL leads hockey. Gretzky retired in 1999 with 2,857 points \u2014 894 goals plus 1,963 assists in 1,487 games. His assists alone beat Jaromir Jagr's 1,921 total points by 42. Is 2,857 the most unbreakable record in sports? Follow / subscribe / like @SumThingSports for daily athlete stories \u2014 https://linktr.ee/sumthingdata #Shorts #Hockey #WayneGretzky #NHL #SportsHistory",
+  "channel": "SumThing Sports",
+  "handle": "@SumThingSports",
+  "pin_comment": "Assists alone beating everyone else's total points \u2014 is Gretzky's 2,857 the most unbreakable record in sports?",
+  "segments": [
+    {
+      "callout": [
+        "DELETE 894 GOALS",
+        "STILL #1"
+      ],
+      "clip": "hockey-penalty.ogv",
+      "clip_start": 6.5,
+      "crop": "center",
+      "kicker": "SUMTHING SPORTS",
+      "narration": "Delete all 894 of Wayne Gretzky's goals. He still leads hockey."
+    },
+    {
+      "callout": [
+        "2,857 POINTS",
+        "1,487 GAMES"
+      ],
+      "clip": "remise-en-jeu.ogv",
+      "clip_start": 1,
+      "crop": "center",
+      "narration": "Gretzky retired in 1999 with 2,857 career points."
+    },
+    {
+      "callout": [
+        "894 GOALS",
+        "1,963 ASSISTS"
+      ],
+      "clip": "burrows.webm",
+      "clip_start": 6,
+      "crop": "center",
+      "narration": "That was 894 goals plus 1,963 assists."
+    },
+    {
+      "callout": [
+        "ERASE THE GOALS",
+        "1,963 LEFT"
+      ],
+      "clip": "coverr-ice-skating-pov-6157.mp4",
+      "clip_start": 1,
+      "crop": "center",
+      "kicker": "THE INSANE PART",
+      "narration": "Now erase every goal. Only the assists remain: 1,963 points."
+    },
+    {
+      "callout": [
+        "2ND: JAGR",
+        "1,921 POINTS"
+      ],
+      "clip": "sap-center.webm",
+      "clip_start": 1,
+      "crop": "center",
+      "narration": "Wait. Second place? Jaromir Jagr, with 1,921 points."
+    },
+    {
+      "callout": [
+        "ASSISTS ALONE",
+        "WIN BY 42"
+      ],
+      "clip": "eisbaren.webm",
+      "clip_start": 28,
+      "crop": "center",
+      "narration": "Gretzky's assists alone beat Jagr by 42, and everyone else."
+    },
+    {
+      "callout": [
+        "DELETE 894 GOALS",
+        "STILL #1"
+      ],
+      "clip": "hockey-penalty.ogv",
+      "clip_start": 8,
+      "crop": "center",
+      "narration": "Delete his 894 goals, and Gretzky still leads hockey."
+    }
+  ],
+  "slug": "2026-12-12-sumthing-sports-gretzky-1963",
+  "tagline": "daily athlete stories",
+  "title": "Delete His 894 Goals \u2014 Gretzky STILL Leads Hockey"
+}

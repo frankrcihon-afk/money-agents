@@ -1,0 +1,97 @@
+{
+  "slug": "2026-12-12-inksprocket-129600-drawings",
+  "channel": "InkSprocket",
+  "handle": "@InkSprocket",
+  "tagline": "daily cartoons & stories",
+  "bg": [
+    30,
+    18,
+    48
+  ],
+  "accent": [
+    255,
+    199,
+    0
+  ],
+  "accent2": [
+    255,
+    107,
+    107
+  ],
+  "title": "A 90-Minute Cartoon Can Need 64,800 Drawings",
+  "caption": "A 90-minute cartoon can need 64,800 drawings — and 129,600 if it's animated on ones! Film runs 24 fps, but most scenes are drawn on twos (12 drawings/sec) to halve the work, switching to ones for fast action so it doesn't strobe. Could you draw the same character 12 times a second? Follow / subscribe / like @InkSprocket for daily cartoons & stories — https://linktr.ee/sumthingdata #Shorts #Animation #Cartoon #Drawing #DidYouKnow",
+  "pin_comment": "64,800 drawings for one movie — could you draw the same character 12 times a second?",
+  "segments": [
+    {
+      "narration": "A ninety-minute cartoon can need sixty-four thousand eight hundred drawings. Here's why.",
+      "callout": [
+        "64,800",
+        "DRAWINGS?!"
+      ],
+      "clip": "coverr-drawing-a-cube-1525.mp4",
+      "clip_start": 2,
+      "crop": "center",
+      "kicker": "INKSPROCKET"
+    },
+    {
+      "narration": "Film animation runs at twenty-four frames every single second.",
+      "callout": [
+        "24 FRAMES",
+        "EVERY SECOND"
+      ],
+      "clip": "coverr-drawing-in-a-notebook-6453.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "On ones, that's a new drawing every frame: twenty-four a second.",
+      "callout": [
+        "ON ONES",
+        "24 / SECOND"
+      ],
+      "clip": "coverr-drawing-a-portrait-1909.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "Most scenes use twos, holding each drawing two frames and halving the work.",
+      "callout": [
+        "ON TWOS",
+        "12 / SECOND"
+      ],
+      "clip": "coverr-close-up-of-an-artist-s-signature-5970.mp4",
+      "clip_start": 2,
+      "crop": "left"
+    },
+    {
+      "narration": "Wait — fast action switches back to ones, so movement doesn't strobe.",
+      "callout": [
+        "FAST ACTION?",
+        "BACK TO ONES"
+      ],
+      "clip": "coverr-close-up-of-an-artist-at-a-drawing-process-6147.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "Ninety minutes: five thousand four hundred seconds. Times twelve — sixty-four thousand eight hundred.",
+      "callout": [
+        "5,400 SEC × 12",
+        "= 64,800"
+      ],
+      "clip": "coverr-old-man-drawing-in-a-notebook-7324.mp4",
+      "clip_start": 2,
+      "crop": "right"
+    },
+    {
+      "narration": "On ones? One hundred twenty-nine thousand six hundred drawings, for one cartoon.",
+      "callout": [
+        "ON ONES: 129,600",
+        "ONE CARTOON"
+      ],
+      "clip": "coverr-close-up-of-a-drawing-sketchbook-on-a-stony-coast-5284.mp4",
+      "clip_start": 1,
+      "crop": "center"
+    }
+  ]
+}

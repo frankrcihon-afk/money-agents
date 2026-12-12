@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-12-inksprocket-129600-drawings",
+  "title": "A 90-Minute Cartoon Can Need 64,800 Drawings",
+  "channel": "InkSprocket",
+  "handle": "@InkSprocket",
+  "duration": 31.75,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-12-inksprocket-129600-drawings/2026-12-12-inksprocket-129600-drawings.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "A 90-minute cartoon can need 64,800 drawings \u2014 and 129,600 if it's animated on ones! Film runs 24 fps, but most scenes are drawn on twos (12 drawings/sec) to halve the work, switching to ones for fast action so it doesn't strobe. Could you draw the same character 12 times a second? Follow / subscribe / like @InkSprocket for daily cartoons & stories \u2014 https://linktr.ee/sumthingdata #Shorts #Animation #Cartoon #Drawing #DidYouKnow",
+  "pin_comment": "64,800 drawings for one movie \u2014 could you draw the same character 12 times a second?",
+  "format": "broll-v2",
+  "segment_durations": [
+    4.954,
+    3.91,
+    3.771,
+    4.224,
+    4.015,
+    5.615,
+    5.232
+  ],
+  "clips": [
+    {
+      "file": "coverr-drawing-a-cube-1525.mp4",
+      "source": "coverr-drawing-a-cube-1525.mp4"
+    },
+    {
+      "file": "coverr-drawing-in-a-notebook-6453.mp4",
+      "source": "coverr-drawing-in-a-notebook-6453.mp4"
+    },
+    {
+      "file": "coverr-drawing-a-portrait-1909.mp4",
+      "source": "coverr-drawing-a-portrait-1909.mp4"
+    },
+    {
+      "file": "coverr-close-up-of-an-artist-s-signature-5970.mp4",
+      "source": "coverr-close-up-of-an-artist-s-signature-5970.mp4"
+    },
+    {
+      "file": "coverr-close-up-of-an-artist-at-a-drawing-process-6147.mp4",
+      "source": "coverr-close-up-of-an-artist-at-a-drawing-process-6147.mp4"
+    },
+    {
+      "file": "coverr-old-man-drawing-in-a-notebook-7324.mp4",
+      "source": "coverr-old-man-drawing-in-a-notebook-7324.mp4"
+    },
+    {
+      "file": "coverr-close-up-of-a-drawing-sketchbook-on-a-stony-coast-5284.mp4",
+      "source": "coverr-close-up-of-a-drawing-sketchbook-on-a-stony-coast-5284.mp4"
+    }
+  ]
+}

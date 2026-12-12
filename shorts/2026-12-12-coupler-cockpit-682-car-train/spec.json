@@ -1,0 +1,97 @@
+{
+  "slug": "2026-12-12-coupler-cockpit-682-car-train",
+  "channel": "Coupler & Cockpit",
+  "handle": "@CouplerAndCockpit",
+  "tagline": "daily planes & trains",
+  "bg": [
+    11,
+    42,
+    74
+  ],
+  "accent": [
+    56,
+    189,
+    248
+  ],
+  "accent2": [
+    245,
+    158,
+    11
+  ],
+  "title": "682 Cars, 4.57 Miles \u2014 ONE Driver Ran This Train",
+  "caption": "682 ore cars. 7.353 km (4.57 miles). ONE driver. On June 21, 2001, BHP Iron Ore ran this train 275 km from the Yandi/Newman mines to Port Hedland, Western Australia \u2014 8 GE AC6000CW locomotives distributed along its length, 99,732 tonnes total with 82,000 tonnes of ore, on 5,648 wheels. A coupler parted on the Chichester Ranges climb, interrupting the journey for 4h40. Would you trust the radio link? Follow / subscribe / like @CouplerAndCockpit for daily planes & trains \u2014 https://linktr.ee/sumthingdata #Shorts #Trains #FreightTrain #Railway #Australia",
+  "pin_comment": "One driver, 682 cars \u2014 would you trust the radio link to 7 other locomotives?",
+  "segments": [
+    {
+      "narration": "Six hundred eighty-two cars. Four point five seven miles. One driver ran this entire train.",
+      "callout": [
+        "682 CARS",
+        "4.57 MILES"
+      ],
+      "kicker": "ONE DRIVER",
+      "clip": "coverr-sunset-from-a-train-3777.mp4",
+      "clip_start": 2,
+      "crop": "right"
+    },
+    {
+      "narration": "June twenty-first, two thousand one, BHP Iron Ore crossed Western Australia toward Port Hedland.",
+      "callout": [
+        "WESTERN",
+        "AUSTRALIA"
+      ],
+      "clip": "coverr-a-barren-desert-4652.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "Eight locomotives were spread along it, all controlled by one driver.",
+      "callout": [
+        "8 LOCOMOTIVES",
+        "1 DRIVER"
+      ],
+      "clip": "coverr-train-in-the-woods-2841.mp4",
+      "clip_start": 3,
+      "crop": "center"
+    },
+    {
+      "narration": "Ninety-nine thousand seven hundred thirty-two tonnes, eighty-two thousand of it ore.",
+      "callout": [
+        "99,732 TONNES",
+        "82,000 T ORE"
+      ],
+      "clip": "coverr-train-tracks-3223.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "Wait, count the wheels: five thousand six hundred forty-eight.",
+      "callout": [
+        "5,648",
+        "WHEELS"
+      ],
+      "clip": "coverr-an-empty-desert-2948.mp4",
+      "clip_start": 2,
+      "crop": "left"
+    },
+    {
+      "narration": "A coupler parted on the Chichester climb, stopping it four hours forty.",
+      "callout": [
+        "COUPLER PARTED",
+        "4H 40M STOP"
+      ],
+      "clip": "coverr-train-leaving-a-tunnel-4251.mp4",
+      "clip_start": 3,
+      "crop": "center"
+    },
+    {
+      "narration": "One driver. Six hundred eighty-two cars. Four point five seven miles.",
+      "callout": [
+        "ONE DRIVER",
+        "682 CARS"
+      ],
+      "clip": "coverr-a-moving-train-6272.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    }
+  ]
+}

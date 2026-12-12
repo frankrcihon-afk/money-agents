@@ -1,0 +1,97 @@
+{
+  "slug": "2026-12-12-sumthing-travel-four-corners",
+  "channel": "SumThing Travel",
+  "handle": "@SumThingTravel",
+  "tagline": "daily travel hacks",
+  "bg": [
+    10,
+    61,
+    84
+  ],
+  "accent": [
+    45,
+    212,
+    191
+  ],
+  "accent2": [
+    249,
+    115,
+    22
+  ],
+  "title": "Stand in 4 States at ONCE — Only 1 Spot in America",
+  "caption": "You can stand in 4 states at once — in exactly 1 spot in America! Four Corners is where Arizona, Colorado, New Mexico and Utah meet on the Colorado Plateau, about 40 miles southwest of Cortez, Colorado, maintained by Navajo Nation Parks & Recreation. Put a hand or foot in each state for the photo. Is Four Corners on your road-trip list? Follow / subscribe / like @SumThingTravel for daily travel hacks — https://linktr.ee/sumthingdata #Shorts #Travel #RoadTrip #FourCorners #DidYouKnow",
+  "pin_comment": "Four states, one photo — is Four Corners on your road-trip list or too far for one picture?",
+  "segments": [
+    {
+      "narration": "Stand in four states at once — in exactly one spot in America.",
+      "callout": [
+        "4 STATES AT ONCE",
+        "1 SPOT IN AMERICA"
+      ],
+      "clip": "coverr-a-barren-desert-4652.mp4",
+      "clip_start": 2,
+      "crop": "left",
+      "kicker": "SUMTHING TRAVEL"
+    },
+    {
+      "narration": "It's Four Corners, where Arizona, Colorado, New Mexico, and Utah all meet.",
+      "callout": [
+        "AZ • CO • NM • UT",
+        "FOUR CORNERS"
+      ],
+      "clip": "coverr-car-driving-through-the-desert-1737.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "The monument is on the Colorado Plateau, forty miles southwest of Cortez, Colorado.",
+      "callout": [
+        "COLORADO PLATEAU",
+        "40 MI FROM CORTEZ"
+      ],
+      "clip": "coverr-road-in-california-1634.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "Navajo Nation Parks and Recreation maintains it, near U.S. Highway one sixty.",
+      "callout": [
+        "NAVAJO NATION",
+        "PARKS & REC"
+      ],
+      "clip": "coverr-desert-in-california-3673.mp4",
+      "clip_start": 1,
+      "crop": "center"
+    },
+    {
+      "narration": "Wait — Navajo Nation and Ute Mountain Ute lands also meet here.",
+      "callout": [
+        "ALSO: NAVAJO +",
+        "UTE MOUNTAIN UTE"
+      ],
+      "clip": "coverr-an-empty-desert-2948.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "Its inscription reads: Four states here meet in freedom under God.",
+      "callout": [
+        "FOUR STATES HERE MEET",
+        "IN FREEDOM UNDER GOD"
+      ],
+      "clip": "coverr-travelers-in-the-desert-3525.mp4",
+      "clip_start": 2,
+      "crop": "right"
+    },
+    {
+      "narration": "Put a hand or foot in each state: four states, one photo, one spot.",
+      "callout": [
+        "4 STATES",
+        "1 PHOTO"
+      ],
+      "clip": "coverr-driving-in-the-desert-8925.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    }
+  ]
+}
