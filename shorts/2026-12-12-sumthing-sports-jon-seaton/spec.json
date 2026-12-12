@@ -1,0 +1,65 @@
+{
+  "accent": [249, 115, 22],
+  "accent2": [255, 199, 0],
+  "bg": [10, 26, 54],
+  "caption": "Jon Seaton has over 2 MILLION followers and just 5 career tackles. The Hillsborough, New Jersey defensive tackle went from Elon to Ole Miss, where his 2025 debut was exactly one defensive snap. Would you trade playing time for 2 million followers? Follow @SumThingSports for daily sports stories 🏆 https://linktr.ee/sumthingdata #Shorts #CollegeFootball #JonSeaton #OleMiss #WWE",
+  "channel": "SumThing Sports",
+  "handle": "@SumThingSports",
+  "pin_comment": "2 million followers but only 1 snap at Ole Miss — would you trade playing time for that audience? 🏆",
+  "segments": [
+    {
+      "callout": ["2 MILLION FOLLOWERS", "5 TACKLES"],
+      "clip": "coverr-scrolling-through-instagram-2619.mp4",
+      "clip_start": 4,
+      "crop": "center",
+      "kicker": "SUMTHING SPORTS",
+      "narration": "Jon Seaton has over two million followers, and five career tackles."
+    },
+    {
+      "callout": ["285-POUND DT", "HILLSBOROUGH, NJ"],
+      "clip": "coverr-athlete-doing-a-tire-flip-exercise-6897.mp4",
+      "clip_start": 8,
+      "crop": "center",
+      "narration": "The 285-pound defensive tackle is from Hillsborough, New Jersey."
+    },
+    {
+      "callout": ["ELON: 24 GAMES", "5 TACKLES"],
+      "clip": "coverr-a-man-squatting-in-the-gym-2016.mp4",
+      "clip_start": 1,
+      "crop": "center",
+      "narration": "At Elon, he played 24 games and tallied just five tackles."
+    },
+    {
+      "callout": ["WWE PICKED HIM", "FIRST NIL CLASS"],
+      "clip": "coverr-man-prepares-battle-ropes-3055.mp4",
+      "clip_start": 2,
+      "crop": "center",
+      "kicker": "BUT HERE'S THE TWIST",
+      "narration": "But WWE picked him for its first NIL class, just 15 athletes."
+    },
+    {
+      "callout": ["OLE MISS 2025", "NON-SCHOLARSHIP"],
+      "clip": "notre-dame-entering.webm",
+      "clip_start": 10,
+      "crop": "center",
+      "narration": "In 2025, he joined Ole Miss as a non-scholarship player."
+    },
+    {
+      "callout": ["HIS DEBUT", "EXACTLY 1 SNAP"],
+      "clip": "coverr-cheering-soccer-fans-5833.mp4",
+      "clip_start": 2,
+      "crop": "center",
+      "narration": "His Rebels debut against The Citadel? Exactly one defensive snap."
+    },
+    {
+      "callout": ["2 MILLION FOLLOWERS", "5 TACKLES"],
+      "clip": "coverr-scrolling-through-instagram-2619.mp4",
+      "clip_start": 12,
+      "crop": "center",
+      "narration": "Two million followers, five tackles. Jon Seaton built a different career."
+    }
+  ],
+  "slug": "2026-12-12-sumthing-sports-jon-seaton",
+  "tagline": "daily athlete stories",
+  "title": "Jon Seaton: 2 MILLION Followers, 1 Snap at Ole Miss"
+}
