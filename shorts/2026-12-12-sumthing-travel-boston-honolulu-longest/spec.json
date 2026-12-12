@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-12-sumthing-travel-boston-honolulu-longest",
+  "channel": "SumThing Travel",
+  "handle": "@SumThingTravel",
+  "tagline": "daily travel hacks",
+  "bg": [10, 61, 84],
+  "accent": [45, 212, 191],
+  "accent2": [249, 115, 22],
+  "title": "5,095-Mile Flight Returns for Just 17 DAYS",
+  "caption": "America's longest domestic flight is back — for 17 days only. Boston to Honolulu nonstop returns December 19 on Delta: 5,095 miles, about 11 hours westbound and 9 hours 40 back with the jet stream. That's longer than the average US-to-Europe flight. But Delta cut 81% of the planned schedule before it even started — last departure January 3, then New York to Honolulu takes the crown. Would you take an 11-hour domestic flight? Follow / subscribe / like @SumThingTravel for daily travel hacks — https://linktr.ee/sumthingdata #Shorts #Travel #Flights #Hawaii #Boston",
+  "pin_comment": "11 hours nonstop Boston to Honolulu — dream flight or way too long in one seat?",
+  "segments": [
+    {"narration": "America's longest domestic flight is five thousand ninety-five miles — and it's only back for seventeen days.", "callout": ["5,095 MILES", "17 DAYS ONLY"], "kicker": "SUMTHING TRAVEL", "clip": "coverr-airplane-flying-through-clouds-415.mp4", "clip_start": 2, "crop": "center"},
+    {"narration": "Boston to Honolulu, nonstop, returns December nineteenth on Delta.", "callout": ["BOSTON → HONOLULU", "DEC 19"], "clip": "coverr-boarding-a-plane-5868.mp4", "clip_start": 2, "crop": "center"},
+    {"narration": "Westbound takes about eleven hours. The return, nine hours forty, thanks to the jet stream.", "callout": ["11 HOURS", "9H 40M BACK"], "clip": "coverr-flying-through-the-clouds-5275.mp4", "clip_start": 2, "crop": "left"},
+    {"narration": "That's longer than the average U.S. to Europe flight.", "callout": ["LONGER THAN", "U.S. → EUROPE"], "clip": "coverr-airplane-view-9545.mp4", "clip_start": 2, "crop": "center"},
+    {"narration": "But here's the catch: Delta cut eighty-one percent of the planned schedule before it even started.", "callout": ["81% CUT", "BEFORE LAUNCH"], "clip": "coverr-people-boarding-an-airplane-8506.mp4", "clip_start": 2, "crop": "center"},
+    {"narration": "Last departure is January third. After that, New York to Honolulu takes the crown.", "callout": ["LAST FLIGHT JAN 3", "NYC TAKES THE CROWN"], "clip": "coverr-plane-over-manhattan-7270.mp4", "clip_start": 2, "crop": "left"},
+    {"narration": "So the longest domestic flight in America is back — for seventeen days only.", "callout": ["LONGEST IN AMERICA", "17 DAYS ONLY"], "clip": "coverr-a-tropical-beach-681.mp4", "clip_start": 2, "crop": "center"}
+  ]
+}

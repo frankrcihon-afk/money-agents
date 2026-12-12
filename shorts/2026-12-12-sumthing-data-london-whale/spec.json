@@ -1,0 +1,97 @@
+{
+  "accent": [
+    46,
+    204,
+    113
+  ],
+  "accent2": [
+    56,
+    189,
+    248
+  ],
+  "bg": [
+    11,
+    42,
+    74
+  ],
+  "caption": "One wrong formula hid half the risk at JPMorgan before a $6.2 billion loss. In 2012, the London Whale desk held huge credit derivative bets, while a new risk model ran on Excel sheets copied and pasted by hand. One formula divided by the sum of two rates instead of their average, likely muting volatility by a factor of two. Reported risk fell from $132 million to $66 million. The trades caused the loss — the spreadsheet hid the warning. Would your team catch it? Follow / subscribe / like @SumThingData for daily data tips — https://linktr.ee/sumthingdata #Shorts #Excel #DataAnalysis #Spreadsheets #Finance",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "pin_comment": "Would your team catch a formula that makes risk look half as big — or trust the number?",
+  "segments": [
+    {
+      "callout": [
+        "$6.2 BILLION",
+        "HIDDEN RISK"
+      ],
+      "clip": "coverr-a-businessman-working-on-a-stock-market-trading-platform-4862.mp4",
+      "clip_start": 7,
+      "crop": "center",
+      "kicker": "THE LONDON WHALE",
+      "narration": "One wrong formula hid half the risk at JPMorgan, before a six point two billion dollar loss."
+    },
+    {
+      "callout": [
+        "LONDON WHALE",
+        "2012"
+      ],
+      "clip": "coverr-cityscape-of-london-6317.mp4",
+      "clip_start": 2,
+      "crop": "left",
+      "narration": "In twenty twelve, its London Whale desk held huge credit derivative bets."
+    },
+    {
+      "callout": [
+        "COPY + PASTE",
+        "EXCEL MODEL"
+      ],
+      "clip": "coverr-a-busy-worker-working-on-a-modern-laptop-2893.mp4",
+      "clip_start": 1,
+      "crop": "left",
+      "narration": "A new risk model ran on Excel sheets, copied and pasted by hand."
+    },
+    {
+      "callout": [
+        "SUM, NOT",
+        "AVERAGE"
+      ],
+      "clip": "coverr-a-man-analyzing-the-stock-market-5128.mp4",
+      "clip_start": 2,
+      "crop": "right",
+      "narration": "But one formula divided by the sum of two rates, not their average."
+    },
+    {
+      "callout": [
+        "VOLATILITY",
+        "HALVED"
+      ],
+      "clip": "coverr-a-broker-working-with-a-candlestick-chart-7524.mp4",
+      "clip_start": 2,
+      "crop": "center",
+      "narration": "That likely muted volatility by a factor of two, understating the danger."
+    },
+    {
+      "callout": [
+        "$132M → $66M",
+        "REPORTED RISK"
+      ],
+      "clip": "coverr-a-trader-writing-analytical-data-in-a-notebook-652.mp4",
+      "clip_start": 3,
+      "crop": "center",
+      "narration": "Reported risk fell from one hundred thirty-two million dollars to sixty-six million."
+    },
+    {
+      "callout": [
+        "HID THE",
+        "WARNING"
+      ],
+      "clip": "coverr-a-trader-appearing-upset-while-analyzing-a-candlestick-chart-3403.mp4",
+      "clip_start": 1,
+      "crop": "right",
+      "narration": "The trades caused the loss. The spreadsheet hid the warning behind one wrong formula."
+    }
+  ],
+  "slug": "2026-12-12-sumthing-data-london-whale",
+  "tagline": "daily data tips",
+  "title": "One Formula Hid HALF the Risk Before a $6.2 BILLION Loss"
+}

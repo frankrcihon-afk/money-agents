@@ -1,0 +1,98 @@
+{
+  "accent": [
+    249,
+    115,
+    22
+  ],
+  "accent2": [
+    255,
+    199,
+    0
+  ],
+  "bg": [
+    10,
+    26,
+    54
+  ],
+  "caption": "511 wins. One pitcher. Cy Young won 511 games over 22 seasons, retiring after 1911 — and second place, Walter Johnson at 417, is 94 wins behind. Young also completed 749 games. Win 20 games every season for 25 years and you still only reach 500. You'd need a 26th season just to pass him. Will anyone ever break 511? Follow / subscribe / like @SumThingSports for daily athlete stories — https://linktr.ee/sumthingdata #Shorts #Baseball #CyYoung #MLB #SportsHistory",
+  "channel": "SumThing Sports",
+  "handle": "@SumThingSports",
+  "pin_comment": "20 wins a year for 25 years still isn't enough — is 511 the most unbreakable record in sports?",
+  "segments": [
+    {
+      "callout": [
+        "511 WINS",
+        "ONE PITCHER"
+      ],
+      "clip": "carpenter-hits.ogv",
+      "clip_start": 7,
+      "crop": "center",
+      "kicker": "SUMTHING SPORTS",
+      "narration": "Five hundred eleven wins. One pitcher. A record nobody will ever touch."
+    },
+    {
+      "callout": [
+        "CY YOUNG",
+        "22 SEASONS"
+      ],
+      "clip": "pete-gray-1945.ogv",
+      "clip_start": 1.8,
+      "crop": "left",
+      "narration": "Cy Young won five hundred eleven games over twenty-two seasons, retiring after nineteen eleven."
+    },
+    {
+      "callout": [
+        "2ND PLACE: 417",
+        "94 WINS BEHIND"
+      ],
+      "clip": "yokohama-stadium.webm",
+      "clip_start": 18,
+      "crop": "center",
+      "narration": "Second place? Walter Johnson, with four hundred seventeen. That's ninety-four wins behind."
+    },
+    {
+      "callout": [
+        "749",
+        "COMPLETE GAMES"
+      ],
+      "clip": "umpire-tokyo.webm",
+      "clip_start": 10,
+      "crop": "center",
+      "kicker": "THE INSANE PART",
+      "narration": "But here's the insane part: Young also completed seven hundred forty-nine games."
+    },
+    {
+      "callout": [
+        "20 WINS x 25 YEARS",
+        "= ONLY 500"
+      ],
+      "clip": "carpenter-hits.ogv",
+      "clip_start": 1,
+      "crop": "center",
+      "narration": "Win twenty games every season for twenty-five years, and you still only reach five hundred."
+    },
+    {
+      "callout": [
+        "NEED A 26TH",
+        "SEASON"
+      ],
+      "clip": "yokohama-stadium.webm",
+      "clip_start": 33,
+      "crop": "left",
+      "narration": "You'd need a twenty-sixth season just to pass him. Modern pitchers don't get that chance."
+    },
+    {
+      "callout": [
+        "511 WINS",
+        "FOREVER"
+      ],
+      "clip": "pete-gray-1945.ogv",
+      "clip_start": 18,
+      "crop": "center",
+      "narration": "And that's why five hundred eleven wins will stand forever."
+    }
+  ],
+  "slug": "2026-12-12-sumthing-sports-cy-young-511",
+  "tagline": "daily athlete stories",
+  "title": "511 Wins — The Record NOBODY Will Ever Touch"
+}

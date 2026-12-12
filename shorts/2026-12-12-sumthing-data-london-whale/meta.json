@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-12-sumthing-data-london-whale",
+  "title": "One Formula Hid HALF the Risk Before a $6.2 BILLION Loss",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "duration": 33.043,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-12-sumthing-data-london-whale/2026-12-12-sumthing-data-london-whale.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "One wrong formula hid half the risk at JPMorgan before a $6.2 billion loss. In 2012, the London Whale desk held huge credit derivative bets, while a new risk model ran on Excel sheets copied and pasted by hand. One formula divided by the sum of two rates instead of their average, likely muting volatility by a factor of two. Reported risk fell from $132 million to $66 million. The trades caused the loss \u2014 the spreadsheet hid the warning. Would your team catch it? Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata #Shorts #Excel #DataAnalysis #Spreadsheets #Finance",
+  "pin_comment": "Would your team catch a formula that makes risk look half as big \u2014 or trust the number?",
+  "format": "broll-v2",
+  "segment_durations": [
+    5.893,
+    4.154,
+    4.71,
+    4.78,
+    4.224,
+    4.363,
+    4.919
+  ],
+  "clips": [
+    {
+      "file": "coverr-a-businessman-working-on-a-stock-market-trading-platform-4862.mp4",
+      "source": "coverr-a-businessman-working-on-a-stock-market-trading-platform-4862.mp4"
+    },
+    {
+      "file": "coverr-cityscape-of-london-6317.mp4",
+      "source": "coverr-cityscape-of-london-6317.mp4"
+    },
+    {
+      "file": "coverr-a-busy-worker-working-on-a-modern-laptop-2893.mp4",
+      "source": "coverr-a-busy-worker-working-on-a-modern-laptop-2893.mp4"
+    },
+    {
+      "file": "coverr-a-man-analyzing-the-stock-market-5128.mp4",
+      "source": "coverr-a-man-analyzing-the-stock-market-5128.mp4"
+    },
+    {
+      "file": "coverr-a-broker-working-with-a-candlestick-chart-7524.mp4",
+      "source": "coverr-a-broker-working-with-a-candlestick-chart-7524.mp4"
+    },
+    {
+      "file": "coverr-a-trader-writing-analytical-data-in-a-notebook-652.mp4",
+      "source": "coverr-a-trader-writing-analytical-data-in-a-notebook-652.mp4"
+    },
+    {
+      "file": "coverr-a-trader-appearing-upset-while-analyzing-a-candlestick-chart-3403.mp4",
+      "source": "coverr-a-trader-appearing-upset-while-analyzing-a-candlestick-chart-3403.mp4"
+    }
+  ]
+}
