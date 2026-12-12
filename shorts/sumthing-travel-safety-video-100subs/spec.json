@@ -1,0 +1,525 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "duration_range": [
+  285,
+  315
+ ],
+ "longform": true,
+ "endcard_line": "Next stop: 1,000 subscribers.",
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "bg": [
+  10,
+  61,
+  84
+ ],
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "slug": "sumthing-travel-safety-video-100subs",
+ "title": "We Made Our OWN Airline Safety Video \u2708\ufe0f (100 Subscribers!)",
+ "caption": "One hundred subscribers \u2014 so we made our very own airline-style safety video. Bags stowed, belts low and tight, masks yours first. Thank you for flying SumThing Travel! Follow / subscribe / like @SumThingTravel for daily travel hacks \u2014 https://linktr.ee/sumthingdata #Travel #Flights #Airports #TravelTips #SafetyVideo",
+ "pin_comment": "Which safety-video moment is burned into YOUR brain forever? \u2708\ufe0f",
+ "segments": [
+  {
+   "narration": "Welcome aboard SumThing Travel, and thank you \u2014 one hundred subscribers! You filled this cabin, so before we go anywhere, here is our very own safety video. Sit back, relax, and keep those window shades open, because the views on this flight are about to be spectacular.",
+   "callout": [
+    "100 SUBSCRIBERS",
+    "THANK YOU!"
+   ],
+   "kicker": "WELCOME ABOARD",
+   "caption_text": "Welcome aboard \u2014 and thank you for 100 subscribers!",
+   "clips": [
+    {
+     "clip": "airplane-flying-through-clouds-415.mp4",
+     "clip_start": 1,
+     "crop": "center"
+    },
+    {
+     "clip": "boarding-a-plane-5868.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "the-window-seat-7587.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "nature-through-airplane-window-1639.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "First, your carry-on bags. Please place larger bags in the overhead bins, wheels first if they fit that way, and slide smaller items completely under the seat in front of you. Keep the aisles and exit rows clear \u2014 your future self, stretching those legs, says thanks.",
+   "callout": [
+    "STOW YOUR",
+    "CARRY-ON"
+   ],
+   "kicker": "STEP 1 \u2022 BAGS",
+   "caption_text": "Bigger bags up top, smaller ones under the seat.",
+   "clips": [
+    {
+     "clip": "anim-stow.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    },
+    {
+     "clip": "picking-up-suitcase-7828.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "a-woman-suitcase-9939.mp4",
+     "clip_start": 3,
+     "crop": "center"
+    },
+    {
+     "clip": "anim-stow.mp4",
+     "clip_start": 10,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Now, the seat belt. Insert the metal tip into the buckle until you hear that satisfying click, then pull the loose end so the belt sits low and tight across your hips. To release it, simply lift the flap. Keep it fastened whenever you are seated \u2014 even when the sign is off, it is a good habit.",
+   "callout": [
+    "SEAT BELT",
+    "LOW + TIGHT"
+   ],
+   "kicker": "STEP 2 \u2022 BELT",
+   "caption_text": "Click it in, then pull it low and tight.",
+   "clips": [
+    {
+     "clip": "fastening-seat-belt-on-airplane-7278.mp4",
+     "clip_start": 1,
+     "crop": "center"
+    },
+    {
+     "clip": "anim-belt.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    },
+    {
+     "clip": "anim-belt.mp4",
+     "clip_start": 9,
+     "crop": "center"
+    },
+    {
+     "clip": "closing-airplane-window-1200.mp4",
+     "clip_start": 3,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "For takeoff and landing, please bring your seat back upright and lock your tray table away. It gives everyone a clear path out of the row, and it keeps your laptop from becoming a very expensive frisbee. Window shades up, too \u2014 the crew loves a good view of the wing.",
+   "callout": [
+    "SEAT BACK +",
+    "TRAY TABLE"
+   ],
+   "kicker": "STEP 3 \u2022 UPRIGHT",
+   "caption_text": "Seat upright, tray locked, shades open.",
+   "clips": [
+    {
+     "clip": "anim-upright.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    },
+    {
+     "clip": "closing-laptop-4743.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "opening-airplane-window-8351.mp4",
+     "clip_start": 4,
+     "crop": "center"
+    },
+    {
+     "clip": "anim-upright.mp4",
+     "clip_start": 10,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Phones, tablets, and other small devices are welcome, but they must be in airplane mode before we leave the gate. Larger laptops need to be stowed for takeoff and landing. And yes, airplane mode still counts even if your group chat is extremely dramatic right now.",
+   "callout": [
+    "AIRPLANE MODE",
+    "ON"
+   ],
+   "kicker": "STEP 4 \u2022 DEVICES",
+   "caption_text": "Small devices welcome \u2014 in airplane mode.",
+   "clips": [
+    {
+     "clip": "man-using-phone-at-airport-2719.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "anim-phone.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    },
+    {
+     "clip": "closing-laptop-4743.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "anim-phone.mp4",
+     "clip_start": 11,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "This is a non-smoking flight, and that includes e-cigarettes and vaping devices, anywhere on board \u2014 yes, even in the lavatories, which are fitted with smoke detectors. If you need a smoke break, the destination has much better scenery for it anyway.",
+   "callout": [
+    "NO SMOKING",
+    "NO VAPING"
+   ],
+   "kicker": "STEP 5 \u2022 FRESH AIR",
+   "caption_text": "No smoking or vaping anywhere on board.",
+   "clips": [
+    {
+     "clip": "anim-nosmoke.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    },
+    {
+     "clip": "airplane-passenger-6516.mp4",
+     "clip_start": 3,
+     "crop": "center"
+    },
+    {
+     "clip": "anim-nosmoke.mp4",
+     "clip_start": 10,
+     "crop": "center"
+    },
+    {
+     "clip": "cloud-timelapse-8383.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Please take a moment to find the exits nearest you. They are marked with illuminated signs, and remember: your nearest exit may be behind you. Count the rows between your seat and that exit, just in case you ever need to find it in the dark. In an evacuation, leave every bag behind.",
+   "callout": [
+    "FIND YOUR",
+    "NEAREST EXIT"
+   ],
+   "kicker": "STEP 6 \u2022 EXITS",
+   "caption_text": "Your nearest exit may be behind you.",
+   "clips": [
+    {
+     "clip": "anim-exits.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    },
+    {
+     "clip": "boarding-a-plane-5868.mp4",
+     "clip_start": 6,
+     "crop": "center"
+    },
+    {
+     "clip": "anim-exits.mp4",
+     "clip_start": 10,
+     "crop": "center"
+    },
+    {
+     "clip": "planes-heading-to-the-runway-8804.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "If the cabin ever fills with smoke, stay low and follow the floor-level lighting. Those little lights will guide you along the aisle straight to an exit, where the crew will be waiting with very clear, very loud instructions. Follow them first, and ask questions later.",
+   "callout": [
+    "FOLLOW THE",
+    "FLOOR LIGHTS"
+   ],
+   "kicker": "STEP 7 \u2022 LIGHTS",
+   "caption_text": "Stay low and follow the lights to an exit.",
+   "clips": [
+    {
+     "clip": "anim-floor.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    },
+    {
+     "clip": "anim-floor.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "flying-through-the-clouds-5275.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "anim-floor.mp4",
+     "clip_start": 14,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "If cabin pressure changes, oxygen masks will drop from the panel above you. Pull the mask toward you to start the flow, place it over your nose and mouth, secure the strap, and breathe normally. The bag may not inflate, but oxygen is flowing. Always put your own mask on first, then help children and anyone beside you.",
+   "callout": [
+    "OXYGEN MASKS",
+    "YOURS FIRST"
+   ],
+   "kicker": "STEP 8 \u2022 MASKS",
+   "caption_text": "Pull, cover, breathe \u2014 yours first, then help.",
+   "clips": [
+    {
+     "clip": "anim-oxygen.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    },
+    {
+     "clip": "anim-oxygen.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "closing-airplane-window-1200.mp4",
+     "clip_start": 6,
+     "crop": "center"
+    },
+    {
+     "clip": "anim-oxygen.mp4",
+     "clip_start": 14,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Your life vest is under your seat, or nearby \u2014 the crew can show you exactly where. Slip it over your head, wrap the strap around your waist, and clip it snug. Pull the red tabs to inflate it only after you have left the aircraft, and use the tube to top it up if needed.",
+   "callout": [
+    "LIFE VEST",
+    "INFLATE OUTSIDE"
+   ],
+   "kicker": "STEP 9 \u2022 VEST",
+   "caption_text": "Over your head, strap snug, inflate outside.",
+   "clips": [
+    {
+     "clip": "anim-vest.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    },
+    {
+     "clip": "boats-in-a-blue-lagoon-8427.mp4",
+     "clip_start": 3,
+     "crop": "center"
+    },
+    {
+     "clip": "anim-vest.mp4",
+     "clip_start": 9,
+     "crop": "center"
+    },
+    {
+     "clip": "a-tropical-beach-681.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "If the crew instructs you to brace, place your feet flat on the floor, lean forward, and rest your head and arms against the seat in front of you, exactly as shown on the safety card. It is not the most glamorous pose in travel, but it is a very effective one.",
+   "callout": [
+    "BRACE",
+    "POSITION"
+   ],
+   "kicker": "STEP 10 \u2022 BRACE",
+   "caption_text": "Feet flat, lean forward, head down.",
+   "clips": [
+    {
+     "clip": "anim-brace.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    },
+    {
+     "clip": "airplane-view-9545.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "anim-brace.mp4",
+     "clip_start": 9,
+     "crop": "center"
+    },
+    {
+     "clip": "nature-through-airplane-window-1639.mp4",
+     "clip_start": 7,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "In the unlikely event of a water landing, keep your vest on, follow the crew to the exits, and inflate your vest once you are outside. On many aircraft, the escape slides double as rafts. Stay together, stay visible, and let the crew run the show.",
+   "callout": [
+    "WATER LANDING",
+    "STAY CALM"
+   ],
+   "kicker": "STEP 11 \u2022 WATER",
+   "caption_text": "Vest on, crew's lead, inflate outside.",
+   "clips": [
+    {
+     "clip": "boats-in-a-blue-lagoon-8427.mp4",
+     "clip_start": 9,
+     "crop": "center"
+    },
+    {
+     "clip": "a-tropical-beach-681.mp4",
+     "clip_start": 6,
+     "crop": "center"
+    },
+    {
+     "clip": "anim-vest.mp4",
+     "clip_start": 14,
+     "crop": "center"
+    },
+    {
+     "clip": "airplane-flying-through-clouds-415.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Everything we have covered \u2014 and a few things we have not \u2014 is illustrated on the safety card in your seat pocket. Give it a quick read before we push back. It is the only homework on this flight, and it takes about thirty seconds.",
+   "callout": [
+    "SAFETY CARD",
+    "SEAT POCKET"
+   ],
+   "kicker": "STEP 12 \u2022 CARD",
+   "caption_text": "The safety card: thirty seconds of homework.",
+   "clips": [
+    {
+     "clip": "anim-card.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    },
+    {
+     "clip": "passenger-opening-plane-window-3751.mp4",
+     "clip_start": 3,
+     "crop": "center"
+    },
+    {
+     "clip": "anim-card.mp4",
+     "clip_start": 9,
+     "crop": "center"
+    },
+    {
+     "clip": "airport-departure-board-3419.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Most importantly, please follow all crew instructions and illuminated signs, and keep your seat belt fastened during turbulence, even if the ride feels smooth. Our crew is here for your safety first and your snack refills second \u2014 although they are genuinely excellent at both.",
+   "callout": [
+    "LISTEN TO",
+    "YOUR CREW"
+   ],
+   "kicker": "STEP 13 \u2022 CREW",
+   "caption_text": "Crew instructions first, snacks second.",
+   "clips": [
+    {
+     "clip": "anim-crew.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    },
+    {
+     "clip": "men-waiting-for-a-flight-1204.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "anim-crew.mp4",
+     "clip_start": 9,
+     "crop": "center"
+    },
+    {
+     "clip": "airport-departure-board-3419.mp4",
+     "clip_start": 6,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "So that is the tour: bags stowed, belt low and tight, exits counted, mask yours first, and vest inflated outside. One hundred subscribers strong, and already the safest cabin on the internet. Wherever you are headed next, we are honored you chose to fly with us.",
+   "callout": [
+    "BELT \u2022 EXITS \u2022 MASK",
+    "YOU'VE GOT THIS"
+   ],
+   "kicker": "RECAP",
+   "caption_text": "Bags stowed, belt tight, exits counted.",
+   "clips": [
+    {
+     "clip": "the-window-seat-7587.mp4",
+     "clip_start": 7,
+     "crop": "center"
+    },
+    {
+     "clip": "flying-through-the-clouds-5275.mp4",
+     "clip_start": 7,
+     "crop": "center"
+    },
+    {
+     "clip": "boarding-a-plane-5868.mp4",
+     "clip_start": 9,
+     "crop": "center"
+    },
+    {
+     "clip": "cloud-timelapse-8383.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Thank you for one hundred subscribers, and for every view, comment, and share that got us here. If you enjoyed this flight, like this video and subscribe to SumThing Travel \u2014 next stop, one thousand. From all of us in the cabin: sit back, relax, and enjoy the journey.",
+   "callout": [
+    "FOLLOW @SumThingTravel",
+    "ROAD TO 1,000"
+   ],
+   "kicker": "THANK YOU",
+   "caption_text": "Like + subscribe \u2014 next stop, 1,000!",
+   "clips": [
+    {
+     "clip": "nature-through-airplane-window-1639.mp4",
+     "clip_start": 10,
+     "crop": "center"
+    },
+    {
+     "clip": "airplane-in-the-sky-187.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "scenic-ext.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    }
+   ]
+  }
+ ]
+}
