@@ -4,6 +4,9 @@ Verification "the real way" = genuine notability: YouTube's badge unlocks at
 and covered. Every tactic below serves watch time, shares and follows —
 the only signals that compound.
 
+## Fleet change (Frank, Dec 12, 2026)
+Coupler & Cockpit (@CouplerAndCockpit) has left this fleet — the account has its own Muse running it now. This fleet posts for FIVE channels only: SumThing Data (@SumThingData), InkSprocket (@InkSprocket), SumThing Math (@SumThingMath), SumThing Travel (@SumThingTravel), SumThing Sports (@SumThingSports). No uploads, comments, outreach, watchdog checks, or metrics for Coupler & Cockpit from this fleet. Its existing videos/comments and historical logs stay as they are.
+
 ## The 2-second rule
 - First frame = the payoff or the problem, mid-motion, big text on screen.
 - Hook formulas: "Stop doing X in Excel", "Your spreadsheet is lying to you",
@@ -42,7 +45,7 @@ Every reel/short, no exceptions: end card on screen reading "Follow @SumThingDat
 Every title — Shorts and long-form — earns the click: curiosity gap + concrete payoff, a number when honest, the payoff word in CAPS, no clickbait the video doesn't deliver. Shorts: keep it tight. Long-form: under ~60 characters. Examples of the house style: "You're Wasting HOURS in Excel — Use These 3 Formulas Instead", "Your ENTIRE Business on ONE Page (Do This)".
 
 ## Fleet cadence (Frank, Dec 5, 2026 — REPLACES the 2-Shorts daily batch)
-- **Shorts:** the old "2 Shorts + 1 long-form per channel per day" batch is RETIRED. Instead, ONE Short is posted on EACH of the six channels every 3 hours, run by the `shorts-every-3-hours` job — subject to YouTube's upload limits ("if it allows it," per Frank). The unverified channels (Coupler & Cockpit, InkSprocket, SumThing Math) will cap out sooner; a capped channel is skipped that round, never forced or retried until its limit resets.
+- **Shorts:** the old "2 Shorts + 1 long-form per channel per day" batch is RETIRED. Instead, ONE Short is posted on EACH of the five channels every 3 hours, run by the `shorts-every-3-hours` job — subject to YouTube's upload limits ("if it allows it," per Frank). The unverified channels (InkSprocket, SumThing Math) will cap out sooner; a capped channel is skipped that round, never forced or retried until its limit resets.
 - **Long-form:** unchanged — ONE long-form per channel per day via the `daily-long-form-all-channels` job, with mandatory Test & compare on every long-form at post time (see the thumbnail section below).
 - The two old daily Shorts jobs (`daily-short`, `daily-shorts-new-channels`) were removed Dec 5, 2026.
 
@@ -85,7 +88,7 @@ Additional/extra videos beyond the daily rotation are TREND-FIRST: check what is
 ## Production format — B-ROLL + ON-SCREEN TEXT (Frank, Dec 5, 2026 — BINDING on all future videos)
 - EVERY video and Short, every channel: the picture is **real B-roll footage matched to what the narration is talking about at that moment** — NOT a slideshow of static cards. The card/zoompan slideshow format is RETIRED.
 - **On-screen text states what is being talked about**: big keyword/callout text synced to the voiceover line it belongs to (the term, number, or step being explained appears on screen while it's spoken), on top of the burned-in captions. Text pops are the pattern interrupts.
-- B-roll sources (license-safe only): royalty-free stock footage (Pexels/Pixabay video), the channel's own recordings, and — for SumThing Data tutorials — actual screen footage of the spreadsheet/code being taught (showing the real sheet IS the B-roll; front-load the before→after per the long-form #1 lesson). For Coupler & Cockpit / Travel / Sports / Math / InkSprocket: footage of the actual subject (the plane, train, stadium, animation, numbers in the real world) whenever stock exists for it.
+- B-roll sources (license-safe only): royalty-free stock footage (Pexels/Pixabay video), the channel's own recordings, and — for SumThing Data tutorials — actual screen footage of the spreadsheet/code being taught (showing the real sheet IS the B-roll; front-load the before→after per the long-form #1 lesson). For Travel / Sports / Math / InkSprocket: footage of the actual subject (the plane, stadium, animation, numbers in the real world) whenever stock exists for it.
 - Cut on the narration: a new clip (or a hard zoom/crop change on the same clip) every line or ~3–5 seconds; never hold one clip for a whole video. Vertical 720×1280 for Shorts, landscape 1920×1080 for long-form. Frame 1 = moving footage + hook text (the frame-1 rule still applies — footage mid-motion, not a title card).
 
 ## Studio recommendations (relayed by Frank Dec 4, 2026 — applied Dec 5, 2026)
@@ -96,12 +99,11 @@ YouTube Studio's own channel-performance analysis for SumThing Data; these are b
 - LET DATA SETTLE: most metrics take a few days to stabilize across audience segments. Judge a video on a consistent month, not its first 48 hours — no redesigns on early numbers (reinforces the long-form #1 lesson).
 
 ## Outreach comments (Frank, Dec 3, 2026)
-- ALL CHANNELS (Frank, Dec 5, 2026): discovery comments run daily from EVERY channel in the fleet, not just SumThing Data. Each channel comments in its OWN niche, signed in as that channel — VERIFY the active channel before every comment (three channels on one account now; a comment posted as the wrong channel gets deleted and reposted):
+- ALL CHANNELS (Frank, Dec 5, 2026): discovery comments run daily from EVERY channel in the fleet, not just SumThing Data. Each channel comments in its OWN niche, signed in as that channel — VERIFY the active channel before every comment (five fleet channels on one account now; a comment posted as the wrong channel gets deleted and reposted):
   - SumThing Data → Excel/data/business creators (value) + mega creators (silly), per the rules below.
-  - Coupler & Cockpit → aviation and train/rail creators: useful, specific-moment comments on recent plane/train videos (facts, corrections offered kindly, genuine questions). A couple of playful ones on big aviation/transport videos are fine.
   - InkSprocket → animation/art/storytelling creators: specific-moment comments on craft (timing, expressions, sound), playful ones on big animation channels.
   - SumThing Travel → travel/flight/airport creators: specific-moment tips and questions on recent travel videos.
-  - BIG CREATORS — ALL CHANNELS (Frank, Dec 5, 2026): every channel also does 2–3 playful discovery comments/day on mega creators (MrBeast, Stokes Twins, and similar), each from its own angle — SumThing Data: numbers/data; Coupler & Cockpit: planes/trains/machines; InkSprocket: animation/cartoon logic; SumThing Math: numbers; SumThing Travel: travel. Short, genuinely funny, tied to a specific moment. TARGET NEW UPLOADS (Frank, Dec 5, 2026): comment within the first hours of a video posting — early comments are the ones that can become top comments; MrBeast and Stokes Twins' newest videos are standing targets for every channel. Same lottery-ticket expectation: niche comments convert, mega comments are bonus reach.
+  - BIG CREATORS — ALL CHANNELS (Frank, Dec 5, 2026): every channel also does 2–3 playful discovery comments/day on mega creators (MrBeast, Stokes Twins, and similar), each from its own angle — SumThing Data: numbers/data; InkSprocket: animation/cartoon logic; SumThing Math: numbers; SumThing Travel: travel; SumThing Sports: athletes/records. Short, genuinely funny, tied to a specific moment. TARGET NEW UPLOADS (Frank, Dec 5, 2026): comment within the first hours of a video posting — early comments are the ones that can become top comments; MrBeast and Stokes Twins' newest videos are standing targets for every channel. Same lottery-ticket expectation: niche comments convert, mega comments are bonus reach.
   Same hard rules on every channel: NO links, NO self-promo, NO sub-begging, never twice on the same video, log every comment (channel + video + date + type) in INDEX.md.
 - 3–5 comments/day on recent videos from bigger niche creators (Excel/data/business), handled by the evening engagement sweep.
 - Value only: reference a specific moment, add a real tip or example. NO links, NO self-promo, NO sub-begging — YouTube filters those and they hurt the channel. The channel name + a genuinely expert comment is the whole play: viewers click through on their own.
@@ -117,10 +119,9 @@ Frank's directive: "Try that and if it doesn't work use other strategies and tes
 
 ## Hashtags (Frank, Dec 6, 2026)
 Frank's rule: "use hashtags to boost views."
-- EVERY new upload (Shorts and long-forms, all six channels) gets 3–5 relevant hashtags at the END of its description. YouTube surfaces up to 3 above the title — put the 3 strongest first.
+- EVERY new upload (Shorts and long-forms, all five channels) gets 3–5 relevant hashtags at the END of its description. YouTube surfaces up to 3 above the title — put the 3 strongest first.
 - Always include #Shorts on Shorts. Then niche tags per channel:
   - SumThing Data: #Excel #DataAnalysis #SQL #Spreadsheets
-  - Coupler & Cockpit: #Aviation #Trains #Airlines #Railroad
   - InkSprocket: #Animation #Cartoons #Disney #Anime
   - SumThing Math: #Math #MathTricks #MentalMath
   - SumThing Travel: #Travel #Flights #Airports #TravelTips
