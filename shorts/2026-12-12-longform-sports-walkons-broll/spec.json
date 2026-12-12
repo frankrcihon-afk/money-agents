@@ -1,0 +1,257 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "duration_range": [
+  120,
+  300
+ ],
+ "longform": true,
+ "endcard_line": "New videos every day.",
+ "channel": "SumThing Sports",
+ "handle": "@SumThingSports",
+ "tagline": "daily athlete stories",
+ "bg": [
+  10,
+  26,
+  54
+ ],
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "slug": "2026-12-12-longform-sports-walkons-broll",
+ "title": "5 Walk-Ons Who Became SUPERSTARS",
+ "caption": "Five superstars nobody recruited: Clay Matthews, Baker Mayfield, J.J. Watt, Scottie Pippen \u2014 and Antonio Gates, who never played college football at all. Which walk-on story is the craziest? Follow / subscribe / like @SumThingSports for daily athlete stories \u2014 https://linktr.ee/sumthingdata #Sports #NFL #NBA #Underdog #WalkOn",
+ "pin_comment": "Which walk-on story is the craziest \u2014 Pippen the team manager, or Gates with zero college football?",
+ "segments": [
+  {
+   "narration": "Six championship rings, a Heisman Trophy, and three Defensive Player of the Year awards \u2014 none of them started with a scholarship. And number one never even played college football. Number five: Clay Matthews walked on at USC, following his father and uncle.",
+   "callout": [
+    "No Scholarship.",
+    "Still Superstars."
+   ],
+   "kicker": "THE COUNTDOWN",
+   "caption_text": "6 rings, a Heisman, 3x DPOY \u2014 no scholarships.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-cheering-soccer-fans-5833/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-soccer-match-with-a-view-4337/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-man-rolling-a-tire-in-the-gym-8853/1080p.mp4",
+     "clip_start": 3,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Matthews spent years on special teams, winning USC's Special Teams Player of the Year three straight seasons before finally starting as a senior. Green Bay still took him twenty-sixth overall in two thousand nine. He finished with ninety-one and a half career sacks, six Pro Bowls, and a Super Bowl title. But number four walked on twice.",
+   "callout": [
+    "#5 Matthews",
+    "91.5 Sacks + a Ring"
+   ],
+   "kicker": "NUMBER FIVE",
+   "caption_text": "#5: special-teamer to Super Bowl champion.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-man-prepares-battle-ropes-3055/1080p.mp4",
+     "clip_start": 3,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-man-starting-his-squatting-workout-4958/1080p.mp4",
+     "clip_start": 3,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-cheering-soccer-fans-5833/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Number four: Baker Mayfield turned down scholarship offers to walk on at Texas Tech, then walked on again at Oklahoma. In twenty seventeen he won the Heisman Trophy \u2014 the first walk-on ever to do it. Months later, Cleveland made him the first overall pick in the twenty eighteen NFL draft. Number three gave up a scholarship on purpose.",
+   "callout": [
+    "#4 Mayfield",
+    "Walk-On to #1 Pick"
+   ],
+   "kicker": "NUMBER FOUR",
+   "caption_text": "#4: walked on twice, won the Heisman.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-athletics-field-7207/1080p.mp4",
+     "clip_start": 1,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-soccer-match-with-a-view-4337/1080p.mp4",
+     "clip_start": 4,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-man-does-calisthenics-7614/1080p.mp4",
+     "clip_start": 1,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Number three: J.J. Watt had a scholarship at Central Michigan, playing tight end. He gave it up, delivered pizzas, and walked on at Wisconsin as a defensive end. Houston drafted him eleventh overall in twenty eleven, and Watt won Defensive Player of the Year three times in his first five seasons. Number two started as a team manager.",
+   "callout": [
+    "#3 Watt",
+    "3x Defensive POY"
+   ],
+   "kicker": "NUMBER THREE",
+   "caption_text": "#3: gave up a scholarship, won DPOY 3 times.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-man-rolling-a-tire-in-the-gym-8853/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-athlete-doing-a-tire-flip-exercise-6897/1080p.mp4",
+     "clip_start": 4,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-lifting-weights-1745/1080p.mp4",
+     "clip_start": 4,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Number two: Scottie Pippen got zero scholarship offers out of high school. At Central Arkansas, an NAIA school, he arrived as a walk-on student manager, standing six foot one. Then he grew to six foot eight, averaged twenty-three point six points and ten rebounds as a senior, and became the fifth overall pick in nineteen eighty-seven.",
+   "callout": [
+    "#2 Pippen",
+    "0 Offers. Pick #5."
+   ],
+   "kicker": "NUMBER TWO",
+   "caption_text": "#2: zero offers, team manager, pick #5.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-basketball-hoop-9848/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-empty-basketball-court-3935/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-basketball-court-in-auckland-new-zealand-7996/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Pippen then won six NBA championships with the Chicago Bulls, made seven All-Star teams, and landed on the NBA's seventy-fifth anniversary team. From no offers and team manager, to six rings. And still, number one is wilder \u2014 because he skipped college football entirely.",
+   "callout": [
+    "6 Rings",
+    "From Team Manager"
+   ],
+   "kicker": "NUMBER TWO",
+   "caption_text": "Six championships with Chicago.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-basketball-courts-in-mexico-city-8850/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-basketball-hoop-9848/1080p.mp4",
+     "clip_start": 7,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-cheering-soccer-fans-5833/1080p.mp4",
+     "clip_start": 11,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Number one: Antonio Gates played basketball at Kent State, not football. He never played a down of college football, went undrafted in two thousand three, and signed with the Chargers. Sixteen seasons later, he held the NFL record for a tight end: one hundred sixteen touchdown catches, with eight Pro Bowls. In twenty twenty-five, he entered the Pro Football Hall of Fame \u2014 the first player ever inducted without playing college football.",
+   "callout": [
+    "#1 Gates",
+    "116 TDs. No College FB."
+   ],
+   "kicker": "NUMBER ONE",
+   "caption_text": "#1: no college football. Hall of Fame.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-basketball-court-in-auckland-new-zealand-7996/1080p.mp4",
+     "clip_start": 6,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-man-rolling-a-tire-in-the-gym-8853/1080p.mp4",
+     "clip_start": 14,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-cheering-soccer-fans-5833/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Recap: a special-teamer turned Super Bowl champion, a two-time walk-on Heisman winner, a pizza driver turned three-time Defensive Player of the Year, a manager with six rings, and a basketball player in Canton. No scholarship required.",
+   "callout": [
+    "No Scholarship",
+    "Required."
+   ],
+   "kicker": "RECAP",
+   "caption_text": "No scholarship required.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-soccer-match-with-a-view-4337/1080p.mp4",
+     "clip_start": 6,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-basketball-hoop-9848/1080p.mp4",
+     "clip_start": 4,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-man-prepares-battle-ropes-3055/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Which walk-on story is the craziest? Tell us in the comments. Like and subscribe for daily athlete stories. Follow at SumThing Sports.",
+   "callout": [
+    "Follow @SumThingSports"
+   ],
+   "kicker": "",
+   "caption_text": "Like + subscribe for daily athlete stories.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-cheering-soccer-fans-5833/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  }
+ ]
+}

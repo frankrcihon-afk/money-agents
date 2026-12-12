@@ -1,0 +1,126 @@
+{
+  "slug": "2026-12-12-longform-data-kpi-dashboard-broll",
+  "title": "Your ENTIRE Business on ONE Page (Do This)",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "duration": 176.833,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-12-longform-data-kpi-dashboard-broll/2026-12-12-longform-data-kpi-dashboard-broll.mp4",
+  "width": 1920,
+  "height": 1080,
+  "caption": "240 rows of raw sales data become one KPI dashboard: total revenue, orders, average per order, top region and a monthly trend \u2014 all updating from formulas, never typed totals. Five KPIs with SUMIFS, COUNTIFS, AVERAGEIFS, MAX and INDEX/MATCH, data bars, a chart, sparklines, and one month dropdown that updates everything. Which KPI would you put first on yours? Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata #Excel #DataAnalysis #Dashboard #Spreadsheets #ExcelTips",
+  "pin_comment": "Which KPI would YOU put first on your dashboard \u2014 revenue, orders, or something else?",
+  "format": "broll-v2",
+  "segment_durations": [
+    16.204,
+    19.594,
+    20.051,
+    24.508,
+    23.518,
+    18.832,
+    20.585,
+    22.527,
+    10.985
+  ],
+  "clips": [
+    {
+      "file": "clip_stage8_final.mp4",
+      "source": "clip_stage8_final.mp4"
+    },
+    {
+      "file": "clip_stage8_final.mp4",
+      "source": "clip_stage8_final.mp4"
+    },
+    {
+      "file": "clip_stage1_raw.mp4",
+      "source": "clip_stage1_raw.mp4"
+    },
+    {
+      "file": "clip_stage1_raw.mp4",
+      "source": "clip_stage1_raw.mp4"
+    },
+    {
+      "file": "clip_stage1_raw.mp4",
+      "source": "clip_stage1_raw.mp4"
+    },
+    {
+      "file": "coverr-typing-on-a-laptop-keyboard-8013.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-typing-on-a-laptop-keyboard-8013/1080p.mp4"
+    },
+    {
+      "file": "clip_stage3_kpi_formulas.mp4",
+      "source": "clip_stage3_kpi_formulas.mp4"
+    },
+    {
+      "file": "clip_stage2_skeleton.mp4",
+      "source": "clip_stage2_skeleton.mp4"
+    },
+    {
+      "file": "clip_stage3_kpi_formulas.mp4",
+      "source": "clip_stage3_kpi_formulas.mp4"
+    },
+    {
+      "file": "clip_stage3_kpi_formulas.mp4",
+      "source": "clip_stage3_kpi_formulas.mp4"
+    },
+    {
+      "file": "clip_stage8_final.mp4",
+      "source": "clip_stage8_final.mp4"
+    },
+    {
+      "file": "clip_stage3_kpi_formulas.mp4",
+      "source": "clip_stage3_kpi_formulas.mp4"
+    },
+    {
+      "file": "clip_stage4_region.mp4",
+      "source": "clip_stage4_region.mp4"
+    },
+    {
+      "file": "clip_stage5_conditional.mp4",
+      "source": "clip_stage5_conditional.mp4"
+    },
+    {
+      "file": "clip_stage4_region.mp4",
+      "source": "clip_stage4_region.mp4"
+    },
+    {
+      "file": "clip_stage5_conditional.mp4",
+      "source": "clip_stage5_conditional.mp4"
+    },
+    {
+      "file": "clip_stage5_conditional.mp4",
+      "source": "clip_stage5_conditional.mp4"
+    },
+    {
+      "file": "clip_stage5_conditional.mp4",
+      "source": "clip_stage5_conditional.mp4"
+    },
+    {
+      "file": "clip_stage6_charts.mp4",
+      "source": "clip_stage6_charts.mp4"
+    },
+    {
+      "file": "clip_stage6_charts.mp4",
+      "source": "clip_stage6_charts.mp4"
+    },
+    {
+      "file": "clip_stage6_charts.mp4",
+      "source": "clip_stage6_charts.mp4"
+    },
+    {
+      "file": "clip_stage7_dropdown.mp4",
+      "source": "clip_stage7_dropdown.mp4"
+    },
+    {
+      "file": "clip_stage7_dropdown.mp4",
+      "source": "clip_stage7_dropdown.mp4"
+    },
+    {
+      "file": "clip_stage8_final.mp4",
+      "source": "clip_stage8_final.mp4"
+    },
+    {
+      "file": "clip_stage8_final.mp4",
+      "source": "clip_stage8_final.mp4"
+    }
+  ]
+}
