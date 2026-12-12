@@ -1,0 +1,97 @@
+{
+  "slug": "2026-12-12-sumthing-travel-holiday-travel-121-million",
+  "channel": "SumThing Travel",
+  "handle": "@SumThingTravel",
+  "tagline": "daily travel hacks",
+  "bg": [
+    10,
+    61,
+    84
+  ],
+  "accent": [
+    45,
+    212,
+    191
+  ],
+  "accent2": [
+    249,
+    115,
+    22
+  ],
+  "title": "121 MILLION People Are Traveling This Christmas",
+  "caption": "121.46 million Americans are about to travel for Christmas and New Year's! AAA's Dec 9 forecast covers Dec 23 through Jan 3, nearly last year's record of 121.52 million. Most will drive (108.4 million), 7.94 million will fly domestically at about $1,000 roundtrip on average, and Orlando is the #1 domestic destination. Dec 23 could be one of the busiest days \u2014 leave before 10 a.m. Follow / subscribe / like @SumThingTravel for daily travel hacks \u2014 https://linktr.ee/sumthingdata #Shorts #Travel #Flights #HolidayTravel #TravelTips",
+  "pin_comment": "Are you one of the 121 million \u2014 driving, flying, or staying home this year?",
+  "segments": [
+    {
+      "narration": "121.46 million Americans will travel this Christmas and New Year's.",
+      "callout": [
+        "121.46 MILLION",
+        "HOLIDAY TRAVELERS"
+      ],
+      "clip": "coverr-people-boarding-an-airplane-8506.mp4",
+      "clip_start": 2,
+      "crop": "center",
+      "kicker": "SUMTHING TRAVEL"
+    },
+    {
+      "narration": "AAA: December twenty-third to January third, nearly last year's record.",
+      "callout": [
+        "DEC 23 - JAN 3",
+        "NEARLY A RECORD"
+      ],
+      "clip": "coverr-airport-departure-board-3419.mp4",
+      "clip_start": 2,
+      "crop": "left"
+    },
+    {
+      "narration": "Most drive: 108.4 million trips, nearly ninety percent.",
+      "callout": [
+        "108.4 MILLION",
+        "ROAD TRIPS"
+      ],
+      "clip": "coverr-cars-on-the-highway-2993.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "Another 7.94 million fly domestically, averaging one thousand dollars roundtrip.",
+      "callout": [
+        "7.94 MILLION FLY",
+        "~$1,000 ROUNDTRIP"
+      ],
+      "clip": "coverr-boarding-a-plane-5868.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "Wait, December twenty-third could be busiest, so leave before ten a.m.",
+      "callout": [
+        "DEC 23: BUSIEST?",
+        "LEAVE BEFORE 10 AM"
+      ],
+      "clip": "coverr-busy-highway-overpass-in-daylight.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "Orlando is AAA's number-one destination, ahead of Fort Lauderdale and Miami.",
+      "callout": [
+        "#1 DESTINATION",
+        "ORLANDO, FLORIDA"
+      ],
+      "clip": "coverr-a-tropical-beach-681.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "Both holidays land on Fridays, making those 121 million journeys hectic.",
+      "callout": [
+        "BOTH ON FRIDAYS",
+        "121 MILLION JOURNEYS"
+      ],
+      "clip": "coverr-christmas-tree-in-the-city-center-4082.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "2026-12-12-sumthing-math-geminids-72-seconds",
+ "channel": "SumThing Math",
+ "handle": "@SumThingMath",
+ "tagline": "daily math tricks",
+ "bg": [76, 29, 149],
+ "accent": [249, 115, 22],
+ "accent2": [255, 199, 0],
+ "title": "Tomorrow: A Shooting Star EVERY 72 Seconds",
+ "caption": "NASA says the Geminids peak the night of Dec 13 into Dec 14, at about 50 meteors an hour under clear, dark skies — that is 60 / 50 = one streak about every 72 seconds, each flying around 22 miles per second (79,200 mph). Best viewing is around 3 a.m. local time; give your eyes 30 minutes to adjust. Footage: Geminids 2021 by Paul Balfe, CC BY 2.0, via Wikimedia Commons. Follow / subscribe / like @SumThingMath for daily math tricks — https://linktr.ee/sumthingdata #Shorts #Math #Geminids #MeteorShower #SpaceMath",
+ "pin_comment": "Are you staying up for the 3 a.m. peak — or counting 72 seconds from your window tonight?",
+ "segments": [
+  {"narration": "Tomorrow night, the sky drops a shooting star about every seventy-two seconds.", "callout": ["EVERY", "72 SECONDS"], "clip": "geminids-2021.webm", "clip_start": 2, "crop": "center", "kicker": "GEMINIDS PEAK"},
+  {"narration": "NASA says the Geminids peak December thirteenth into the fourteenth, around fifty meteors an hour.", "callout": ["DEC 13-14", "50 PER HOUR"], "clip": "geminids-2021.webm", "clip_start": 8, "crop": "center"},
+  {"narration": "Do the math: sixty minutes divided by fifty is one point two minutes between streaks.", "callout": ["60 / 50", "= 1.2 MINUTES"], "clip": "coverr-calculating-expenses-on-smartphone.mp4", "clip_start": 2, "crop": "right"},
+  {"narration": "But wait, each one is flying about twenty-two miles every single second.", "callout": ["BUT WAIT", "22 MI / SECOND"], "clip": "geminids-2021.webm", "clip_start": 14, "crop": "center"},
+  {"narration": "Multiply by thirty-six hundred, and that's seventy-nine thousand two hundred miles per hour.", "callout": ["x 3,600", "79,200 MPH"], "clip": "coverr-calculating-finances-close-up.mp4", "clip_start": 2, "crop": "left"},
+  {"narration": "Best time is around three A M, after thirty minutes letting your eyes adjust.", "callout": ["BEST: 3 AM", "30 MIN TO ADJUST"], "clip": "coverr-looking-at-a-watch-7046.mp4", "clip_start": 2, "crop": "right"},
+  {"narration": "So tomorrow night, count seventy-two seconds, and watch for the next one.", "callout": ["COUNT 72", "WATCH THE SKY"], "clip": "geminids-2021.webm", "clip_start": 19, "crop": "center"}
+ ]
+}

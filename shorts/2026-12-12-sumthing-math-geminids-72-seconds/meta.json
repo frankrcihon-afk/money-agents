@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-12-sumthing-math-geminids-72-seconds",
+  "title": "Tomorrow: A Shooting Star EVERY 72 Seconds",
+  "channel": "SumThing Math",
+  "handle": "@SumThingMath",
+  "duration": 33.458,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-12-sumthing-math-geminids-72-seconds/2026-12-12-sumthing-math-geminids-72-seconds.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "NASA says the Geminids peak the night of Dec 13 into Dec 14, at about 50 meteors an hour under clear, dark skies \u2014 that is 60 / 50 = one streak about every 72 seconds, each flying around 22 miles per second (79,200 mph). Best viewing is around 3 a.m. local time; give your eyes 30 minutes to adjust. Footage: Geminids 2021 by Paul Balfe, CC BY 2.0, via Wikimedia Commons. Follow / subscribe / like @SumThingMath for daily math tricks \u2014 https://linktr.ee/sumthingdata #Shorts #Math #Geminids #MeteorShower #SpaceMath",
+  "pin_comment": "Are you staying up for the 3 a.m. peak \u2014 or counting 72 seconds from your window tonight?",
+  "format": "broll-v2",
+  "segment_durations": [
+    4.641,
+    5.232,
+    5.824,
+    4.293,
+    5.024,
+    4.258,
+    4.154
+  ],
+  "clips": [
+    {
+      "file": "geminids-2021.webm",
+      "source": "geminids-2021.webm"
+    },
+    {
+      "file": "geminids-2021.webm",
+      "source": "geminids-2021.webm"
+    },
+    {
+      "file": "coverr-calculating-expenses-on-smartphone.mp4",
+      "source": "coverr-calculating-expenses-on-smartphone.mp4"
+    },
+    {
+      "file": "geminids-2021.webm",
+      "source": "geminids-2021.webm"
+    },
+    {
+      "file": "coverr-calculating-finances-close-up.mp4",
+      "source": "coverr-calculating-finances-close-up.mp4"
+    },
+    {
+      "file": "coverr-looking-at-a-watch-7046.mp4",
+      "source": "coverr-looking-at-a-watch-7046.mp4"
+    },
+    {
+      "file": "geminids-2021.webm",
+      "source": "geminids-2021.webm"
+    }
+  ]
+}

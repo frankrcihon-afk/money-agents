@@ -1,0 +1,97 @@
+{
+  "slug": "2026-12-12-inksprocket-cat-hat-624",
+  "channel": "InkSprocket",
+  "handle": "@InkSprocket",
+  "tagline": "daily cartoons & stories",
+  "bg": [
+    30,
+    18,
+    48
+  ],
+  "accent": [
+    255,
+    199,
+    0
+  ],
+  "accent2": [
+    255,
+    107,
+    107
+  ],
+  "title": "The Cat in the Hat Just Lost 624 Theaters",
+  "caption": "The Cat in the Hat just lost 624 theaters in one week! Warner Bros' animated Dr. Seuss movie opened Nov 6 at No. 2, but after more than a month it has made roughly $88M worldwide against a reported $92M budget \u2014 before marketing. Audiences gave it 87% on Rotten Tomatoes' Popcornmeter; critics gave it 51%. It started in 4,003 theaters and is down to 1,243, with break-even possibly as high as $230M. Did you see it \u2014 or skip it? Follow / subscribe / like @InkSprocket for daily cartoons & stories \u2014 https://linktr.ee/sumthingdata #Shorts #Animation #Cartoons #CatInTheHat #BoxOffice",
+  "pin_comment": "Audiences 87%, critics 51% \u2014 did you see The Cat in the Hat, or did you skip it?",
+  "segments": [
+    {
+      "narration": "The Cat in the Hat just lost six hundred twenty-four theaters in one week.",
+      "callout": [
+        "CAT IN THE HAT",
+        "LOST 624 THEATERS"
+      ],
+      "clip": "coverr-a-beautiful-domestic-cat-with-green-eyes-4785.mp4",
+      "clip_start": 4,
+      "crop": "center",
+      "kicker": "INKSPROCKET"
+    },
+    {
+      "narration": "Warner Bros' animated Doctor Seuss movie opened November sixth, debuting at number two.",
+      "callout": [
+        "OPENED NOV 6",
+        "DEBUTED AT No. 2"
+      ],
+      "clip": "coverr-old-man-drawing-in-a-notebook-7324.mp4",
+      "clip_start": 2,
+      "crop": "right"
+    },
+    {
+      "narration": "After more than a month, it's made roughly eighty-eight million dollars worldwide.",
+      "callout": [
+        "ONE MONTH IN",
+        "$88M WORLDWIDE"
+      ],
+      "clip": "coverr-popcorn-flying-from-a-box-with-a-red-background-9217.mp4",
+      "clip_start": 1,
+      "crop": "center"
+    },
+    {
+      "narration": "But its reported budget was ninety-two million, before marketing.",
+      "callout": [
+        "REPORTED BUDGET",
+        "$92M"
+      ],
+      "clip": "coverr-a-striped-colored-black-box-slowly-falls-and-popcorn-falls-out-3024.mp4",
+      "clip_start": 1,
+      "crop": "right"
+    },
+    {
+      "narration": "Wait \u2014 audiences gave it eighty-seven percent, while critics gave it fifty-one.",
+      "callout": [
+        "WAIT \u2014 AUDIENCES 87%",
+        "CRITICS 51%"
+      ],
+      "clip": "coverr-picking-a-movie-on-amazon-prime-1052.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "It started in four thousand three theaters. Now only one thousand two hundred forty-three remain.",
+      "callout": [
+        "4,003 THEATERS",
+        "NOW 1,243"
+      ],
+      "clip": "coverr-watching-a-movie-2283.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "Break-even could hit two hundred thirty million. That's how the Cat lost six hundred twenty-four theaters.",
+      "callout": [
+        "BREAK-EVEN: $230M?",
+        "624 THEATERS GONE"
+      ],
+      "clip": "coverr-a-gorgeous-black-cat-sitting-on-a-carpet-3575.mp4",
+      "clip_start": 1,
+      "crop": "center"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "accent": [
+    249,
+    115,
+    22
+  ],
+  "accent2": [
+    255,
+    199,
+    0
+  ],
+  "bg": [
+    10,
+    26,
+    54
+  ],
+  "caption": "Army and Navy meet today (Sat Dec 12, 2026) for the 127th time at MetLife Stadium \u2014 hosting for just the second time \u2014 and it is the last time America's Game owns this December Saturday: with the College Football Playoff expanding, Army-Navy moves to the first weekend of December next year. Tonight at 7 p.m. ET in New York, the Heisman Trophy is awarded to one of four finalists: Jeremiah Smith (Ohio State), Devon Dampier (Utah), Gio Lopez (Wake Forest), or Darian Mensah (Miami). Smith leads the nation with 1,572 receiving yards and 20 touchdown catches. Illustrative stock footage only \u2014 not footage of today's game or the finalists. Follow / subscribe / like @SumThingSports for daily athlete stories \u2014 https://linktr.ee/sumthingdata #Shorts #Sports #ArmyNavy #Heisman #CollegeFootball",
+  "channel": "SumThing Sports",
+  "handle": "@SumThingSports",
+  "pin_comment": "Army or Navy today \u2014 and who wins the Heisman tonight: Smith, Dampier, Lopez, or Mensah?",
+  "segments": [
+    {
+      "narration": "Army and Navy meet today for the one hundred twenty-seventh time.",
+      "callout": [
+        "ARMY vs NAVY",
+        "127TH MEETING"
+      ],
+      "clip": "kickoff.webm",
+      "clip_start": 2,
+      "crop": "center",
+      "kicker": "TODAY \u2014 DEC 12"
+    },
+    {
+      "narration": "MetLife Stadium hosts it for just the second time.",
+      "callout": [
+        "METLIFE STADIUM",
+        "2ND TIME HOSTING"
+      ],
+      "clip": "notre-dame-entering.webm",
+      "clip_start": 3,
+      "crop": "center"
+    },
+    {
+      "narration": "But here is the twist: this is the last time America's Game owns this December Saturday.",
+      "callout": [
+        "LAST TIME",
+        "THIS SATURDAY"
+      ],
+      "clip": "coverr-american-flags-1649.mp4",
+      "clip_start": 2,
+      "crop": "center",
+      "kicker": "THE TWIST"
+    },
+    {
+      "narration": "With the playoff expanding, Army-Navy moves to the first weekend of December next year.",
+      "callout": [
+        "MOVES NEXT YEAR",
+        "FIRST WEEKEND"
+      ],
+      "clip": "stadium-panning.ogv",
+      "clip_start": 3,
+      "crop": "center"
+    },
+    {
+      "narration": "And tonight at seven Eastern, New York hands out the Heisman Trophy.",
+      "callout": [
+        "HEISMAN TONIGHT",
+        "7 PM ET"
+      ],
+      "clip": "coverr-nyc-skyline-2410.mp4",
+      "clip_start": 2,
+      "crop": "right",
+      "kicker": "PATTERN INTERRUPT"
+    },
+    {
+      "narration": "Four finalists: Jeremiah Smith, Devon Dampier, Gio Lopez, and Darian Mensah. Smith leads the nation with twenty touchdown catches.",
+      "callout": [
+        "4 FINALISTS",
+        "20 TD CATCHES"
+      ],
+      "clip": "touchdown-pass.webm",
+      "clip_start": 3,
+      "crop": "center"
+    },
+    {
+      "narration": "So today is the one hundred twenty-seventh Army-Navy meeting.",
+      "callout": [
+        "ARMY vs NAVY",
+        "127TH MEETING"
+      ],
+      "clip": "coverr-cheering-soccer-fans-5833.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    }
+  ],
+  "slug": "2026-12-12-sumthing-sports-army-navy-heisman",
+  "tagline": "daily athlete stories",
+  "title": "Army-Navy's 127th Game Is the LAST of Its Kind"
+}

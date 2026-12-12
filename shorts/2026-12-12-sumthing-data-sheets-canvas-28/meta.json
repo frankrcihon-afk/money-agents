@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-12-sumthing-data-sheets-canvas-28",
+  "title": "Your Spreadsheet Now Builds APPS in 28 Languages",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "duration": 34.208,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-12-sumthing-data-sheets-canvas-28/2026-12-12-sumthing-data-sheets-canvas-28.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "Google Sheets canvas uses Gemini to turn spreadsheet data into interactive mini-apps \u2014 dashboards, kanban boards, calendars \u2014 from a plain-language prompt. On Dec 7, 2026 Google added 28 languages beyond English; your data stays as-is while titles, labels and controls follow your prompt. Rollout began Dec 2 and can take up to 15 days; paid Gemini plans only. What would YOU build first? Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata #Shorts #GoogleSheets #DataAnalysis #AITools #Spreadsheets",
+  "pin_comment": "What would you build first from your spreadsheet \u2014 a dashboard, a kanban board, or a calendar?",
+  "format": "broll-v2",
+  "segment_durations": [
+    4.71,
+    4.676,
+    4.85,
+    4.189,
+    5.406,
+    5.163,
+    5.197
+  ],
+  "clips": [
+    {
+      "file": "coverr-analyzing-cryptocurrency-trends-3453.mp4",
+      "source": "coverr-analyzing-cryptocurrency-trends-3453.mp4"
+    },
+    {
+      "file": "coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981.mp4",
+      "source": "coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981.mp4"
+    },
+    {
+      "file": "coverr-a-team-prepares-for-a-business-meeting-169.mp4",
+      "source": "coverr-a-team-prepares-for-a-business-meeting-169.mp4"
+    },
+    {
+      "file": "coverr-a-young-man-presenting-results-in-a-meeting-9762.mp4",
+      "source": "coverr-a-young-man-presenting-results-in-a-meeting-9762.mp4"
+    },
+    {
+      "file": "coverr-a-busy-worker-working-on-a-modern-laptop-2893.mp4",
+      "source": "coverr-a-busy-worker-working-on-a-modern-laptop-2893.mp4"
+    },
+    {
+      "file": "coverr-a-man-working-on-a-laptop-at-the-office-9085.mp4",
+      "source": "coverr-a-man-working-on-a-laptop-at-the-office-9085.mp4"
+    },
+    {
+      "file": "coverr-a-woman-typing-on-a-laptop-3645.mp4",
+      "source": "coverr-a-woman-typing-on-a-laptop-3645.mp4"
+    }
+  ]
+}

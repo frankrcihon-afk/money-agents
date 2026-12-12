@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-12-sumthing-data-sheets-canvas-28",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "Your Spreadsheet Now Builds APPS in 28 Languages",
+ "caption": "Google Sheets canvas uses Gemini to turn spreadsheet data into interactive mini-apps \u2014 dashboards, kanban boards, calendars \u2014 from a plain-language prompt. On Dec 7, 2026 Google added 28 languages beyond English; your data stays as-is while titles, labels and controls follow your prompt. Rollout began Dec 2 and can take up to 15 days; paid Gemini plans only. What would YOU build first? Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata #Shorts #GoogleSheets #DataAnalysis #AITools #Spreadsheets",
+ "pin_comment": "What would you build first from your spreadsheet \u2014 a dashboard, a kanban board, or a calendar?",
+ "segments": [
+  {
+   "narration": "Your spreadsheet just learned to build its own interactive app, with zero code.",
+   "callout": [
+    "SPREADSHEET",
+    "BUILDS APPS"
+   ],
+   "clip": "coverr-analyzing-cryptocurrency-trends-3453.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "kicker": "GOOGLE SHEETS UPDATE"
+  },
+  {
+   "narration": "Google Sheets canvas uses Gemini to turn your rows into custom mini apps.",
+   "callout": [
+    "SHEETS CANVAS",
+    "GEMINI POWERED"
+   ],
+   "clip": "coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981.mp4",
+   "clip_start": 2,
+   "crop": "left"
+  },
+  {
+   "narration": "Just describe a sales dashboard, kanban board, or calendar in plain words.",
+   "callout": [
+    "DESCRIBE IT",
+    "IN WORDS"
+   ],
+   "clip": "coverr-a-team-prepares-for-a-business-meeting-169.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "On December seventh, Google added twenty eight more languages beyond English.",
+   "callout": [
+    "28 MORE",
+    "LANGUAGES"
+   ],
+   "clip": "coverr-a-young-man-presenting-results-in-a-meeting-9762.mp4",
+   "clip_start": 2,
+   "crop": "right"
+  },
+  {
+   "narration": "Wait, your spreadsheet data stays untouched. Titles, labels, controls follow your prompt language.",
+   "callout": [
+    "DATA STAYS",
+    "AS-IS"
+   ],
+   "clip": "coverr-a-busy-worker-working-on-a-modern-laptop-2893.mp4",
+   "clip_start": 1,
+   "crop": "left"
+  },
+  {
+   "narration": "The rollout began December second, and Google says visibility can take fifteen days.",
+   "callout": [
+    "ROLLOUT",
+    "15 DAYS"
+   ],
+   "clip": "coverr-a-man-working-on-a-laptop-at-the-office-9085.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "It needs a paid Gemini plan, so check access before your spreadsheet builds that app.",
+   "callout": [
+    "PAID GEMINI",
+    "PLAN ONLY"
+   ],
+   "clip": "coverr-a-woman-typing-on-a-laptop-3645.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  }
+ ]
+}
