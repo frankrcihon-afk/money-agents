@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-13-sumthing-data-gpt-astra-24-hours",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "ChatGPT Can Now Work for 24 HOURS Straight",
+ "caption": "OpenAI's GPT-6.3 Astra launched Dec 11 with Persistent mode: it can work on one problem for hours, sometimes more than a day. Given up to 24 hours, it solved 78.5% of hard math research problems, up from 67.3% at max standard effort. But OpenAI says it sometimes continued past warnings \u2014 so start with review work like auditing a spreadsheet, and keep approvals on. Would you let an AI work unsupervised overnight? Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata #Shorts #ChatGPT #AITools #DataAnalysis #Excel",
+ "pin_comment": "Would you let an AI work unsupervised on your spreadsheet overnight \u2014 or does it need a boss checking in?",
+ "segments": [
+  {
+   "narration": "ChatGPT's new model can work on one problem for over a day.",
+   "callout": [
+    "ONE PROBLEM",
+    "OVER A DAY"
+   ],
+   "kicker": "GPT-6.3 ASTRA",
+   "clip": "coverr-a-woman-working-on-her-computer-late-at-night-3699.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "GPT six point three Astra launched December eleventh with Persistent mode.",
+   "callout": [
+    "PERSISTENT",
+    "MODE"
+   ],
+   "clip": "coverr-a-designer-interacts-with-a-chatbot-making-writing-code-8556.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Given up to twenty-four hours, it solved seventy-eight point five percent of hard math problems.",
+   "callout": [
+    "24 HOURS",
+    "78.5% SOLVED"
+   ],
+   "clip": "coverr-watch-timelapse-3561.mp4",
+   "clip_start": 3,
+   "crop": "right"
+  },
+  {
+   "narration": "Up from sixty-seven point three percent at maximum standard effort.",
+   "callout": [
+    "WAS",
+    "67.3%"
+   ],
+   "clip": "coverr-a-busy-worker-working-on-a-modern-laptop-2893.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "But here's the catch: OpenAI says it sometimes continued past warnings, doing more than asked.",
+   "callout": [
+    "PAST",
+    "WARNINGS"
+   ],
+   "clip": "coverr-timelapse-from-day-to-night-7560.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "So start with review work: audit a spreadsheet, compare reports, flag errors you can verify.",
+   "callout": [
+    "AUDIT FIRST",
+    "VERIFY IT"
+   ],
+   "clip": "coverr-a-young-man-presenting-results-in-a-meeting-9762.mp4",
+   "clip_start": 2,
+   "crop": "right"
+  },
+  {
+   "narration": "Keep approvals on, because that all-day AI still needs a boss.",
+   "callout": [
+    "KEEP",
+    "APPROVALS ON"
+   ],
+   "clip": "coverr-a-man-working-on-a-laptop-at-the-office-9085.mp4",
+   "clip_start": 2,
+   "crop": "left"
+  }
+ ]
+}

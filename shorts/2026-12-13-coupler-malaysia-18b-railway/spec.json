@@ -1,0 +1,103 @@
+{
+ "channel": "Coupler & Cockpit",
+ "handle": "@CouplerAndCockpit",
+ "tagline": "daily planes & trains",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  56,
+  189,
+  248
+ ],
+ "accent2": [
+  245,
+  158,
+  11
+ ],
+ "width": 720,
+ "height": 1280,
+ "duration_range": [
+  20,
+  35
+ ],
+ "slug": "2026-12-13-coupler-malaysia-18b-railway",
+ "title": "Malaysia Opened an $18 BILLION Railway It Cancelled",
+ "caption": "Malaysia's East Coast Rail Link began operations on December 12, 2026 \u2014 an $18 billion railway cancelled in 2018, then revived. Phase one runs 523 km through 16 stations from Gombak, near Kuala Lumpur, to Kota Bharu, cutting the trip from about seven hours by road to four by express train. The full 665 km line will reach Port Klang.\nFollow / subscribe / like @CouplerAndCockpit for daily planes & trains \u2014 https://linktr.ee/sumthingdata\n#Shorts #Trains #Railways #Malaysia #Megaproject",
+ "pin_comment": "A cancelled $18 billion railway just opened \u2014 would you take the 4-hour train or the 7-hour drive? \ud83d\ude82",
+ "segments": [
+  {
+   "narration": "Malaysia just opened an eighteen-billion-dollar railway that was cancelled in twenty eighteen.",
+   "callout": [
+    "$18 BILLION",
+    "CANCELLED?"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-moving-train-6272/720p.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "kicker": "WAIT FOR IT"
+  },
+  {
+   "narration": "On December twelfth, phase one opened across five hundred twenty-three kilometres.",
+   "callout": [
+    "523 KM",
+    "NOW OPEN"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-train-leaving-a-tunnel-4251/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "Sixteen stations now link Gombak, near Kuala Lumpur, to Kota Bharu on the east coast.",
+   "callout": [
+    "16 STATIONS",
+    "COAST LINK"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-train-station-in-buenos-aires-8317/720p.mp4",
+   "clip_start": 3,
+   "crop": "left"
+  },
+  {
+   "narration": "But the express takes four hours, versus seven by road.",
+   "callout": [
+    "4 HOURS",
+    "VS 7 BY ROAD"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-sunset-from-a-train-3777/720p.mp4",
+   "clip_start": 2,
+   "crop": "left"
+  },
+  {
+   "narration": "The full line will stretch six hundred sixty-five kilometres to Port Klang, Malaysia's main port.",
+   "callout": [
+    "665 KM",
+    "FULL LINE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-train-arriving-2362/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Operators expect one point four million passengers yearly from twenty twenty-seven.",
+   "callout": [
+    "1.4 MILLION",
+    "PASSENGERS / YEAR"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-timelapse-of-grand-central-station-7681/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "So a cancelled megaproject just became Malaysia's eighteen-billion-dollar shortcut. Would you ride it?",
+   "callout": [
+    "$18B SHORTCUT",
+    "WOULD YOU RIDE?"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-train-going-through-a-tunnel-2526/720p.mp4",
+   "clip_start": 8,
+   "crop": "center"
+  }
+ ]
+}

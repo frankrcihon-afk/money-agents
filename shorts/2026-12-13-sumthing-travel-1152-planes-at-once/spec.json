@@ -1,0 +1,98 @@
+{
+  "accent": [
+    45,
+    212,
+    191
+  ],
+  "accent2": [
+    249,
+    115,
+    22
+  ],
+  "bg": [
+    10,
+    61,
+    84
+  ],
+  "caption": "One airline will have 1,152 planes in the air at the same moment! American Airlines expects nearly 12.4 million customers on nearly 130,000 flights from December 17, 2026 through January 5, 2027. Friday, December 18 alone has nearly 6,850 scheduled flights — a takeoff every 13 seconds — and the peak hits December 20 at 11 a.m. CT with 1,152 aircraft en route at once. Illustrative airport stock footage only. Follow / subscribe / like @SumThingTravel for daily travel hacks — https://linktr.ee/sumthingdata #Shorts #Travel #Flights #Airports #AmericanAirlines",
+  "channel": "SumThing Travel",
+  "handle": "@SumThingTravel",
+  "pin_comment": "1,152 planes from ONE airline in the air at once — would you fly on December 20, or avoid the peak completely?",
+  "segments": [
+    {
+      "narration": "One airline will have 1,152 planes in the air at the same moment.",
+      "callout": [
+        "1,152 PLANES",
+        "IN THE AIR AT ONCE"
+      ],
+      "clip": "coverr-planes-heading-to-the-runway-8804.mp4",
+      "clip_start": 2,
+      "crop": "center",
+      "kicker": "SUMTHING TRAVEL"
+    },
+    {
+      "narration": "American expects nearly 12.4 million customers from December seventeenth through January fifth.",
+      "callout": [
+        "12.4 MILLION",
+        "CUSTOMERS"
+      ],
+      "clip": "coverr-people-boarding-an-airplane-8506.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "That is nearly 130,000 flights across its global network, including regional partners.",
+      "callout": [
+        "130,000 FLIGHTS",
+        "ONE AIRLINE"
+      ],
+      "clip": "coverr-planes-at-the-airport-1097.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "But here is the catch: December eighteenth alone has nearly 6,850 flights.",
+      "callout": [
+        "DEC 18: 6,850",
+        "SCHEDULED FLIGHTS"
+      ],
+      "clip": "coverr-airport-check-in-6995.mp4",
+      "clip_start": 2,
+      "crop": "center",
+      "kicker": "PATTERN INTERRUPT"
+    },
+    {
+      "narration": "American says that works out to a takeoff every thirteen seconds.",
+      "callout": [
+        "A TAKEOFF",
+        "EVERY 13 SECONDS"
+      ],
+      "clip": "coverr-nature-through-airplane-window-1639.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "Then December twentieth at eleven a.m. Central is the peak of the peak.",
+      "callout": [
+        "DEC 20, 11 A.M. CT",
+        "PEAK OF THE PEAK"
+      ],
+      "clip": "coverr-airport-departure-board-3419.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "So yes, one airline will have 1,152 planes airborne at once.",
+      "callout": [
+        "1,152 PLANES",
+        "AIRBORNE AT ONCE"
+      ],
+      "clip": "coverr-opening-airplane-window-8351.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    }
+  ],
+  "slug": "2026-12-13-sumthing-travel-1152-planes-at-once",
+  "tagline": "daily travel hacks",
+  "title": "1,152 Planes in the Air at ONCE?! One Airline's Wild Peak"
+}
