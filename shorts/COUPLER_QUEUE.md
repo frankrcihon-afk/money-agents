@@ -55,3 +55,14 @@ Posting notes: verify active channel = Coupler & Cockpit before upload/comment;
 PUBLIC, Not made for kids; PIN the question comment (channel phone-verified);
 merch link + subscribe lines go in the description only for uploads from
 Mon Dec 14, 2026 onward (exact lines in each upload.md).
+
+## Manual additional — CLAIMED Dec 13, 2026 (~10 AM ET, Frank request)
+- **"He Dressed as a PILOT — Then Claimed He Was In Charge"** — status: claimed, manual additional, Dec 13, 2026. Folder: `2026-12-13-coupler-additional-fake-pilot/` · File: `coupler-additional-fake-pilot.mp4`
+- Trend: Copa Airlines CM366 Panama City→Boston, evening Dec 12, 2026 — passenger in 9F dressed as a pilot, told he couldn't use forward lavatory, claimed he was in charge and could fly it; pilots requested police, landed safely Boston 9:37 PM. Reported Dec 13, 2026 (Simple Flying 9:29 AM EST; View from the Wing).
+- Reserved today unchanged: Polar Express 11:20 AM, Airbus 161 2:20 PM, Budapest 20M 7:20 PM ET. Cycles: do NOT reuse this topic.
+
+### SUPERSEDED claim (Frank refinement, Dec 13, 2026 ~10 AM ET)
+Frank refined: research trends IN GENERAL, link to planes/trains, optimize for SUBSCRIBERS. The fake-pilot claim above is RELEASED (not built, not posted — topic free). New claimed item:
+- **"609 Balloons Lifted a HOUSE — 12,224 Feet Up!"** — status: claimed, manual additional, Dec 13, 2026. Folder: `2026-12-13-coupler-additional-up-house/` · File: `coupler-additional-up-house.mp4`
+- General trend: real-life Pixar "Up" house flight spiking Dec 13, 2026 (#2 topic on Virlo Dec 13 scan, ~351K views/hour) — flight Dec 11, 2026, Lake Skinner/Temecula CA, 609 helium balloons, 3 aboard, FAA tail N878UP, ~8 hours, ~82 miles, peak ~12,224 ft, safe landing near Thermal CA, record attempt vs 13h36m57s (2010), St. Jude benefit. Sources: Airlive Dec 12, 2026; People Dec 12, 2026.
+- Cycles: do NOT reuse this topic. Reserved Polar Express/Airbus/Budapest unchanged.

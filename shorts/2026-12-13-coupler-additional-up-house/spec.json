@@ -1,0 +1,103 @@
+{
+ "channel": "Coupler & Cockpit",
+ "handle": "@CouplerAndCockpit",
+ "tagline": "daily planes & trains",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  56,
+  189,
+  248
+ ],
+ "accent2": [
+  245,
+  158,
+  11
+ ],
+ "width": 720,
+ "height": 1280,
+ "duration_range": [
+  20,
+  35
+ ],
+ "slug": "2026-12-13-coupler-additional-up-house",
+ "title": "609 Balloons Lifted a HOUSE \u2014 12,224 Feet Up!",
+ "caption": "Pixar's Up just happened in real life: 609 helium balloons lifted a house with 3 people aboard near Temecula, California on Dec 11, 2026. It was FAA-registered N878UP, tracked by air traffic control, flew about 8 hours and 82 miles, peaked near 12,224 feet, and landed safely near Thermal \u2014 all for St. Jude Children's Research Hospital. Stock footage is illustrative.\nPlane and train fans: subscribe @CouplerAndCockpit for daily plane & train stories \u2014 https://linktr.ee/sumthingdata\n#Shorts #Aviation #Up #Balloons #Airplanes",
+ "pin_comment": "Would you ride in a house lifted by 609 balloons \u2014 or is that a hard no? \ud83c\udf88\ud83c\udfe0 Subscribe @CouplerAndCockpit for daily plane & train stories!",
+ "segments": [
+  {
+   "narration": "Six hundred nine balloons just lifted a real house. Wait for how high it flew.",
+   "callout": [
+    "609 BALLOONS",
+    "REAL HOUSE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-colorful-hot-air-balloons-8835/720p.mp4",
+   "clip_start": 2,
+   "crop": "right",
+   "kicker": "PIXAR UP... IRL"
+  },
+  {
+   "narration": "Friday near Temecula, three people rode inside it.",
+   "callout": [
+    "3 PEOPLE",
+    "ABOARD"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-timelapse-of-hot-air-balloons-3189/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Not a movie prop. Its F A A tail: N eight seven eight U P.",
+   "callout": [
+    "FAA TAIL",
+    "N878UP"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-colorful-hot-air-balloons-in-the-sky-3013/720p.mp4",
+   "clip_start": 3,
+   "crop": "left"
+  },
+  {
+   "narration": "Air traffic control tracked it like any aircraft.",
+   "callout": [
+    "TRACKED BY",
+    "ATC"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-hot-air-balloons-floating-in-the-sky-1873/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "Goal: beat a thirteen hour, thirty-six minute balloon record.",
+   "callout": [
+    "RECORD",
+    "13H 36M"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-hot-air-balloons-near-mountains-5422/720p.mp4",
+   "clip_start": 3,
+   "crop": "right"
+  },
+  {
+   "narration": "It landed safely near Thermal: eight hours, eighty-two miles.",
+   "callout": [
+    "82 MILES",
+    "8 HOURS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-desert-in-california-9576/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Peak altitude? Twelve thousand two hundred twenty-four feet. Plane and train fans, follow us. Would you ride six hundred nine balloons?",
+   "callout": [
+    "12,224 FEET",
+    "WOULD YOU RIDE?"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-colorful-hot-air-balloons-8835/720p.mp4",
+   "clip_start": 9,
+   "crop": "right"
+  }
+ ]
+}
