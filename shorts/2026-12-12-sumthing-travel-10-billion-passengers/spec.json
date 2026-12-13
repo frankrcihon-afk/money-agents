@@ -1,0 +1,98 @@
+{
+  "accent": [
+    45,
+    212,
+    191
+  ],
+  "accent2": [
+    249,
+    115,
+    22
+  ],
+  "bg": [
+    10,
+    61,
+    84
+  ],
+  "caption": "Airports are forecast to handle a record 10.3 billion passengers in 2027, according to Airports Council International! That follows about 9.9 billion in 2026, up just 0.8%, with Middle East passenger traffic down 21.2% this year. International traffic is forecast to grow 5.6% in 2027 versus 3.3% for domestic, and ACI expects 22.7 billion passengers by 2055 \u2014 more than double the 2025 total. Illustrative airport stock footage only. Follow / subscribe / like @SumThingTravel for daily travel hacks \u2014 https://linktr.ee/sumthingdata #Shorts #Travel #Airports #Flights #Aviation",
+  "channel": "SumThing Travel",
+  "handle": "@SumThingTravel",
+  "pin_comment": "10.3 billion passengers in 2027 \u2014 do airports already feel busier to you, or still manageable?",
+  "segments": [
+    {
+      "callout": [
+        "10.3 BILLION",
+        "PASSENGERS IN 2027"
+      ],
+      "clip": "coverr-people-boarding-an-airplane-8506.mp4",
+      "clip_start": 2,
+      "crop": "center",
+      "kicker": "SUMTHING TRAVEL",
+      "narration": "Ten point three billion passengers: the record airports expect in 2027."
+    },
+    {
+      "callout": [
+        "9.9 BILLION",
+        "IN 2026, +0.8%"
+      ],
+      "clip": "coverr-airport-departure-board-3419.mp4",
+      "clip_start": 2,
+      "crop": "center",
+      "narration": "This year, ACI expects about nine point nine billion, up just zero point eight percent."
+    },
+    {
+      "callout": [
+        "MIDDLE EAST",
+        "TRAFFIC -21.2%"
+      ],
+      "clip": "coverr-waiting-at-the-airport-2036.mp4",
+      "clip_start": 2,
+      "crop": "center",
+      "kicker": "PATTERN INTERRUPT",
+      "narration": "But here's the catch: Middle East traffic fell twenty-one point two percent."
+    },
+    {
+      "callout": [
+        "INTERNATIONAL +5.6%",
+        "DOMESTIC +3.3%"
+      ],
+      "clip": "coverr-boarding-a-plane-5868.mp4",
+      "clip_start": 2,
+      "crop": "center",
+      "narration": "Next year, international traffic grows five point six percent, beating domestic at three point three."
+    },
+    {
+      "callout": [
+        "22.7 BILLION",
+        "BY 2055"
+      ],
+      "clip": "coverr-delta-air-lines-7276.mp4",
+      "clip_start": 2,
+      "crop": "center",
+      "narration": "Long term, ACI expects twenty-two point seven billion passengers by 2055."
+    },
+    {
+      "callout": [
+        "MORE THAN DOUBLE",
+        "THE 2025 TOTAL"
+      ],
+      "clip": "coverr-baggage-claim-1603.mp4",
+      "clip_start": 2,
+      "crop": "left",
+      "narration": "That would be more than double the entire 2025 total."
+    },
+    {
+      "callout": [
+        "BUSIER TERMINALS",
+        "10.3 BILLION COMING"
+      ],
+      "clip": "coverr-walking-with-suitcase-4717.mp4",
+      "clip_start": 2,
+      "crop": "center",
+      "narration": "So get ready for busier terminals: ten point three billion passengers are coming."
+    }
+  ],
+  "slug": "2026-12-12-sumthing-travel-10-billion-passengers",
+  "tagline": "daily travel hacks",
+  "title": "10.3 BILLION Passengers?! Airports' Record Year Is Coming"
+}

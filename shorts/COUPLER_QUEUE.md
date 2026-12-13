@@ -10,7 +10,7 @@ merch-line note for Dec 14+ posting) + SOURCES.md + spec.json.
 
 ## Recommended post order
 
-1. **"Two Trains Passed at 896 KM/H — Wait for the SPEED"** (31.4s)
+1. ~~**"Two Trains Passed at 896 KM/H — Wait for the SPEED"**~~ POSTED Dec 12, 2026 10:20 PM run: https://youtube.com/shorts/ze43ob0I7x8 (31.4s)
    - Folder: `2026-12-12-coupler-queue-cr450-896/` · File: `coupler-queue-cr450-896.mp4`
    - Trend: China CR450 design finalization announced Dec 5, 2026.
    - Hook: 896 km/h combined passing speed; 453 km/h test; 400 km/h planned service; 600,000 km assessment.

@@ -1,0 +1,97 @@
+{
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "caption": "ChatGPT now works inside both Excel and Google Sheets \u2014 and it's the only big AI spreadsheet add-in with a free (limited) tier. Copilot needs Microsoft 365 Personal ($99.99/yr), Claude for Excel needs Pro ($20/mo, no macros/VBA), and Gemini in Sheets needs Google AI Pro ($19.99/mo) or Workspace Business Standard. ChatGPT builds, updates, and explains sheets, links answers to cells, and asks permission before changes; VBA/macros may not be fully supported. Plus ($20/mo) unlocks more. Which AI would you trust inside your spreadsheet? Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata #Shorts #Excel #ChatGPT #GoogleSheets #AITools",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "pin_comment": "Which AI would you trust inside your spreadsheet \u2014 ChatGPT, Copilot, Claude, or Gemini?",
+ "segments": [
+  {
+   "callout": [
+    "EXCEL + SHEETS",
+    "FREE"
+   ],
+   "clip": "coverr-a-casual-man-typing-on-a-laptop-9754.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "kicker": "CHATGPT ADD-IN",
+   "narration": "ChatGPT just moved into both Excel and Google Sheets, and starts free."
+  },
+  {
+   "callout": [
+    "ONLY ONE",
+    "FREE TIER"
+   ],
+   "clip": "coverr-calculating-finances-close-up.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "narration": "It is the only big AI spreadsheet add-in with a free limited tier."
+  },
+  {
+   "callout": [
+    "COPILOT",
+    "$99.99/YR"
+   ],
+   "clip": "coverr-a-woman-typing-on-a-laptop-3645.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "narration": "Copilot needs Microsoft 365 Personal, ninety-nine ninety-nine a year."
+  },
+  {
+   "callout": [
+    "CLAUDE PRO",
+    "$20/MO"
+   ],
+   "clip": "coverr-typing-on-laptop-5877.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "narration": "Claude for Excel needs Pro, twenty monthly, no macros or VBA."
+  },
+  {
+   "callout": [
+    "GEMINI",
+    "$19.99/MO"
+   ],
+   "clip": "coverr-typing-on-a-black-laptop-6507.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "narration": "Gemini in Sheets needs Google AI Pro, nineteen ninety-nine monthly."
+  },
+  {
+   "callout": [
+    "ASKS BEFORE",
+    "CHANGING"
+   ],
+   "clip": "coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981.mp4",
+   "clip_start": 2,
+   "crop": "right",
+   "narration": "But wait, ChatGPT builds, updates, and explains sheets, links answers to cells, asks before changing anything."
+  },
+  {
+   "callout": [
+    "START",
+    "FREE"
+   ],
+   "clip": "coverr-focused-worker-working-on-a-laptop-6221.mp4",
+   "clip_start": 2,
+   "crop": "left",
+   "narration": "Plus unlocks more for twenty monthly, but start free before ChatGPT moves in again."
+  }
+ ],
+ "slug": "2026-12-12-sumthing-data-chatgpt-free-excel",
+ "tagline": "daily data tips",
+ "title": "ChatGPT Moved Into Excel AND Sheets \u2014 FREE"
+}
