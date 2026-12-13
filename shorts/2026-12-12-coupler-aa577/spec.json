@@ -1,0 +1,104 @@
+{
+  "slug": "2026-12-12-coupler-aa577",
+  "channel": "Coupler & Cockpit",
+  "handle": "@CouplerAndCockpit",
+  "tagline": "daily planes & trains",
+  "bg": [
+    11,
+    42,
+    74
+  ],
+  "accent": [
+    56,
+    189,
+    248
+  ],
+  "accent2": [
+    245,
+    158,
+    11
+  ],
+  "width": 1080,
+  "height": 1920,
+  "duration_range": [
+    20,
+    35
+  ],
+  "title": "This Engine Wouldn't SLOW DOWN \u2014 So Pilots Shut It Off",
+  "caption": "American Airlines flight AA577 left Dallas for Denver on Friday night, Dec 11. Minutes after takeoff, the right engine stuck at high thrust and would not respond to the thrust lever \u2014 uncontrollable high thrust, the opposite of a normal engine failure. The crew declared an emergency, shut that engine down, and landed safely back at DFW on one engine. No injuries were reported, and the cause has not been announced. \u2708\ufe0f\nFollow / subscribe / like @CouplerAndCockpit for daily planes & trains \u2014 https://linktr.ee/sumthingdata\n#Shorts #Aviation #Airplanes #Boeing737 #FlightSafety",
+  "pin_comment": "Did you know an engine can 'fail' by making TOO much power? \u2708\ufe0f What other cockpit procedures should we explain?",
+  "segments": [
+    {
+      "narration": "This jet's engine would not slow down. So the pilots shut it off in mid-flight.",
+      "callout": [
+        "ENGINE WOULDN'T",
+        "SLOW DOWN"
+      ],
+      "kicker": "AA577 \u2022 FRIDAY NIGHT",
+      "clip": "https://cdn.coverr.co/videos/coverr-plane-engine-in-the-air-2809/1080p.mp4",
+      "clip_start": 1,
+      "crop": "right"
+    },
+    {
+      "narration": "American flight five seven seven had just left Dallas for Denver, a Boeing seven thirty-seven.",
+      "callout": [
+        "DALLAS TO DENVER",
+        "BOEING 737-800"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-planes-heading-to-the-runway-8804/1080p.mp4",
+      "clip_start": 2,
+      "crop": "right"
+    },
+    {
+      "narration": "Minutes after takeoff, the right engine stuck at high thrust and ignored the thrust lever.",
+      "callout": [
+        "STUCK AT",
+        "HIGH THRUST"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-airplane-flying-through-clouds-415/1080p.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "Pilots call that uncontrollable high thrust, the opposite of a normal engine failure.",
+      "callout": [
+        "UNCONTROLLABLE",
+        "HIGH THRUST"
+      ],
+      "kicker": "THE SYSTEMS ANGLE",
+      "clip": "https://cdn.coverr.co/videos/coverr-view-of-clouds-from-an-airplane-6487/1080p.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "The crew declared an emergency, warned of an overspeed, and shut that engine down.",
+      "callout": [
+        "EMERGENCY DECLARED",
+        "ENGINE SHUT DOWN"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-airplane-in-the-sky-187/1080p.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "Then they landed safely back in Dallas on one engine. No injuries were reported.",
+      "callout": [
+        "SAFE LANDING",
+        "NO INJURIES"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-plane-landing-in-india-3496/1080p.mp4",
+      "clip_start": 3,
+      "crop": "center"
+    },
+    {
+      "narration": "The cause is still unknown. But that is why crews train for an engine that will not slow down.",
+      "callout": [
+        "CAUSE UNKNOWN",
+        "CREW NAILED IT"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-plane-engine-in-the-air-2809/1080p.mp4",
+      "clip_start": 5,
+      "crop": "right"
+    }
+  ]
+}
