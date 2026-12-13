@@ -26,7 +26,7 @@ merch-line note for Dec 14+ posting) + SOURCES.md + spec.json.
    - Source: https://asiadaily.org/news/22261/
    - Why first: train + record + biggest number = Coupler's proven winning formula.
 
-2. **"1.8 MILLION Rode This Christmas Train — It's Back"** (27.3s)
+2. ~~**"1.8 MILLION Rode This Christmas Train — It's Back"**~~ POSTED Dec 13, 2026 11:20 AM ET slot (job coupler-queue-1-cr450-dec13): https://www.youtube.com/shorts/AfPDkbGZ1o4 — comment PINNED. Cross-post: Instagram https://www.instagram.com/couplerandcockpit/reel/Dg5TUq5RMoN/ ; TikTok queued/login-needed; Facebook queued/file-picker failure (see INDEX.md). (27.3s)
    - Folder: `2026-12-12-coupler-queue-polar-express/` · File: `coupler-queue-polar-express.mp4`
    - Trend: Polar Express Train Ride returned to New Orleans Dec 11–31, 2026.
    - Hook: nearly 1.8M riders at 58 locations in 2025; Santa's first gift.
