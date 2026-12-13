@@ -66,3 +66,6 @@ Frank refined: research trends IN GENERAL, link to planes/trains, optimize for S
 - **"609 Balloons Lifted a HOUSE — 12,224 Feet Up!"** — status: claimed, manual additional, Dec 13, 2026. Folder: `2026-12-13-coupler-additional-up-house/` · File: `coupler-additional-up-house.mp4`
 - General trend: real-life Pixar "Up" house flight spiking Dec 13, 2026 (#2 topic on Virlo Dec 13 scan, ~351K views/hour) — flight Dec 11, 2026, Lake Skinner/Temecula CA, 609 helium balloons, 3 aboard, FAA tail N878UP, ~8 hours, ~82 miles, peak ~12,224 ft, safe landing near Thermal CA, record attempt vs 13h36m57s (2010), St. Jude benefit. Sources: Airlive Dec 12, 2026; People Dec 12, 2026.
 - Cycles: do NOT reuse this topic. Reserved Polar Express/Airbus/Budapest unchanged.
+
+### REPLACEMENT claim (Dec 13, 2026 ~10:15 AM ET)
+609 balloons Up house was a DUPLICATE (live Dec 12) — not posted. Replacement claimed: **"Harry Potter's Train Is REAL — 21 Arches, 84 Miles"** — status: claimed, manual additional replacement, Dec 13, 2026. Folder: `2026-12-13-coupler-additional-hogwarts-train/` · File: `coupler-additional-hogwarts-train.mp4`. General trend: Harry Potter HBO #3 on Virlo Dec 13 (~206K views/hour), two-episode Christmas premiere; bridge: real Jacobite/Glenfinnan Viaduct. Cycles: do NOT reuse.
