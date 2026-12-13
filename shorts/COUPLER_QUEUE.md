@@ -33,7 +33,7 @@ merch-line note for Dec 14+ posting) + SOURCES.md + spec.json.
    - Source: https://www.neworleans.com/articles/post/the-polar-express-train-ride-returns-to-new-orleans-dec-11-through-dec-31/
    - Why second: Christmas timing — post while the season spikes.
 
-3. **"Airbus Needs 161 Jets in ONE Month — Record or Bust?"** (31.6s)
+3. ~~**"Airbus Needs 161 Jets in ONE Month — Record or Bust?"**~~ POSTED Dec 13, 2026 2:20 PM ET slot (job coupler-queue-2-polar-express-dec13): https://youtube.com/shorts/KvyExNsNJT0 — comment PINNED. Cross-post: Instagram https://www.instagram.com/couplerandcockpit/reel/Dg5oHb3xFnA/ ; TikTok queued/login-needed; Facebook https://www.facebook.com/reel/1751786419715837/ (see INDEX.md). (31.6s)
    - Folder: `2026-12-12-coupler-queue-airbus-161/` · File: `coupler-queue-airbus-161.mp4`
    - Trend: Airbus/Boeing 2026 delivery race (Dec 12, 2026).
    - Hook: 161 December deliveries needed vs 138 monthly record; 709 vs 569 through November.
