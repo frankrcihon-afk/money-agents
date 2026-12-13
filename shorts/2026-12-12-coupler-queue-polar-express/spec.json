@@ -1,0 +1,103 @@
+{
+ "channel": "Coupler & Cockpit",
+ "handle": "@CouplerAndCockpit",
+ "tagline": "daily planes & trains",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  56,
+  189,
+  248
+ ],
+ "accent2": [
+  245,
+  158,
+  11
+ ],
+ "width": 1080,
+ "height": 1920,
+ "duration_range": [
+  20,
+  35
+ ],
+ "slug": "2026-12-12-coupler-queue-polar-express",
+ "title": "1.8 MILLION Rode This Christmas Train \u2014 It's Back",
+ "caption": "THE POLAR EXPRESS Train Ride welcomed nearly 1.8 million passengers across 58 locations in 2025 and returned to New Orleans Dec 11\u201331, 2026: a real moving train, hot chocolate, cookies, dancing chefs, and Santa's first gift of Christmas.\nFollow / subscribe / like @CouplerAndCockpit for daily planes & trains \u2014 https://linktr.ee/sumthingdata\n#Shorts #Trains #Christmas #PolarExpress #Railways",
+ "pin_comment": "Would you ride the Polar Express \u2014 hot chocolate or window seat first? \ud83d\ude82\ud83c\udf84",
+ "segments": [
+  {
+   "narration": "A Christmas train carried nearly one point eight million people, and it just returned.",
+   "callout": [
+    "1.8 MILLION",
+    "RIDERS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-miniature-winter-wonderland-6786/1080p.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "kicker": "IT'S BACK"
+  },
+  {
+   "narration": "Last year, it ran at fifty-eight locations across four countries.",
+   "callout": [
+    "58 LOCATIONS",
+    "4 COUNTRIES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-christmas-tree-in-the-city-at-night-3570/1080p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "Now New Orleans gets the real moving train through December thirty-first.",
+   "callout": [
+    "DEC 11\u201331",
+    "NEW ORLEANS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-city-at-christmas-time-8152/1080p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "Passengers ride to the North Pole with entertainment the whole way.",
+   "callout": [
+    "NORTH POLE",
+    "ROUND TRIP"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-train-surrounded-by-snow-enters-a-tunnel-5227/1080p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "Dancing chefs serve hot chocolate and cookies on board.",
+   "callout": [
+    "HOT CHOCOLATE",
+    "+ COOKIES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-hoboken-station-946/1080p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Then Santa boards and gives every guest the first gift of Christmas.",
+   "callout": [
+    "SANTA BOARDS",
+    "FIRST GIFT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-grand-central-terminal-6763/1080p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "That is how one train reached one point eight million. Would you board?",
+   "callout": [
+    "1.8 MILLION",
+    "ALL ABOARD?"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-miniature-winter-wonderland-6786/1080p.mp4",
+   "clip_start": 8,
+   "crop": "right"
+  }
+ ]
+}

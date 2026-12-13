@@ -1,0 +1,103 @@
+{
+ "channel": "Coupler & Cockpit",
+ "handle": "@CouplerAndCockpit",
+ "tagline": "daily planes & trains",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  56,
+  189,
+  248
+ ],
+ "accent2": [
+  245,
+  158,
+  11
+ ],
+ "width": 1080,
+ "height": 1920,
+ "duration_range": [
+  20,
+  35
+ ],
+ "slug": "2026-12-12-coupler-queue-airbus-161",
+ "title": "Airbus Needs 161 Jets in ONE Month \u2014 Record or Bust?",
+ "caption": "Through November 2026 Airbus delivered 709 aircraft vs Boeing's 569. Hitting Airbus's ~870 target needs 161 December deliveries \u2014 its monthly record is 138 (Dec 2019). Even 850 needs 141. December decides.\nFollow / subscribe / like @CouplerAndCockpit for daily planes & trains \u2014 https://linktr.ee/sumthingdata\n#Shorts #Aviation #Airbus #Boeing #Airplanes",
+ "pin_comment": "Can Airbus deliver 161 jets in one month \u2014 or is the record safe? \u2708\ufe0f",
+ "segments": [
+  {
+   "narration": "Airbus has one month to deliver more jets than it has ever delivered before.",
+   "callout": [
+    "161 JETS",
+    "ONE MONTH"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-delta-air-lines-7276/1080p.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "kicker": "RECORD OR BUST?"
+  },
+  {
+   "narration": "Through November, Airbus handed over seven hundred nine aircraft.",
+   "callout": [
+    "709 JETS",
+    "THROUGH NOV"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-boarding-a-plane-5868/1080p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Boeing sits at five sixty-nine, so Airbus already leads by one hundred forty.",
+   "callout": [
+    "+140 LEAD",
+    "OVER BOEING"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-plane-landing-in-india-3496/1080p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "But the target is about eight seventy. That leaves one hundred sixty-one in December.",
+   "callout": [
+    "870 TARGET",
+    "161 TO GO"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-people-boarding-an-airplane-8506/1080p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "The problem? Airbus's monthly record is one hundred thirty-eight, from twenty nineteen.",
+   "callout": [
+    "RECORD: 138",
+    "DEC 2019"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-canadian-airplane-flying-8789/1080p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "November delivered eighty-eight, including sixteen on the final day alone.",
+   "callout": [
+    "88 IN NOV",
+    "16 IN ONE DAY"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airplane-in-the-sky-187/1080p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "So December decides: record smashed, or one sixty-one stays out of reach?",
+   "callout": [
+    "161 JETS",
+    "CAN THEY?"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-delta-air-lines-7276/1080p.mp4",
+   "clip_start": 6,
+   "crop": "right"
+  }
+ ]
+}

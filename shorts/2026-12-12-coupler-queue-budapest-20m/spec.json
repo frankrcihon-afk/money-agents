@@ -1,0 +1,103 @@
+{
+ "channel": "Coupler & Cockpit",
+ "handle": "@CouplerAndCockpit",
+ "tagline": "daily planes & trains",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  56,
+  189,
+  248
+ ],
+ "accent2": [
+  245,
+  158,
+  11
+ ],
+ "width": 1080,
+ "height": 1920,
+ "duration_range": [
+  20,
+  35
+ ],
+ "slug": "2026-12-12-coupler-queue-budapest-20m",
+ "title": "Passenger 20 MILLION Got a LEGO Airport \u2014 She Had No Idea",
+ "caption": "Budapest Airport passed 20 million annual passengers for the first time in early December 2026. Passenger 20 million landed Dec 9 on a Wizz Air flight from Alicante and received a limited-edition LEGO Terminal 1 set. The airport could reach 21 million by year-end.\nFollow / subscribe / like @CouplerAndCockpit for daily planes & trains \u2014 https://linktr.ee/sumthingdata\n#Shorts #Aviation #Airport #Budapest #Airplanes",
+ "pin_comment": "Would you want to be passenger 20 million \u2014 or just get home unnoticed? \u2708\ufe0f",
+ "segments": [
+  {
+   "narration": "One passenger landed in Budapest and accidentally became a twenty-million-person record.",
+   "callout": [
+    "20,000,000TH",
+    "PASSENGER"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/1080p.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "kicker": "SHE HAD NO IDEA"
+  },
+  {
+   "narration": "She arrived December ninth on a Wizz Air flight from Alicante.",
+   "callout": [
+    "DEC 9",
+    "FROM ALICANTE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-boarding-a-plane-5868/1080p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "Budapest had never passed twenty million passengers in one year before.",
+   "callout": [
+    "FIRST TIME",
+    "20 MILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/1080p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Summer topped two million in two separate months, then fall nearly matched it.",
+   "callout": [
+    "2M+ MONTHS",
+    "RECORD SUMMER"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-men-waiting-for-a-flight-1204/1080p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "The airport surprised her with a limited-edition LEGO Terminal One set.",
+   "callout": [
+    "LEGO AIRPORT",
+    "SURPRISE GIFT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-baggage-carousel-7891/1080p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Wizz Air added a voucher, and duty free added a gift package.",
+   "callout": [
+    "VOUCHER +",
+    "GIFTS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-in-israel-5641/1080p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "Now Budapest could hit twenty-one million. Would you want that landing?",
+   "callout": [
+    "21 MILLION?",
+    "YOUR TURN?"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/1080p.mp4",
+   "clip_start": 9,
+   "crop": "right"
+  }
+ ]
+}
