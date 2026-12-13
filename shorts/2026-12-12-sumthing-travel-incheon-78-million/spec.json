@@ -1,0 +1,98 @@
+{
+  "slug": "2026-12-12-sumthing-travel-incheon-78-million",
+  "channel": "SumThing Travel",
+  "handle": "@SumThingTravel",
+  "tagline": "daily travel hacks",
+  "bg": [
+    10,
+    61,
+    84
+  ],
+  "accent": [
+    45,
+    212,
+    191
+  ],
+  "accent2": [
+    249,
+    115,
+    22
+  ],
+  "title": "78 MILLION Passengers?! This Airport Just Broke Its Record",
+  "caption": "Incheon Airport is projected to reach 78 million international passengers in 2026! It had already handled 73.71 million through December 10, passing its full-year 2025 record of 73.55 million, and is expected to rank world No. 2 behind London Heathrow (up from third). Transfer passengers alone hit 8.04 million from January to November, already past the 2024 record of 7.25 million. Illustrative airport stock footage only \u2014 not Incheon Airport. Follow / subscribe / like @SumThingTravel for daily travel hacks \u2014 https://linktr.ee/sumthingdata #Shorts #Travel #Airports #Incheon #Flights",
+  "pin_comment": "78 million passengers through ONE airport \u2014 have you ever connected through Incheon, or is Heathrow your hub?",
+  "segments": [
+    {
+      "narration": "This airport is about to hit 78 million international passengers this year.",
+      "callout": [
+        "78 MILLION",
+        "INTERNATIONAL PASSENGERS"
+      ],
+      "clip": "coverr-planes-at-the-airport-1097.mp4",
+      "clip_start": 2,
+      "crop": "center",
+      "kicker": "SUMTHING TRAVEL"
+    },
+    {
+      "narration": "Incheon, South Korea, already reached 73.71 million by December 10.",
+      "callout": [
+        "INCHEON AIRPORT",
+        "73.71 MILLION"
+      ],
+      "clip": "coverr-airport-check-in-6995.mp4",
+      "clip_start": 2,
+      "crop": "right"
+    },
+    {
+      "narration": "That beat its full-year 2025 record: 73.55 million, with weeks still left.",
+      "callout": [
+        "RECORD BROKEN",
+        "73.55 MILLION IN 2025"
+      ],
+      "clip": "coverr-men-waiting-for-a-flight-1204.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "Year-end projection: 78 million, expected world number two behind London Heathrow.",
+      "callout": [
+        "EXPECTED WORLD",
+        "No. 2 AIRPORT"
+      ],
+      "clip": "coverr-planes-heading-to-the-runway-8804.mp4",
+      "clip_start": 2,
+      "crop": "left",
+      "kicker": "PATTERN INTERRUPT"
+    },
+    {
+      "narration": "It was third. Transfer passengers alone hit 8.04 million through November.",
+      "callout": [
+        "WAS No. 3",
+        "8.04M TRANSFERS"
+      ],
+      "clip": "coverr-man-using-phone-at-airport-2719.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "That already passed the 2024 transfer record of 7.25 million.",
+      "callout": [
+        "TRANSFER RECORD",
+        "7.25 MILLION BEATEN"
+      ],
+      "clip": "coverr-suitcases-at-the-airport-7979.mp4",
+      "clip_start": 2,
+      "crop": "right"
+    },
+    {
+      "narration": "So one airport, 78 million international passengers, in one year.",
+      "callout": [
+        "ONE AIRPORT",
+        "78 MILLION PEOPLE"
+      ],
+      "clip": "coverr-baggage-carousel-7891.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "2026-12-12-sumthing-sports-heisman-smith-1572",
+  "channel": "SumThing Sports",
+  "handle": "@SumThingSports",
+  "tagline": "daily athlete stories",
+  "bg": [
+    10,
+    26,
+    54
+  ],
+  "accent": [
+    249,
+    115,
+    22
+  ],
+  "accent2": [
+    255,
+    199,
+    0
+  ],
+  "title": "1,572 Yards and 20 TDs \u2014 Is Jeremiah Smith Winning the Heisman Tonight?",
+  "caption": "Ohio State receiver Jeremiah Smith enters tonight's Heisman Trophy ceremony (Sat Dec 12, 2026, 7 p.m. ET on ABC) leading the nation with 1,572 receiving yards, 20 touchdown catches and 94 receptions. He is one of four finalists, alongside Devon Dampier, Gio Lopez and Darian Mensah \u2014 no winner has been announced yet in this video. Illustrative stock footage only \u2014 not Jeremiah Smith or tonight's ceremony. Follow / subscribe / like @SumThingSports for daily athlete stories \u2014 https://linktr.ee/sumthingdata #Shorts #Sports #Heisman #CollegeFootball #OhioState",
+  "pin_comment": "Who wins the Heisman tonight \u2014 Jeremiah Smith, Devon Dampier, Gio Lopez, or Darian Mensah?",
+  "segments": [
+    {
+      "narration": "Jeremiah Smith leads the nation with 1,572 receiving yards.",
+      "callout": [
+        "1,572 YARDS",
+        "LEADS THE NATION"
+      ],
+      "clip": "touchdown-pass.webm",
+      "clip_start": 5,
+      "crop": "center",
+      "kicker": "HEISMAN TONIGHT"
+    },
+    {
+      "narration": "The Ohio State receiver also caught 20 touchdowns on 94 catches.",
+      "callout": [
+        "20 TOUCHDOWNS",
+        "94 CATCHES"
+      ],
+      "clip": "kickoff.webm",
+      "clip_start": 8,
+      "crop": "center"
+    },
+    {
+      "narration": "Tonight, December 12 at 7 p.m. Eastern, the Heisman is awarded on ABC.",
+      "callout": [
+        "HEISMAN TONIGHT",
+        "7 PM ET ON ABC"
+      ],
+      "clip": "coverr-new-york-city-landscape-7247.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "But wait, Smith is only one of four finalists.",
+      "callout": [
+        "BUT WAIT",
+        "4 FINALISTS"
+      ],
+      "clip": "coverr-broadway-street-sign-5902.mp4",
+      "clip_start": 2,
+      "crop": "left",
+      "kicker": "PATTERN INTERRUPT"
+    },
+    {
+      "narration": "The others: Devon Dampier, Gio Lopez, and Darian Mensah.",
+      "callout": [
+        "DAMPIER \u00b7 LOPEZ",
+        "AND MENSAH"
+      ],
+      "clip": "notre-dame-entering.webm",
+      "clip_start": 8,
+      "crop": "center"
+    },
+    {
+      "narration": "No winner yet, just one huge stat line entering tonight's ceremony.",
+      "callout": [
+        "NO WINNER YET",
+        "ONE HUGE STAT LINE"
+      ],
+      "clip": "stadium-panning.ogv",
+      "clip_start": 5,
+      "crop": "center"
+    },
+    {
+      "narration": "So can 1,572 yards and 20 touchdowns win Jeremiah Smith the Heisman?",
+      "callout": [
+        "1,572 YARDS",
+        "20 TOUCHDOWNS"
+      ],
+      "clip": "coverr-cheering-crowd-1136.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    }
+  ]
+}

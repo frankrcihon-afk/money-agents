@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-12-inksprocket-hexed-555",
+ "channel": "InkSprocket",
+ "handle": "@InkSprocket",
+ "tagline": "daily cartoons & stories",
+ "bg": [
+  30,
+  18,
+  48
+ ],
+ "accent": [
+  255,
+  199,
+  0
+ ],
+ "accent2": [
+  255,
+  107,
+  107
+ ],
+ "title": "Disney's Hexed Just Lost 555 Theaters",
+ "caption": "Disney's Hexed was removed from 555 theaters in week 3, falling from 3,755 to 3,200 after a 65.1% sophomore drop \u2014 reported as the largest recorded Disney animated collapse. It is still under $90M worldwide against a $200M budget, with break-even possibly around $500M. Source: ScreenRant, Dec 12, 2026. Footage is illustrative stock, not Disney footage. Follow / subscribe / like @InkSprocket for daily cartoons & stories \u2014 https://linktr.ee/sumthingdata #Shorts #Animation #Disney #BoxOffice #Hexed",
+ "pin_comment": "555 theaters gone in week 3 \u2014 did you see Hexed, or did you skip it?",
+ "segments": [
+  {
+   "narration": "Disney's Hexed just lost five hundred fifty-five theaters in week three.",
+   "callout": [
+    "HEXED LOST",
+    "555 THEATERS"
+   ],
+   "clip": "coverr-popcorn-flying-from-a-box-with-a-red-background-9217.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "INKSPROCKET"
+  },
+  {
+   "narration": "It fell from three thousand seven hundred fifty-five theaters to just three thousand two hundred.",
+   "callout": [
+    "3,755 THEATERS",
+    "NOW 3,200"
+   ],
+   "clip": "coverr-a-man-watches-an-animated-video-1415.mp4",
+   "clip_start": 2,
+   "crop": "left"
+  },
+  {
+   "narration": "Its second weekend dropped sixty-five point one percent, the largest recorded Disney animated collapse.",
+   "callout": [
+    "WEEKEND DROP",
+    "65.1%"
+   ],
+   "clip": "coverr-girl-drawing-with-a-marker-on-a-mother-s-day-poster-8719.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Worldwide, it is still under ninety million dollars against a two hundred million dollar budget.",
+   "callout": [
+    "UNDER $90M",
+    "BUDGET: $200M"
+   ],
+   "clip": "coverr-allianz-cinema-2174.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "But wait, break-even could be around five hundred million dollars.",
+   "callout": [
+    "BUT WAIT",
+    "BREAK-EVEN ~$500M"
+   ],
+   "clip": "coverr-a-striped-colored-black-box-slowly-falls-and-popcorn-falls-out-3024.mp4",
+   "clip_start": 1,
+   "crop": "right"
+  },
+  {
+   "narration": "That leaves hundreds of millions of dollars still separating it from profit.",
+   "callout": [
+    "HUNDREDS OF MILLIONS",
+    "STILL TO GO"
+   ],
+   "clip": "coverr-old-man-drawing-in-a-notebook-7324.mp4",
+   "clip_start": 2,
+   "crop": "right"
+  },
+  {
+   "narration": "So week three cut five hundred fifty-five theaters. That's how Hexed got hexed.",
+   "callout": [
+    "WEEK 3",
+    "555 GONE"
+   ],
+   "clip": "coverr-popcorn-flying-from-a-box-with-a-red-background-9217.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  }
+ ]
+}

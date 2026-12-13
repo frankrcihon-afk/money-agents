@@ -1,0 +1,21 @@
+{
+ "slug": "2026-12-12-sumthing-data-copilot-undo",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [11,42,74],
+ "accent": [46,204,113],
+ "accent2": [56,189,248],
+ "title": "Excel AI Edited Your Sheet? UNDO Only Its Changes",
+ "caption": "Microsoft's Dec 1, 2026 Excel update adds Copilot change history: ask what changed, when, and by whom, review human + AI edits, and undo specific Copilot changes without wiping your own work. Plus a skill recorder — show Copilot a task once, save it as a reusable skill. Rolling out through Insiders / GA waves per Microsoft, so check your build. Would you trust AI edits more with an undo button? Follow / subscribe / like @SumThingData for daily data tips — https://linktr.ee/sumthingdata #Shorts #Excel #Copilot #DataAnalysis #AITools",
+ "pin_comment": "Would you trust Excel Copilot more if you could undo ONLY its changes?",
+ "segments": [
+  {"narration":"Excel AI edited your sheet? Now undo only its changes, not yours.","callout":["UNDO ONLY","AI CHANGES"],"kicker":"EXCEL COPILOT UPDATE","clip":"coverr-close-up-of-a-man-typing-on-the-keyboard-4926.mp4","clip_start":2,"crop":"center"},
+  {"narration":"Microsoft's December first update adds Copilot change history to Excel.","callout":["CHANGE","HISTORY"],"clip":"coverr-a-female-s-hands-typing-on-laptop-7520.mp4","clip_start":2,"crop":"right"},
+  {"narration":"Ask what changed, when it changed, and who, or what, changed it.","callout":["WHAT? WHEN?","BY WHOM?"],"clip":"coverr-typing-on-a-laptop-keyboard-8013.mp4","clip_start":2,"crop":"center"},
+  {"narration":"Review human and AI edits together before you trust the totals.","callout":["HUMAN + AI","EDITS"],"clip":"coverr-a-young-woman-asking-questions-and-making-notes-in-a-meeting-1297.mp4","clip_start":2,"crop":"right"},
+  {"narration":"Wait, undo one specific Copilot change without wiping your own work.","callout":["UNDO ONE","CHANGE"],"clip":"coverr-typing-on-a-white-keyboard-8842.mp4","clip_start":2,"crop":"center"},
+  {"narration":"Show Copilot a task once, then save it as a reusable skill.","callout":["SHOW ONCE","SAVE SKILL"],"clip":"coverr-coworkers-make-notes-in-a-notebook-6261.mp4","clip_start":2,"crop":"right"},
+  {"narration":"It is rolling out through Insiders and general availability waves, so check before Excel AI edits your sheet again.","callout":["ROLLING OUT","CHECK YOURS"],"clip":"coverr-typing-and-reading-3680.mp4","clip_start":2,"crop":"center"}
+ ]
+}

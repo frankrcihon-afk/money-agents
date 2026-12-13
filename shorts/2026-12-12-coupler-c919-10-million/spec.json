@@ -1,0 +1,21 @@
+{
+ "slug": "2026-12-12-coupler-c919-10-million",
+ "channel": "Coupler & Cockpit",
+ "handle": "@CouplerAndCockpit",
+ "tagline": "daily planes & trains",
+ "bg": [11,42,74],
+ "accent": [56,189,248],
+ "accent2": [245,158,11],
+ "title": "China's C919 Just Passed 10 MILLION Passenger Trips",
+ "caption": "COMAC's C919 surpassed 10 million passenger trips on Dec 10, 2026, announced Dec 11 — already 70+ routes across 27 destinations, with 210 new commitments at Zhuhai on Dec 7. The 158–192 seat jet rivals the Airbus A320neo and Boeing 737 MAX, and first flew commercially on May 28, 2023. Would you fly on one? Follow / subscribe / like @CouplerAndCockpit for daily planes & trains — https://linktr.ee/sumthingdata #Shorts #Aviation #C919 #Airplanes #COMAC",
+ "pin_comment": "10 million trips already — would you fly on China's C919?",
+ "segments": [
+  {"narration":"China's C919 just passed ten million passenger trips. That is huge.","callout":["10 MILLION","TRIPS"],"kicker":"COMAC C919","clip":"coverr-boarding-a-plane-5868.mp4","clip_start":2,"crop":"center"},
+  {"narration":"It crossed the mark December tenth, announced December eleventh.","callout":["DEC 10","MILESTONE"],"clip":"coverr-airport-departure-board-3419.mp4","clip_start":2,"crop":"left"},
+  {"narration":"Already seventy plus routes across twenty seven destinations.","callout":["70+ ROUTES","27 PLACES"],"clip":"coverr-planes-at-the-airport-1097.mp4","clip_start":2,"crop":"center"},
+  {"narration":"At Zhuhai December seventh, two hundred ten new commitments landed.","callout":["210 NEW","COMMITMENTS"],"clip":"coverr-planes-heading-to-the-runway-8804.mp4","clip_start":2,"crop":"center"},
+  {"narration":"Wait, its one fifty eight to one ninety two seats target the A320neo and 737 MAX.","callout":["158–192 SEATS","A320 / 737 RIVAL"],"clip":"coverr-plane-landing-in-india-3496.mp4","clip_start":2,"crop":"center"},
+  {"narration":"First commercial flight? May twenty eighth, twenty twenty three.","callout":["FIRST FLIGHT","MAY 28, 2023"],"clip":"coverr-airplane-flying-through-clouds-415.mp4","clip_start":2,"crop":"left"},
+  {"narration":"From first flight to ten million trips, China's C919 is no longer just taking off.","callout":["10 MILLION","AND CLIMBING"],"clip":"coverr-view-from-airplane-window-3707.mp4","clip_start":2,"crop":"center"}
+ ]
+}

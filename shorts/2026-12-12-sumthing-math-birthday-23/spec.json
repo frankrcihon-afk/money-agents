@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-12-sumthing-math-birthday-23",
+ "channel": "SumThing Math",
+ "handle": "@SumThingMath",
+ "tagline": "daily math tricks",
+ "bg": [
+  76,
+  29,
+  149
+ ],
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "title": "23 People = 50% Chance of a Birthday MATCH",
+ "caption": "Put 23 people in a room and the chance two share a birthday is about 50.7% \u2014 more likely than not. The secret is pairs: 23 x 22 / 2 = 253 possible pairs. With 57 people, the chance reaches about 99%. Follow / subscribe / like @SumThingMath for daily math tricks \u2014 https://linktr.ee/sumthingdata #Shorts #Math #BirthdayParadox #Probability #MathTricks",
+ "pin_comment": "23 people, 253 pairs \u2014 have you ever found a birthday match in a small group?",
+ "segments": [
+  {
+   "narration": "Put just twenty-three people in one room, and two of them probably share a birthday.",
+   "callout": [
+    "23 PEOPLE",
+    "BIRTHDAY MATCH?"
+   ],
+   "clip": "coverr-happy-birthday-chalk-on-street-2665.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "BIRTHDAY PARADOX"
+  },
+  {
+   "narration": "The chance is not tiny at all. It is fifty point seven percent, more likely than not.",
+   "callout": [
+    "THE CHANCE",
+    "50.7%"
+   ],
+   "clip": "coverr-decorating-a-cake-9004.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "Why? You are not matching your birthday. You are matching any pair in the whole room.",
+   "callout": [
+    "ANY PAIR",
+    "CAN MATCH"
+   ],
+   "clip": "coverr-decorating-cupcakes-with-sprinkles-6323.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "Twenty-three people make twenty-three times twenty-two, divided by two, possible pairs.",
+   "callout": [
+    "23 x 22 / 2",
+    "PAIRS"
+   ],
+   "clip": "coverr-cake-piping-nozzles-4630.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "That equals two hundred fifty-three pairs, and every single pair is a chance to match.",
+   "callout": [
+    "253 PAIRS",
+    "253 CHANCES"
+   ],
+   "clip": "coverr-putting-sprinkles-on-a-cake-4710.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "Grow the room to fifty-seven people, and the chance jumps to about ninety-nine percent.",
+   "callout": [
+    "57 PEOPLE",
+    "~99% CHANCE"
+   ],
+   "clip": "coverr-decorating-a-valentine-s-day-cake-2807.mp4",
+   "clip_start": 2,
+   "crop": "right"
+  },
+  {
+   "narration": "So twenty-three people really are enough for a probable birthday match.",
+   "callout": [
+    "23 PEOPLE",
+    "PROBABLE MATCH"
+   ],
+   "clip": "coverr-happy-birthday-chalk-on-street-2665.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  }
+ ]
+}

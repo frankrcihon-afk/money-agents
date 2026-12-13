@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-12-sumthing-data-copilot-undo",
+  "title": "Excel AI Edited Your Sheet? UNDO Only Its Changes",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "duration": 32.904,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-12-sumthing-data-copilot-undo/2026-12-12-sumthing-data-copilot-undo.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "Microsoft's Dec 1, 2026 Excel update adds Copilot change history: ask what changed, when, and by whom, review human + AI edits, and undo specific Copilot changes without wiping your own work. Plus a skill recorder \u2014 show Copilot a task once, save it as a reusable skill. Rolling out through Insiders / GA waves per Microsoft, so check your build. Would you trust AI edits more with an undo button? Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata #Shorts #Excel #Copilot #DataAnalysis #AITools",
+  "pin_comment": "Would you trust Excel Copilot more if you could undo ONLY its changes?",
+  "format": "broll-v2",
+  "segment_durations": [
+    4.641,
+    4.293,
+    4.154,
+    4.224,
+    4.502,
+    4.258,
+    6.832
+  ],
+  "clips": [
+    {
+      "file": "coverr-close-up-of-a-man-typing-on-the-keyboard-4926.mp4",
+      "source": "coverr-close-up-of-a-man-typing-on-the-keyboard-4926.mp4"
+    },
+    {
+      "file": "coverr-a-female-s-hands-typing-on-laptop-7520.mp4",
+      "source": "coverr-a-female-s-hands-typing-on-laptop-7520.mp4"
+    },
+    {
+      "file": "coverr-typing-on-a-laptop-keyboard-8013.mp4",
+      "source": "coverr-typing-on-a-laptop-keyboard-8013.mp4"
+    },
+    {
+      "file": "coverr-a-young-woman-asking-questions-and-making-notes-in-a-meeting-1297.mp4",
+      "source": "coverr-a-young-woman-asking-questions-and-making-notes-in-a-meeting-1297.mp4"
+    },
+    {
+      "file": "coverr-typing-on-a-white-keyboard-8842.mp4",
+      "source": "coverr-typing-on-a-white-keyboard-8842.mp4"
+    },
+    {
+      "file": "coverr-coworkers-make-notes-in-a-notebook-6261.mp4",
+      "source": "coverr-coworkers-make-notes-in-a-notebook-6261.mp4"
+    },
+    {
+      "file": "coverr-typing-and-reading-3680.mp4",
+      "source": "coverr-typing-and-reading-3680.mp4"
+    }
+  ]
+}
