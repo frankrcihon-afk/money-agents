@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-13-sumthing-data-copilot-undo",
+  "title": "Excel AI Changed It \u2014 UNDO Just That One Edit",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "duration": 31.304,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-13-sumthing-data-copilot-undo/2026-12-13-sumthing-data-copilot-undo.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "Microsoft described Copilot in Excel change history moving to Insiders/GA: ask Copilot what changed, when, by whom, and how it affected the workbook; review human and AI edits; and undo specific changes without discarding work you want to keep. Microsoft didn't say which feature lands in which release group, so check your tenant. Would you trust AI edits if you could undo just one? Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata #Shorts #Excel #Copilot #DataAnalysis #AITools",
+  "pin_comment": "If you could undo just one AI edit and keep everything else, would you trust Copilot in your real workbook?",
+  "format": "broll-v2",
+  "segment_durations": [
+    4.537,
+    5.197,
+    4.815,
+    3.632,
+    4.05,
+    4.78,
+    4.293
+  ],
+  "clips": [
+    {
+      "file": "coverr-a-girl-sitting-at-her-desk-and-typing-on-her-laptop-8635.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-girl-sitting-at-her-desk-and-typing-on-her-laptop-8635/720p.mp4"
+    },
+    {
+      "file": "coverr-female-hands-typing-on-a-laptop-2782.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-female-hands-typing-on-a-laptop-2782/720p.mp4"
+    },
+    {
+      "file": "coverr-typing-on-computer-keyboard-550.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-typing-on-computer-keyboard-550/720p.mp4"
+    },
+    {
+      "file": "coverr-teamwork-in-the-office-7943.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-teamwork-in-the-office-7943/720p.mp4"
+    },
+    {
+      "file": "coverr-a-guy-erases-writing-from-the-whiteboard-7544.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-guy-erases-writing-from-the-whiteboard-7544/720p.mp4"
+    },
+    {
+      "file": "coverr-close-up-of-a-man-using-a-wireless-mouse-8923.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-close-up-of-a-man-using-a-wireless-mouse-8923/720p.mp4"
+    },
+    {
+      "file": "coverr-opening-a-laptop-6417.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-opening-a-laptop-6417/720p.mp4"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "2026-12-13-coupler-700k-seats",
+  "channel": "Coupler & Cockpit",
+  "handle": "@CouplerAndCockpit",
+  "tagline": "daily planes & trains",
+  "bg": [
+    11,
+    42,
+    74
+  ],
+  "accent": [
+    56,
+    189,
+    248
+  ],
+  "accent2": [
+    245,
+    158,
+    11
+  ],
+  "title": "700,000 Extra Train Seats Started TODAY",
+  "caption": "England's new rail timetable started Sunday, December 13, 2026: publicly owned operators added 2,000+ additional services a week and 700,000+ extra seats a week. Southeastern adds about 1,100 extra weekly services across London, Kent, and East Sussex, while Northern adds about 70 a week, mostly on Sundays. Footage is illustrative stock. Will your train actually feel emptier? Follow / subscribe / like @CouplerAndCockpit for daily planes & trains \u2014 https://linktr.ee/sumthingdata #Shorts #Trains #Railways #UKTrains #TrainNews",
+  "pin_comment": "700,000 extra seats a week started today \u2014 do you think your train will actually feel emptier?",
+  "segments": [
+    {
+      "narration": "Seven hundred thousand extra train seats started today, but which riders get them?",
+      "callout": [
+        "700,000 SEATS",
+        "STARTED TODAY"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-train-arriving-2362/720p.mp4",
+      "clip_start": 1,
+      "crop": "center",
+      "kicker": "DEC 13, 2026"
+    },
+    {
+      "narration": "England's new timetable launched Sunday, December thirteenth, across its publicly owned train operators.",
+      "callout": [
+        "NEW TIMETABLE",
+        "DEC 13"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-berlin-subway-station-8260/720p.mp4",
+      "clip_start": 1,
+      "crop": "center"
+    },
+    {
+      "narration": "The change adds more than two thousand additional services every single week.",
+      "callout": [
+        "2,000+ MORE",
+        "SERVICES / WEEK"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-subway-timelapse-7958/720p.mp4",
+      "clip_start": 1,
+      "crop": "center"
+    },
+    {
+      "narration": "Together, those services create over seven hundred thousand extra seats each week.",
+      "callout": [
+        "700,000+",
+        "EXTRA SEATS"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-crowded-subway-in-new-york-8207/720p.mp4",
+      "clip_start": 1,
+      "crop": "center"
+    },
+    {
+      "narration": "Southeastern adds about eleven hundred weekly services across London, Kent, and East Sussex.",
+      "callout": [
+        "SOUTHEASTERN",
+        "~1,100 / WEEK"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-train-station-platform-in-melbourne-2563/720p.mp4",
+      "clip_start": 1,
+      "crop": "center"
+    },
+    {
+      "narration": "Northern adds roughly seventy services weekly, with most running on Sundays.",
+      "callout": [
+        "NORTHERN",
+        "~70 / WEEK"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-texting-on-the-train-2415/720p.mp4",
+      "clip_start": 1,
+      "crop": "left"
+    },
+    {
+      "narration": "So seven hundred thousand extra seats started today, but will your train feel emptier?",
+      "callout": [
+        "700,000 SEATS",
+        "EMPTIER TRAIN?"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-a-moving-train-6272/720p.mp4",
+      "clip_start": 1,
+      "crop": "center"
+    }
+  ]
+}
