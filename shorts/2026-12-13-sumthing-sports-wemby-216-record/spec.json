@@ -1,0 +1,97 @@
+{
+  "slug": "2026-12-13-sumthing-sports-wemby-216-record",
+  "channel": "SumThing Sports",
+  "handle": "@SumThingSports",
+  "tagline": "daily athlete stories",
+  "bg": [
+    10,
+    26,
+    54
+  ],
+  "accent": [
+    249,
+    115,
+    22
+  ],
+  "accent2": [
+    255,
+    199,
+    0
+  ],
+  "title": "He Broke the Record — And STILL Lost the Cup",
+  "caption": "Wembanyama broke the NBA Cup scoring record — and still lost. He scored 30 points with 14 rebounds in Friday's final, reaching 216 points in one Cup run and passing Shai Gilgeous-Alexander's 214. But Boston beat San Antonio 94-84 for its first Cup, behind Paul George's 15 fourth-quarter points and Jayson Tatum's MVP night. Does a record in a loss still count? Follow / subscribe / like @SumThingSports for daily sports records — https://linktr.ee/sumthingdata #Shorts #Sports #NBA #NBACup #Wembanyama",
+  "pin_comment": "216 points, a tournament record, no trophy — does Wembanyama's record still impress you? 🏀",
+  "segments": [
+    {
+      "narration": "Wembanyama broke the NBA Cup scoring record, and still lost.",
+      "callout": [
+        "RECORD BROKEN",
+        "STILL LOST"
+      ],
+      "clip": "coverr-slow-mo-basketball-hoop-5187.mp4",
+      "clip_start": 1,
+      "crop": "center",
+      "kicker": "NBA CUP FINAL"
+    },
+    {
+      "narration": "He scored thirty points and grabbed fourteen rebounds in Friday's final.",
+      "callout": [
+        "30 POINTS",
+        "14 REBOUNDS"
+      ],
+      "clip": "coverr-basketball-hoop-9848.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "That made two hundred sixteen points in one Cup run, passing the old record of two fourteen.",
+      "callout": [
+        "216 POINTS",
+        "NEW RECORD"
+      ],
+      "clip": "coverr-basketball-court-in-auckland-new-zealand-7996.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "But Boston beat San Antonio ninety-four to eighty-four for its first Cup.",
+      "callout": [
+        "94-84",
+        "BOSTON WINS"
+      ],
+      "clip": "coverr-cheering-crowd-1136.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "Paul George scored fifteen of his twenty-two points in the fourth quarter.",
+      "callout": [
+        "15 POINTS",
+        "IN THE 4TH"
+      ],
+      "clip": "coverr-basketball-courts-in-mexico-city-8850.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "Jayson Tatum took MVP with fourteen points, eighteen rebounds, and seven assists.",
+      "callout": [
+        "TATUM MVP",
+        "18 REBOUNDS"
+      ],
+      "clip": "coverr-cheering-soccer-fans-5833.mp4",
+      "clip_start": 2,
+      "crop": "center"
+    },
+    {
+      "narration": "Record scorer, no trophy. That is how Wembanyama's two sixteen ended.",
+      "callout": [
+        "NO TROPHY",
+        "216 POINTS"
+      ],
+      "clip": "coverr-empty-basketball-court-3935.mp4",
+      "clip_start": 2,
+      "crop": "left"
+    }
+  ]
+}
