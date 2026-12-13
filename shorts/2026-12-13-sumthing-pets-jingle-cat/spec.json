@@ -1,0 +1,100 @@
+{
+ "accent": [
+  74,
+  222,
+  128
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "bg": [
+  14,
+  20,
+  32
+ ],
+ "caption": "An AI black kitten in a Christmas sweater singing Jingle Bells racked up 1.77 million views \u2014 yes, it's AI-made, real cats don't sing. \ud83c\udf84\ud83d\udc31\nFollow @SumThingPets for daily funny pet videos!\n#Shorts #Pets #FunnyPets #Cats #Christmas",
+ "channel": "SumThing Pets",
+ "handle": "@SumThingPets",
+ "height": 1280,
+ "pin_comment": "Cat version or dog version \u2014 which one wins? \ud83c\udf84\ud83d\udc31\ud83d\udc36 Tell us your pick!",
+ "segments": [
+  {
+   "callout": [
+    "1.77 MILLION",
+    "VIEWS?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-woman-and-cat-near-the-christmas-tree-9849/720p.mp4",
+   "clip_start": 1.5,
+   "crop": "right",
+   "kicker": "SUMTHING PETS",
+   "narration": "This singing cat got one point seven seven million views, and it is not real."
+  },
+  {
+   "callout": [
+    "A.I. KITTEN",
+    "SINGS JINGLE BELLS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-gorgeous-black-cat-sitting-on-a-carpet-3575/720p.mp4",
+   "clip_start": 1.5,
+   "crop": "left",
+   "narration": "December sixth: an A.I. black kitten in a Christmas sweater sang Jingle Bells."
+  },
+  {
+   "callout": [
+    "173,900",
+    "SHARES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-pink-chinese-cat-waving-3022/720p.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "narration": "It waved its paws and pulled one hundred seventy-three thousand nine hundred shares."
+  },
+  {
+   "callout": [
+    "GINGER CAT",
+    "1.7 MILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-red-cat-in-a-fabric-pet-house-6867/720p.mp4",
+   "clip_start": 1.5,
+   "crop": "center",
+   "kicker": "THEN IT SPREAD",
+   "narration": "A ginger-cat fireplace copy then hit one point seven million views."
+  },
+  {
+   "callout": [
+    "CHIHUAHUA",
+    "309,100 VIEWS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-woman-and-dog-by-the-christmas-tree-4648/720p.mp4",
+   "clip_start": 1.5,
+   "crop": "center",
+   "narration": "A chihuahua version grabbed three hundred nine thousand one hundred views."
+  },
+  {
+   "callout": [
+    "REAL CATS",
+    "DON'T SING"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-black-kitten-cleaning-its-paws-6810/720p.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "narration": "Real cats do not sing. This concert is A.I.-made."
+  },
+  {
+   "callout": [
+    "CAT OR DOG?",
+    "1.77 MILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-woman-and-cat-near-the-christmas-tree-9849/720p.mp4",
+   "clip_start": 7,
+   "crop": "right",
+   "narration": "Cat or dog, which wins? This cat got one point seven seven million views."
+  }
+ ],
+ "slug": "2026-12-13-sumthing-pets-jingle-cat",
+ "tagline": "daily funny pet videos",
+ "title": "This Singing Cat Got 1.77 MILLION Views",
+ "width": 720
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-13-sumthing-math-264-papers",
+  "title": "264 Math Papers Dropped in ONE Day?!",
+  "channel": "SumThing Math",
+  "handle": "@SumThingMath",
+  "duration": 34.817,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-13-sumthing-math-264-papers/2026-12-13-sumthing-math-264-papers.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "A Dec 13 sweep listed 264 new Hexagon works from Dec 12 12:15 to Dec 13 11:30 UTC \u2014 the largest batch so far, most produced with GPT-6.3 Astra in two days after release. Four became their own entries, including an integer programming claim. Also: 12 OpenAI math preprints Dec 11-12 claiming results like abc and Riemann. Caveat: none of these notable claims are refereed \u2014 they are awaiting review, not proven. Source: Post-Cutoff, Dec 13, 2026. Footage is illustrative stock. Follow / subscribe / like @SumThingMath for daily math tricks \u2014 https://linktr.ee/sumthingdata #Shorts #Math #AI #MathTok #Science",
+  "pin_comment": "264 papers in about a day \u2014 can AI solve math faster than humans can check it?",
+  "format": "broll-v2",
+  "segment_durations": [
+    4.989,
+    5.267,
+    4.606,
+    4.015,
+    5.302,
+    5.302,
+    5.337
+  ],
+  "clips": [
+    {
+      "file": "coverr-a-man-flipping-pages-in-a-notebook-5890.mp4",
+      "source": "coverr-a-man-flipping-pages-in-a-notebook-5890.mp4"
+    },
+    {
+      "file": "coverr-looking-at-paperwork-2175.mp4",
+      "source": "coverr-looking-at-paperwork-2175.mp4"
+    },
+    {
+      "file": "coverr-fingers-typing-on-a-laptop-775.mp4",
+      "source": "coverr-fingers-typing-on-a-laptop-775.mp4"
+    },
+    {
+      "file": "coverr-a-guy-is-typing-something-on-the-whiteboard-426.mp4",
+      "source": "coverr-a-guy-is-typing-something-on-the-whiteboard-426.mp4"
+    },
+    {
+      "file": "coverr-a-guy-erases-writing-from-the-whiteboard-7544.mp4",
+      "source": "coverr-a-guy-erases-writing-from-the-whiteboard-7544.mp4"
+    },
+    {
+      "file": "coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553.mp4",
+      "source": "coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553.mp4"
+    },
+    {
+      "file": "coverr-a-man-flipping-pages-in-a-notebook-5890.mp4",
+      "source": "coverr-a-man-flipping-pages-in-a-notebook-5890.mp4"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-13-sumthing-data-excel-11-functions",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "tagline": "daily data tips",
+  "bg": [11, 42, 74],
+  "accent": [46, 204, 113],
+  "accent2": [56, 189, 248],
+  "title": "Excel Just Got 11 NEW Functions — No Lookup Needed",
+  "caption": "Microsoft announced entity and dot functions — eleven new functions total — rolling out to Microsoft 365 Insiders, announced Dec 1 at the Excel World Championship. An entity turns one item, like coffee, into a single value carrying its supplier, region, altitude, and certification, so formulas don't need another lookup. Dot functions show what you can do with that value. Caveat: Beta Channel Insiders on Windows/Mac/web, staged, and not every license — don't build production workbooks colleagues on other channels can't open. Would you ditch lookups? Footage is illustrative stock. Follow / subscribe / like @SumThingData for daily data tips — https://linktr.ee/sumthingdata #Shorts #Excel #DataAnalysis #Microsoft365 #Spreadsheets",
+  "pin_comment": "Would you ditch lookups if one Excel value carried its supplier, region, altitude, and certification with it?",
+  "segments": [
+    {"narration": "Excel just got eleven new functions, and you may not need another lookup.", "callout": ["11 NEW", "FUNCTIONS"], "kicker": "EXCEL", "clip": "https://cdn.coverr.co/videos/coverr-typing-on-a-laptop-keyboard-8013/720p.mp4", "clip_start": 1, "crop": "center"},
+    {"narration": "Microsoft announced entity and dot functions December first at the Excel World Championship.", "callout": ["ENTITY +", "DOT FUNCTIONS"], "clip": "https://cdn.coverr.co/videos/coverr-a-young-man-presenting-results-in-a-meeting-9762/720p.mp4", "clip_start": 1, "crop": "center"},
+    {"narration": "They're rolling out now to Microsoft 365 Insiders in the Beta Channel.", "callout": ["MICROSOFT 365", "INSIDERS"], "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4", "clip_start": 1, "crop": "center"},
+    {"narration": "An entity turns one item, like coffee, into a single value carrying its details.", "callout": ["COFFEE =", "ONE VALUE"], "clip": "https://cdn.coverr.co/videos/coverr-hand-holding-coffee-beans-3024/720p.mp4", "clip_start": 1, "crop": "center"},
+    {"narration": "Supplier, region, altitude, and certification travel inside it, so formulas skip another lookup.", "callout": ["NO LOOKUP", "NEEDED"], "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-a-coffee-beans-being-put-in-the-paper-bag-9823/720p.mp4", "clip_start": 1, "crop": "center"},
+    {"narration": "Dot functions then show what you can do with that value, right in the formula.", "callout": ["DOT = WHAT", "YOU CAN DO"], "clip": "https://cdn.coverr.co/videos/coverr-fingers-typing-on-a-laptop-775/720p.mp4", "clip_start": 1, "crop": "center"},
+    {"narration": "But it's staged, and not every license, so would you ditch lookups?", "callout": ["BETA ONLY", "DITCH LOOKUPS?"], "clip": "https://cdn.coverr.co/videos/coverr-opening-up-a-laptop-5055/720p.mp4", "clip_start": 1, "crop": "center"}
+  ]
+}

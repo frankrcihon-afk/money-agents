@@ -1,0 +1,107 @@
+{
+  "slug": "2026-12-13-coupler-india-7000km",
+  "channel": "Coupler & Cockpit",
+  "handle": "@CouplerAndCockpit",
+  "tagline": "daily planes & trains",
+  "bg": [
+    11,
+    42,
+    74
+  ],
+  "accent": [
+    56,
+    189,
+    248
+  ],
+  "accent2": [
+    245,
+    158,
+    11
+  ],
+  "title": "7,000 KM of Bullet Trains + 2,000 Planes?!",
+  "caption": "On Dec 12 in Ottawa, Canada's Prime Minister Carney cited India's plans: 7,000 km of high-speed rail, 100 new airports, and 2,000 aircraft, telling Canada it must catch up. Reality check: India's only high-speed corridor under construction is Mumbai–Ahmedabad, about 500 km, and the wider network is still at study stage — 7,000 is ambition, not built track. Canada's Alto Toronto–Quebec City line has no timeline or budget yet. Real plan or headline number? Footage is illustrative stock. Follow / subscribe / like @CouplerAndCockpit for daily planes & trains #Shorts #Trains #Aviation #HighSpeedRail #Railways",
+  "pin_comment": "7,000 km of bullet trains and 2,000 planes — real plan, or just a headline number?",
+  "segments": [
+    {
+      "narration": "Seven thousand kilometers of bullet trains, two thousand planes?!",
+      "callout": [
+        "7,000 KM",
+        "2,000 PLANES?!"
+      ],
+      "kicker": "INDIA'S PLAN?",
+      "clip": "https://cdn.coverr.co/videos/coverr-train-leaving-a-tunnel-4251/720p.mp4",
+      "clip_start": 3,
+      "crop": "center"
+    },
+    {
+      "narration": "December twelfth in Ottawa, Prime Minister Carney cited India's plans.",
+      "callout": [
+        "OTTAWA",
+        "DEC 12"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-grand-central-terminal-6763/720p.mp4",
+      "clip_start": 1,
+      "crop": "center"
+    },
+    {
+      "narration": "High-speed rail, one hundred airports, two thousand aircraft.",
+      "callout": [
+        "7,000 KM RAIL",
+        "100 AIRPORTS"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-plane-landing-in-india-3496/720p.mp4",
+      "clip_start": 5.5,
+      "crop": "center"
+    },
+    {
+      "narration": "Canada must catch up, he said. Reality check:",
+      "callout": [
+        "CANADA MUST",
+        "CATCH UP?"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-train-tracks-3223/720p.mp4",
+      "clip_start": 1,
+      "crop": "center"
+    },
+    {
+      "narration": "India's only corridor being built, Mumbai to Ahmedabad: about five hundred kilometers.",
+      "callout": [
+        "ONLY ~500 KM",
+        "BEING BUILT"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-train-in-the-woods-2841/720p.mp4",
+      "clip_start": 1,
+      "crop": "center"
+    },
+    {
+      "narration": "The wider network is study-stage: ambition, not built track.",
+      "callout": [
+        "AMBITION,",
+        "NOT TRACK"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-railway-in-the-park-3475/720p.mp4",
+      "clip_start": 3,
+      "crop": "center"
+    },
+    {
+      "narration": "Canada's Alto, Toronto to Quebec City, has no timeline or budget.",
+      "callout": [
+        "ALTO: NO TIMELINE",
+        "NO BUDGET"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-sunset-from-a-train-3777/720p.mp4",
+      "clip_start": 1,
+      "crop": "center"
+    },
+    {
+      "narration": "So, seven thousand kilometers: real plan or headline?",
+      "callout": [
+        "7,000 KM",
+        "REAL OR HEADLINE?"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-a-moving-train-6272/720p.mp4",
+      "clip_start": 1,
+      "crop": "center"
+    }
+  ]
+}
