@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-13-coupler-95-moon-trips",
+ "channel": "Coupler & Cockpit",
+ "handle": "@CouplerAndCockpit",
+ "tagline": "daily planes & trains",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  56,
+  189,
+  248
+ ],
+ "accent2": [
+  245,
+  158,
+  11
+ ],
+ "title": "Airlines Flew 95 Trips to the MOON \u2014 Extra",
+ "caption": "Airlines flew 73.3 million extra kilometers between March and October 2026 to avoid airspace closed by the Middle East war \u2014 about 95 round trips to the Moon, according to IATA. Every detour burns more fuel and time on routes that used to be direct. Which flight detour surprised you most? Follow / subscribe / like @CouplerAndCockpit for daily planes & trains \u2014 https://linktr.ee/sumthingdata #Shorts #Aviation #Airplanes #Flights #IATA",
+ "pin_comment": "73.3 million extra kilometers \u2014 did you know war detours added up to 95 Moon trips?",
+ "segments": [
+  {
+   "narration": "Airlines flew ninety-five round trips to the Moon, without leaving Earth.",
+   "callout": [
+    "95 MOON",
+    "TRIPS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-heading-to-the-runway-8804/720p.mp4",
+   "clip_start": 1,
+   "crop": "left",
+   "kicker": "IATA, 2026"
+  },
+  {
+   "narration": "Between March and October, they added seventy-three point three million extra kilometers.",
+   "callout": [
+    "73.3 MILLION",
+    "EXTRA KM"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "The detours avoided airspace closed by the Middle East war, says IATA.",
+   "callout": [
+    "CLOSED",
+    "AIRSPACE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-opening-airplane-window-8351/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "But here's the catch: every extra kilometer burns more fuel and time.",
+   "callout": [
+    "MORE FUEL",
+    "MORE TIME"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Routes that used to fly direct now bend around whole regions.",
+   "callout": [
+    "DIRECT ROUTES",
+    "BENT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-nature-through-airplane-window-1639/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Passengers feel it as longer flights, even when the destination never moved.",
+   "callout": [
+    "LONGER",
+    "FLIGHTS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-people-boarding-an-airplane-8506/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Ninety-five Moon trips of detours, and every one started on a runway.",
+   "callout": [
+    "95 MOON",
+    "TRIPS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  }
+ ]
+}

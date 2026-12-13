@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-13-sumthing-travel-dubai-7-million",
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "bg": [
+  10,
+  61,
+  84
+ ],
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "title": "7 MILLION Guests at ONE Airport in December",
+ "caption": "Dubai International expects 7 million guests in December 2026, with Saturday December 19 the busiest day at about 262,000 guests. Dublin peaks near 106,000 on December 20 and Manchester near 103,000 on December 21 \u2014 arrive early that week. Which airport crowd would you brave? Follow / subscribe / like @SumThingTravel for daily travel hacks \u2014 https://linktr.ee/sumthingdata #Shorts #Travel #Airports #Flights #Dubai",
+ "pin_comment": "262,000 guests in ONE day at Dubai \u2014 would you fly that week or wait it out?",
+ "segments": [
+  {
+   "narration": "One airport expects seven million guests in a single month.",
+   "callout": [
+    "7 MILLION",
+    "GUESTS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-heading-to-the-runway-8804/720p.mp4",
+   "clip_start": 2,
+   "crop": "left",
+   "kicker": "DECEMBER 2026"
+  },
+  {
+   "narration": "Dubai International says December will bring seven million people through its terminals.",
+   "callout": [
+    "DUBAI",
+    "7 MILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-people-boarding-an-airplane-8506/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Saturday, December nineteenth, is the peak: about two hundred sixty-two thousand guests.",
+   "callout": [
+    "DEC 19",
+    "262,000"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "But here's the catch: Dublin and Manchester peak the next two days.",
+   "callout": [
+    "PEAK WEEK",
+    "DEC 19-21"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-walking-with-suitcase-4717/720p.mp4",
+   "clip_start": 1,
+   "crop": "right"
+  },
+  {
+   "narration": "Dublin expects about one hundred six thousand passengers on December twentieth.",
+   "callout": [
+    "DUBLIN",
+    "106,000"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-boarding-a-plane-5868/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Manchester follows near one hundred three thousand on December twenty-first.",
+   "callout": [
+    "MANCHESTER",
+    "103,000"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Seven million guests, one airport, and the busiest day is still coming.",
+   "callout": [
+    "7 MILLION",
+    "ONE AIRPORT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-opening-airplane-window-8351/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  }
+ ]
+}
