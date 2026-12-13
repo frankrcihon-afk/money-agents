@@ -154,3 +154,10 @@ Frank's rule: "use hashtags to boost views."
   - Adapt the last 1–2 tags to the specific video's topic — e.g. #Wimbledon on the tennis video, #ExcelTips on a formula video.
 - Rules: hashtags must match the video's actual topic (no unrelated trending tags — YouTube ignores/penalizes mismatched tags), no more than 5, never in the title itself, keep the existing description format and CTA line intact.
 - Production jobs read this playbook, so caption.txt/description generation must include the hashtag line from now on.
+
+## Coupler & Cockpit merch link + subscribe line (Frank, Dec 12, 2026 — starts after Sunday)
+Frank: merch link + subscribe line goes in every NEW Coupler & Cockpit video AFTER Sunday — i.e., uploads from **Monday, Dec 14, 2026 onward** (before that date, omit). Store: https://app.amazecommerce.com/shop/couplerandcockpit
+- Every Coupler & Cockpit upload (Shorts and long-forms) from Mon Dec 14, 2026 includes these two lines in its description, before the hashtags:
+  - `🚂✈️ Coupler & Cockpit merch (logo tees, CLEAR TO CROSS, PLANE vs TRAIN): https://app.amazecommerce.com/shop/couplerandcockpit`
+  - `Subscribe @CouplerAndCockpit for daily plane & train stories!`
+- The pinned question comment may include the store link when natural.
