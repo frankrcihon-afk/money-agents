@@ -4,7 +4,16 @@ Frank: "more trend videos put later for coupler only" + "great with max retentio
 All four are VIRAL-TREND, B-roll format, 1080×1920, max-retention structure
 (frame-1 open loop, pattern interrupt every segment ~3–5s, escalating reveals,
 payoff in final seconds, seamless loop ending, target 80%+ average % viewed).
-None uploaded yet — parent/cycle posts in this order. Each folder has
+UPDATE Dec 12, 2026 late evening: queue #1 CR450 896 km/h was already posted
+by the Dec 12 10:20 PM ET every-3-hours cycle (see item 1 below), so the
+Sunday Dec 13 one-off peak-slot jobs were shifted up one slot to avoid a
+duplicate / wasted slot: Sun Dec 13 11:20 AM ET → #2 Polar Express
+(job coupler-queue-1-cr450-dec13, retitled), 2:20 PM ET → #3 Airbus 161
+(job coupler-queue-2-polar-express-dec13, retitled), 7:20 PM ET → #4
+Budapest 20M (job coupler-queue-3-airbus-161-dec13, retitled, flood check
+kept); the 10:20 PM job (coupler-queue-4-budapest-20m-dec13) was REMOVED —
+queue exhausted, regular cycle covers that slot. Job ids keep their original
+names; titles/bodies carry the shifted video. Each folder has
 upload.md (title, description, pinned question comment, retention notes,
 merch-line note for Dec 14+ posting) + SOURCES.md + spec.json.
 
@@ -37,6 +46,10 @@ merch-line note for Dec 14+ posting) + SOURCES.md + spec.json.
    - Hook: unaware record passenger + limited-edition LEGO Terminal 1 gift; 21M possible by year-end.
    - Source: https://www.bud.hu/en/mediacenter/airport-news/one-place-twenty-million-stories-the-airports-20-millionth-passenger-has-arrived.html
    - Why fourth: human moment + big number; least time-sensitive of the four.
+
+Scheduled (shifted): #2 Polar Express Sun Dec 13 11:20 AM ET · #3 Airbus 161
+Sun Dec 13 2:20 PM ET · #4 Budapest 20M Sun Dec 13 7:20 PM ET (flood check
+vs regular cycle). No 10:20 PM queue job.
 
 Posting notes: verify active channel = Coupler & Cockpit before upload/comment;
 PUBLIC, Not made for kids; PIN the question comment (channel phone-verified);
