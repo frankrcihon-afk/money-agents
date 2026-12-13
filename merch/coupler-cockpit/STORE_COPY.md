@@ -62,6 +62,76 @@ only the store URL needs filling in once the slug is claimed.
 - **URL slug:** `logo-sticker`
 - **Description:** Coupler & Cockpit logo badge sticker with @CouplerAndCockpit. Laptop, water bottle, train window — your call.
 
+### 10. New Logo Tee (added Dec 12, 2026 evening — OG logo products stay)
+- **Title:** Coupler & Cockpit New Logo Tee
+- **URL slug:** `new-logo-tee`
+- **Profit:** $8
+- **Design files:** `newlogo-front.png` + `newlogo-back.png`
+- **Description:** The NEW Coupler & Cockpit channel logo — coupler meets cockpit. Planes, trains, big numbers, with @CouplerAndCockpit on the back.
+
+### 11. New Logo Hoodie
+- **Title:** Coupler & Cockpit New Logo Hoodie
+- **URL slug:** `new-logo-hoodie`
+- **Profit:** $10
+- **Design files:** `newlogo-front.png` + `newlogo-back.png`
+- **Description:** The NEW Coupler & Cockpit channel logo hoodie — coupler meets cockpit. @CouplerAndCockpit on the back.
+
+### 12. New Logo Sticker
+- **Title:** Coupler & Cockpit New Logo Sticker
+- **URL slug:** `new-logo-sticker`
+- **Profit:** $3
+- **Design files:** `newlogo-sticker.png`
+- **Description:** Coupler & Cockpit NEW logo badge sticker with @CouplerAndCockpit. Laptop, water bottle, train window — your call.
+
+### 13. Banner Tee (added Dec 12, 2026 evening)
+- **Title:** Coupler & Cockpit Banner Tee
+- **URL slug:** `banner-tee`
+- **Profit:** $8
+- **Design files:** `banner-front.png` + `banner-back.png`
+- **Description:** The Coupler & Cockpit channel banner design — plane and train in orange line art. @CouplerAndCockpit on the back.
+
+### 14. Banner Hoodie
+- **Title:** Coupler & Cockpit Banner Hoodie
+- **URL slug:** `banner-hoodie`
+- **Profit:** $10
+- **Design files:** `banner-front.png` + `banner-back.png`
+- **Description:** The Coupler & Cockpit channel banner design hoodie — plane and train in orange line art. @CouplerAndCockpit on the back.
+
+### 15. New Logo Mug (white glossy)
+- **Title:** Coupler & Cockpit New Logo Mug
+- **URL slug:** `new-logo-mug`
+- **Profit:** $5
+- **Design files:** `newlogo-mug-wrap.png`
+- **Description:** NEW Coupler & Cockpit logo mug with @CouplerAndCockpit. Coffee, cleared for departure.
+
+### 16. Banner Mug (white glossy)
+- **Title:** Coupler & Cockpit Banner Mug
+- **URL slug:** `banner-mug`
+- **Profit:** $5
+- **Design files:** `banner-mug-wrap.png`
+- **Description:** The Coupler & Cockpit channel banner design on a mug — plane, train, @CouplerAndCockpit. Coffee, cleared for departure.
+
+### 17. New Logo Hat (⚠️ hat availability on Amaze UNCONFIRMED — confirm in catalog before listing)
+- **Title:** Coupler & Cockpit New Logo Hat
+- **URL slug:** `new-logo-hat`
+- **Profit:** $8
+- **Design files:** `newlogo-hat.png`
+- **Description:** The NEW Coupler & Cockpit channel logo on a hat — coupler meets cockpit, for plane and train fans.
+
+### 18. Banner Hat (⚠️ hat availability on Amaze UNCONFIRMED)
+- **Title:** Coupler & Cockpit Banner Hat
+- **URL slug:** `banner-hat`
+- **Profit:** $8
+- **Design files:** `banner-hat.png`
+- **Description:** The Coupler & Cockpit channel banner design on a hat — plane and train in orange line art.
+
+### 19. Logo Hat — OG logo (⚠️ hat availability on Amaze UNCONFIRMED)
+- **Title:** Coupler & Cockpit Logo Hat
+- **URL slug:** `logo-hat`
+- **Profit:** $8
+- **Design files:** `oglogo-hat.png`
+- **Description:** The OG Coupler & Cockpit logo on a hat. Planes, trains, big numbers.
+
 ## Launch post (YouTube community tab)
 
 > 🚂✈️ The Coupler & Cockpit merch store is OPEN!

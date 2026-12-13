@@ -134,6 +134,29 @@ white handle) + PLANES • TRAINS • BIG NUMBERS.
 - Rebuild anytime: `python3 build_designs.py` (regenerates all files +
   previews).
 
+**Dec 12, 2026 evening — new channel logo + banner design added; OG logo
+products stay.** Frank: "new logo from the channel but also keep the og
+logo," then "finally make one with the banner design," then "do hoodies
+and mugs and hats too if it allows." New source art:
+`~/workspace/imagine_media/coupler-cockpit-logo-new.jpg` (900×900 avatar
+pull; orange coupler merging into blue airplane nose + C&C on navy) and
+`~/workspace/imagine_media/coupler-cockpit-banner.jpg` (2048×339 crop;
+orange line-art plane + train + COUPLER & COCKPIT on navy). Navy extracted
+to transparency (`designs/coupler-cockpit-logo-new-transparent.png`,
+`designs/coupler-cockpit-banner-transparent.png`); interior navy details
+(cockpit outlines, coupler/plane gap) are transparent negative space —
+dark garments (navy/black/charcoal) only, same as the OG line. Added
+designs, all transparent PNG < 1 MB, preview-checked:
+`newlogo-front.png` / `newlogo-back.png` (4500×5400), `newlogo-sticker.png`
+(3000×3000), `banner-front.png` / `banner-back.png` (4500×5400),
+`newlogo-mug-wrap.png` / `banner-mug-wrap.png` (4500×2025, white glossy),
+`newlogo-hat.png` / `banner-hat.png` / `oglogo-hat.png` (3000×2000 hat
+fronts). Products 10–19 in STORE_COPY.md (new-logo tee/hoodie/sticker,
+banner tee/hoodie, new-logo + banner mugs, three hats). ⚠️ **Hat
+availability on Amaze Commerce is UNCONFIRMED** — confirm in the catalog
+before listing hats. Rebuild: `python3 build_newlogo_designs.py`,
+`python3 build_banner_design.py`, `python3 build_mugs_hats.py`.
+
 ## Launch checklist (one browser session with Frank)
 
 **Frank-only steps (Muse must not enter these):**
