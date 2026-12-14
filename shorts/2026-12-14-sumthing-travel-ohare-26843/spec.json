@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-14-sumthing-travel-ohare-26843",
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "bg": [
+  10,
+  61,
+  84
+ ],
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "title": "26,843 Flights at ONE Airport in 10 DAYS",
+ "caption": "Chicago O'Hare was the busiest airport with 26,843 departures and arrivals in 10 days (Dec 3\u201312, 2026) \u2014 about 2,684 movements a day. That includes 13,390 departures, with an average departure delay of 17.7 minutes and just 0.3% cancelled. Atlanta was second with 21,813 (Airportia, data calculated Dec 13, 2026: https://www.airportia.com/statistics/busiest-airports/). Footage is illustrative stock. Could your home airport handle 2,684 flights a day? Follow / subscribe / like @SumThingTravel for daily travel hacks \u2014 https://linktr.ee/sumthingdata #Shorts #Travel #Flights #Airports #Chicago",
+ "pin_comment": "26,843 flights in 10 days at O'Hare \u2014 could your home airport handle about 2,684 movements a day?",
+ "segments": [
+  {
+   "narration": "Twenty-six thousand eight hundred forty-three flights at one airport in ten days \u2014 wait for the daily number.",
+   "callout": [
+    "26,843 FLIGHTS",
+    "10 DAYS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "DEC 3\u201312, 2026"
+  },
+  {
+   "narration": "Chicago O'Hare ranked number one, ahead of every other airport.",
+   "callout": [
+    "O'HARE",
+    "NUMBER ONE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 1,
+   "crop": "left"
+  },
+  {
+   "narration": "That count combines thirteen thousand three hundred ninety departures with arrivals.",
+   "callout": [
+    "13,390",
+    "DEPARTURES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-heading-to-the-runway-8804/720p.mp4",
+   "clip_start": 1,
+   "crop": "left"
+  },
+  {
+   "narration": "Atlanta finished second with twenty-one thousand eight hundred thirteen \u2014 five thousand thirty fewer.",
+   "callout": [
+    "ATLANTA: 21,813",
+    "5,030 FEWER"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-delta-air-lines-7276/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "O'Hare departures still averaged seventeen point seven minutes of delay.",
+   "callout": [
+    "17.7 MINUTES",
+    "AVG DELAY"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-waiting-at-the-airport-2036/720p.mp4",
+   "clip_start": 1,
+   "crop": "right"
+  },
+  {
+   "narration": "Yet only zero point three percent of flights were cancelled there.",
+   "callout": [
+    "ONLY 0.3%",
+    "CANCELLED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-people-boarding-an-airplane-8506/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "That's about two thousand six hundred eighty-four movements every single day \u2014 twenty-six thousand in ten days.",
+   "callout": [
+    "2,684 / DAY",
+    "26,843 IN 10 DAYS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  }
+ ]
+}
