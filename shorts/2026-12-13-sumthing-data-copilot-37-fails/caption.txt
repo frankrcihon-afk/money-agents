@@ -1,0 +1,3 @@
+Microsoft Copilot failed 37 Excel tasks and ChatGPT failed 30 in AutosheetBench 2.0.0 (run December 11, 2026; reported by autosheet.com December 12-13, 2026): 12 AI agents tested on 191 real spreadsheet tasks. In Excel, Claude failed 22 and Autosheet failed 3 — note Autosheet makes one of the tested agents. Gemini failed 49 in Google Sheets. Excel formula tasks are nearly solved: Claude, Copilot and Autosheet passed all 42 formula tasks, ChatGPT missed one. Footage is illustrative stock.
+Follow / subscribe / like @SumThingData for daily data tips — https://linktr.ee/sumthingdata
+#Shorts #Excel #AI #ChatGPT #DataAnalysis

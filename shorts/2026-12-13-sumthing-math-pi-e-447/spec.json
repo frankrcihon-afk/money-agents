@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-13-sumthing-math-pi-e-447",
+ "channel": "SumThing Math",
+ "handle": "@SumThingMath",
+ "tagline": "daily math tricks",
+ "bg": [
+  76,
+  29,
+  149
+ ],
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "title": "π and e: A 21-Page Claim Needs 447 Pages?!",
+ "caption": "A claimed, unreviewed result: an OpenAI internal-model preprint claims π and e are algebraically independent in 21 pages, relying on three other papers totaling 447 pages (125 + 218 + 104). The formal proof reportedly passed independent checks and is tied to Schanuel's conjecture, which has stood for decades. It was part of 12 manuscripts posted Dec 12, 2026. This is NOT validated by the math community yet — claimed is not proven. Sources: AIPick / QbitAI, Dec 13, 2026. Footage is illustrative stock. Follow / subscribe / like @SumThingMath for daily math tricks — https://linktr.ee/sumthingdata #Shorts #Math #Pi #OpenAI #MathTok",
+ "pin_comment": "21 pages leaning on 447 more, checks reportedly passed but unreviewed — do you believe π and e are finally proven independent?",
+ "segments": [
+  {
+   "narration": "Pi and e might be proven independent. But this twenty-one page claim hides a twist.",
+   "callout": [
+    "π AND e",
+    "21-PAGE CLAIM"
+   ],
+   "clip": "coverr-someone-types-on-the-whiteboard-5162.mp4",
+   "clip_start": 2,
+   "crop": "right",
+   "kicker": "SUMTHING MATH"
+  },
+  {
+   "narration": "An OpenAI model preprint claims these famous constants share no algebraic relationship.",
+   "callout": [
+    "OPENAI CLAIM",
+    "NO RELATIONSHIP"
+   ],
+   "clip": "coverr-calculating-finances-close-up.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "It relies on three papers: one twenty-five, two eighteen, and one oh four pages.",
+   "callout": [
+    "3 PAPERS",
+    "125+218+104"
+   ],
+   "clip": "coverr-a-female-student-completing-a-marketing-assignment-985.mp4",
+   "clip_start": 2,
+   "crop": "right"
+  },
+  {
+   "narration": "That's four forty-seven pages behind one twenty-one page claim.",
+   "callout": [
+    "447 PAGES",
+    "BEHIND 21"
+   ],
+   "clip": "coverr-coding-sequences-9906.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Its formal proof reportedly passed independent checks, tied to Schanuel's conjecture, open for decades.",
+   "callout": [
+    "CHECKS PASSED",
+    "SCHANUEL"
+   ],
+   "clip": "coverr-a-guy-erases-writing-from-the-whiteboard-7544.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "But mathematicians haven't validated it yet. Claimed isn't proven.",
+   "callout": [
+    "BUT WAIT",
+    "NOT VALIDATED"
+   ],
+   "clip": "coverr-taking-numbers-out-of-a-bag-7890.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "One of twelve manuscripts posted December twelfth. That pi-and-e twist starts now.",
+   "callout": [
+    "12 MANUSCRIPTS",
+    "DEC 12"
+   ],
+   "clip": "coverr-woman-sitting-at-her-desk-and-studying-at-home-3564.mp4",
+   "clip_start": 2,
+   "crop": "right"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-13-sumthing-travel-dfw-609-delays",
+  "title": "609 Flights Delayed at ONE Airport Tonight",
+  "channel": "SumThing Travel",
+  "handle": "@SumThingTravel",
+  "duration": 35.0,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-13-sumthing-travel-dfw-609-delays/2026-12-13-sumthing-travel-dfw-609-delays.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "609 delays at Dallas Fort Worth on Sunday evening, December 13, 2026 \u2014 an FAA ground stop on DFW-bound flights ran 5:03\u20136:15pm CT over D10 TRACON staffing, creating 1,028 total delay minutes. Dallas Love Field had 141 delays, with only 1 cancellation at each airport (DFW Daily Brief, citing FAA Advisory 089 + FlightAware as of 6:16pm CT). Footage is illustrative stock. How long would you wait before rebooking? Follow / subscribe / like @SumThingTravel for daily travel hacks \u2014 https://linktr.ee/sumthingdata #Shorts #Travel #Flights #Airports #DFW",
+  "pin_comment": "609 delays at DFW tonight from one staffing shortage \u2014 how long would you wait before rebooking or driving instead?",
+  "format": "broll-v2",
+  "segment_durations": [
+    4.676,
+    4.745,
+    4.606,
+    5.858,
+    5.441,
+    4.432,
+    5.197
+  ],
+  "clips": [
+    {
+      "file": "coverr-airport-departure-board-3419.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4"
+    },
+    {
+      "file": "coverr-planes-at-the-airport-1097.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/720p.mp4"
+    },
+    {
+      "file": "coverr-men-waiting-for-a-flight-1204.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-men-waiting-for-a-flight-1204/720p.mp4"
+    },
+    {
+      "file": "coverr-planes-heading-to-the-runway-8804.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-planes-heading-to-the-runway-8804/720p.mp4"
+    },
+    {
+      "file": "coverr-waiting-at-the-airport-2036.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-waiting-at-the-airport-2036/720p.mp4"
+    },
+    {
+      "file": "coverr-walking-with-suitcase-4717.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-walking-with-suitcase-4717/720p.mp4"
+    },
+    {
+      "file": "coverr-airport-check-in-6995.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/720p.mp4"
+    }
+  ]
+}

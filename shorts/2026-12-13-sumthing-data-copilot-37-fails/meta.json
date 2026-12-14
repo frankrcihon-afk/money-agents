@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-13-sumthing-data-copilot-37-fails",
+  "title": "Copilot FAILED 37 Excel Tasks \u2014 ChatGPT Failed 30",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "duration": 34.583,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-13-sumthing-data-copilot-37-fails/2026-12-13-sumthing-data-copilot-37-fails.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "Microsoft Copilot failed 37 Excel tasks and ChatGPT failed 30 in AutosheetBench 2.0.0 (run December 11, 2026; reported by autosheet.com December 12-13, 2026): 12 AI agents tested on 191 real spreadsheet tasks. In Excel, Claude failed 22 and Autosheet failed 3 \u2014 note Autosheet makes one of the tested agents. Gemini failed 49 in Google Sheets. Excel formula tasks are nearly solved: Claude, Copilot and Autosheet passed all 42 formula tasks, ChatGPT missed one. Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata\n#Shorts #Excel #AI #ChatGPT #DataAnalysis",
+  "pin_comment": "Copilot failed 37, ChatGPT 30, Claude 22 \u2014 would you trust any AI agent with your real spreadsheet yet?",
+  "format": "broll-v2",
+  "segment_durations": [
+    4.71,
+    5.615,
+    4.015,
+    5.302,
+    6.032,
+    4.745,
+    4.154
+  ],
+  "clips": [
+    {
+      "file": "coverr-a-busy-worker-working-on-a-modern-laptop-2893.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4"
+    },
+    {
+      "file": "coverr-a-man-working-on-a-laptop-at-the-office-9085.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-man-working-on-a-laptop-at-the-office-9085/720p.mp4"
+    },
+    {
+      "file": "coverr-a-female-s-hands-typing-on-laptop-7520.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-female-s-hands-typing-on-laptop-7520/720p.mp4"
+    },
+    {
+      "file": "coverr-close-up-of-a-man-typing-on-the-keyboard-4926.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-close-up-of-a-man-typing-on-the-keyboard-4926/720p.mp4"
+    },
+    {
+      "file": "coverr-person-typing-on-a-keyboard-2802.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-person-typing-on-a-keyboard-2802/720p.mp4"
+    },
+    {
+      "file": "coverr-student-typing-on-a-laptop-1054.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-student-typing-on-a-laptop-1054/720p.mp4"
+    },
+    {
+      "file": "coverr-focused-worker-working-on-a-laptop-6221.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-focused-worker-working-on-a-laptop-6221/720p.mp4"
+    }
+  ]
+}

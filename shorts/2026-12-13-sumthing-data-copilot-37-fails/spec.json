@@ -1,0 +1,97 @@
+{
+  "slug": "2026-12-13-sumthing-data-copilot-37-fails",
+  "title": "Copilot FAILED 37 Excel Tasks \u2014 ChatGPT Failed 30",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "tagline": "daily data tips",
+  "bg": [
+    11,
+    42,
+    74
+  ],
+  "accent": [
+    46,
+    204,
+    113
+  ],
+  "accent2": [
+    56,
+    189,
+    248
+  ],
+  "caption": "Microsoft Copilot failed 37 Excel tasks and ChatGPT failed 30 in AutosheetBench 2.0.0 (run December 11, 2026; reported by autosheet.com December 12-13, 2026): 12 AI agents tested on 191 real spreadsheet tasks. In Excel, Claude failed 22 and Autosheet failed 3 \u2014 note Autosheet makes one of the tested agents. Gemini failed 49 in Google Sheets. Excel formula tasks are nearly solved: Claude, Copilot and Autosheet passed all 42 formula tasks, ChatGPT missed one. Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata\n#Shorts #Excel #AI #ChatGPT #DataAnalysis",
+  "pin_comment": "Copilot failed 37, ChatGPT 30, Claude 22 \u2014 would you trust any AI agent with your real spreadsheet yet?",
+  "segments": [
+    {
+      "narration": "Copilot just failed thirty-seven Excel tasks, and ChatGPT failed thirty.",
+      "callout": [
+        "COPILOT FAILED",
+        "37 TASKS"
+      ],
+      "kicker": "EXCEL AI TEST",
+      "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4",
+      "clip_start": 1,
+      "crop": "center"
+    },
+    {
+      "narration": "Twelve AI agents faced one hundred ninety-one real spreadsheet tasks in AutosheetBench.",
+      "callout": [
+        "12 AGENTS",
+        "191 TASKS"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-a-man-working-on-a-laptop-at-the-office-9085/720p.mp4",
+      "clip_start": 1,
+      "crop": "center"
+    },
+    {
+      "narration": "In Excel, Claude failed twenty-two, while Autosheet failed only three.",
+      "callout": [
+        "CLAUDE 22",
+        "AUTOSHEET 3"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-a-female-s-hands-typing-on-laptop-7520/720p.mp4",
+      "clip_start": 1,
+      "crop": "right"
+    },
+    {
+      "narration": "But formula tasks are nearly solved: Claude, Copilot and Autosheet passed all forty-two.",
+      "callout": [
+        "ALL 42",
+        "FORMULAS PASSED"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-a-man-typing-on-the-keyboard-4926/720p.mp4",
+      "clip_start": 1,
+      "crop": "center"
+    },
+    {
+      "narration": "ChatGPT missed just one formula, so the hard part is everything else around the formulas themselves.",
+      "callout": [
+        "MISSED JUST",
+        "1 FORMULA"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-person-typing-on-a-keyboard-2802/720p.mp4",
+      "clip_start": 1,
+      "crop": "center"
+    },
+    {
+      "narration": "Then Gemini failed forty-nine tasks in Google Sheets, the worst score here.",
+      "callout": [
+        "GEMINI FAILED",
+        "49 TASKS"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-student-typing-on-a-laptop-1054/720p.mp4",
+      "clip_start": 1,
+      "crop": "center"
+    },
+    {
+      "narration": "Thirty-seven fails for Copilot \u2014 would you trust AI with your spreadsheet?",
+      "callout": [
+        "37 FAILS",
+        "TRUST IT?"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-focused-worker-working-on-a-laptop-6221/720p.mp4",
+      "clip_start": 1,
+      "crop": "center"
+    }
+  ]
+}

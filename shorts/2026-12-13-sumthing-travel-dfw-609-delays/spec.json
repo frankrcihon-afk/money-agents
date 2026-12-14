@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-13-sumthing-travel-dfw-609-delays",
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "bg": [
+  10,
+  61,
+  84
+ ],
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "title": "609 Flights Delayed at ONE Airport Tonight",
+ "caption": "609 delays at Dallas Fort Worth on Sunday evening, December 13, 2026 \u2014 an FAA ground stop on DFW-bound flights ran 5:03\u20136:15pm CT over D10 TRACON staffing, creating 1,028 total delay minutes. Dallas Love Field had 141 delays, with only 1 cancellation at each airport (DFW Daily Brief, citing FAA Advisory 089 + FlightAware as of 6:16pm CT). Footage is illustrative stock. How long would you wait before rebooking? Follow / subscribe / like @SumThingTravel for daily travel hacks \u2014 https://linktr.ee/sumthingdata #Shorts #Travel #Flights #Airports #DFW",
+ "pin_comment": "609 delays at DFW tonight from one staffing shortage \u2014 how long would you wait before rebooking or driving instead?",
+ "segments": [
+  {
+   "narration": "Six hundred nine flights delayed at one airport tonight, and the cause is surprising.",
+   "callout": [
+    "609 DELAYS",
+    "ONE AIRPORT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "SUNDAY NIGHT AT DFW"
+  },
+  {
+   "narration": "Sunday evening, DFW stopped incoming flights for seventy-two full minutes.",
+   "callout": [
+    "72-MINUTE",
+    "GROUND STOP"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "The FAA blamed staffing at its D10 air traffic control center tonight.",
+   "callout": [
+    "FAA: STAFFING",
+    "D10 CENTER"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-men-waiting-for-a-flight-1204/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "That stop ran five-oh-three to six-fifteen Central, creating one thousand twenty-eight delay minutes.",
+   "callout": [
+    "1,028",
+    "DELAY MINUTES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-heading-to-the-runway-8804/720p.mp4",
+   "clip_start": 1,
+   "crop": "left"
+  },
+  {
+   "narration": "Dallas Love Field added one hundred forty-one delays, but each airport had just one cancellation.",
+   "callout": [
+    "LOVE FIELD: 141",
+    "1 CANCELLATION EACH"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-waiting-at-the-airport-2036/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Departure delays hit thirty-one to forty-five minutes and kept rising tonight.",
+   "callout": [
+    "31\u201345 MINUTES",
+    "AND RISING"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-walking-with-suitcase-4717/720p.mp4",
+   "clip_start": 1,
+   "crop": "left"
+  },
+  {
+   "narration": "Six hundred nine delays, one staffing shortage, and DFW's night unravelled.",
+   "callout": [
+    "609 DELAYS",
+    "ONE SHORTAGE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  }
+ ]
+}

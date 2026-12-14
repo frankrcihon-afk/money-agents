@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-13-sumthing-math-pi-e-447",
+  "title": "\u03c0 and e: A 21-Page Claim Needs 447 Pages?!",
+  "channel": "SumThing Math",
+  "handle": "@SumThingMath",
+  "duration": 35.0,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-13-sumthing-math-pi-e-447/2026-12-13-sumthing-math-pi-e-447.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "A claimed, unreviewed result: an OpenAI internal-model preprint claims \u03c0 and e are algebraically independent in 21 pages, relying on three other papers totaling 447 pages (125 + 218 + 104). The formal proof reportedly passed independent checks and is tied to Schanuel's conjecture, which has stood for decades. It was part of 12 manuscripts posted Dec 12, 2026. This is NOT validated by the math community yet \u2014 claimed is not proven. Sources: AIPick / QbitAI, Dec 13, 2026. Footage is illustrative stock. Follow / subscribe / like @SumThingMath for daily math tricks \u2014 https://linktr.ee/sumthingdata #Shorts #Math #Pi #OpenAI #MathTok",
+  "pin_comment": "21 pages leaning on 447 more, checks reportedly passed but unreviewed \u2014 do you believe \u03c0 and e are finally proven independent?",
+  "format": "broll-v2",
+  "segment_durations": [
+    5.406,
+    5.441,
+    5.337,
+    3.945,
+    5.476,
+    4.119,
+    5.267
+  ],
+  "clips": [
+    {
+      "file": "coverr-someone-types-on-the-whiteboard-5162.mp4",
+      "source": "coverr-someone-types-on-the-whiteboard-5162.mp4"
+    },
+    {
+      "file": "coverr-calculating-finances-close-up.mp4",
+      "source": "coverr-calculating-finances-close-up.mp4"
+    },
+    {
+      "file": "coverr-a-female-student-completing-a-marketing-assignment-985.mp4",
+      "source": "coverr-a-female-student-completing-a-marketing-assignment-985.mp4"
+    },
+    {
+      "file": "coverr-coding-sequences-9906.mp4",
+      "source": "coverr-coding-sequences-9906.mp4"
+    },
+    {
+      "file": "coverr-a-guy-erases-writing-from-the-whiteboard-7544.mp4",
+      "source": "coverr-a-guy-erases-writing-from-the-whiteboard-7544.mp4"
+    },
+    {
+      "file": "coverr-taking-numbers-out-of-a-bag-7890.mp4",
+      "source": "coverr-taking-numbers-out-of-a-bag-7890.mp4"
+    },
+    {
+      "file": "coverr-woman-sitting-at-her-desk-and-studying-at-home-3564.mp4",
+      "source": "coverr-woman-sitting-at-her-desk-and-studying-at-home-3564.mp4"
+    }
+  ]
+}
