@@ -80,3 +80,5 @@ Merch + subscribe lines INCLUDED (Dec 14 rule). Cross-post IG/TikTok/FB after YT
 Status: claimed/queued Dec 13, 2026. Cycles must NOT reuse these topics or slots.
 - CLAIMED Dec 14, 2026 11:20 AM ET (job coupler-bigboy-concorde-dec14): #1 Concorde above — flood-check first, then YT + pin + cross-post IG/TikTok/FB.
 - FLOOD-SKIP Dec 14, 2026 11:20 AM ET (job coupler-bigboy-concorde-dec14): Concorde NOT posted — prior Coupler Short "Frost Like Sandpaper Can Steal 30% of Lift?! #Shorts" https://youtube.com/shorts/-Uo_qQOoVho published ~11:09 AM ET, within last hour. Concorde mp4 + IG/TikTok/FB cross-posts remain queued for later run.
+- CLAIMED Dec 14, 2026 2:50 PM ET (job coupler-bigboy-scotsman-dec14): #2 Flying Scotsman above — flood-check first, then YT + pin + cross-post IG/TikTok/FB.
+- FLOOD-SKIP Dec 14, 2026 2:50 PM ET (job coupler-bigboy-scotsman-dec14): Flying Scotsman NOT posted — prior Coupler Short "249 MPH Train Needs 4 MILES to Stop?! #Shorts" https://youtube.com/shorts/VZySohOUD1A published ~2:48 PM ET, within last hour. Flying Scotsman mp4 + IG/TikTok/FB cross-posts remain queued for later run.
