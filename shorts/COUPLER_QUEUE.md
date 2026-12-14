@@ -40,7 +40,7 @@ merch-line note for Dec 14+ posting) + SOURCES.md + spec.json.
    - Source: https://aerospaceglobalnews.com/news/airbus-boeing-2026-aircraft-delivery-targets/
    - Why third: December deadline keeps it live all month; verdict withheld = comments.
 
-4. **"Passenger 20 MILLION Got a LEGO Airport — She Had No Idea"** (29.8s)
+4. ~~**"Passenger 20 MILLION Got a LEGO Airport — She Had No Idea"**~~ POSTED Dec 13, 2026 8:50 PM ET slot (job coupler-queue-3-airbus-161-dec13; flood check passed — prior Coupler Short 7:50 PM ET, ~62 min old): https://youtube.com/shorts/CbkcqvRrTRw — comment PINNED. Cross-post: Instagram https://www.instagram.com/couplerandcockpit/reel/Dg6UxsCRxe4/ ; TikTok queued/login-needed; Facebook queued/Meta security checkpoint pending Frank (see INDEX.md). (29.8s)
    - Folder: `2026-12-12-coupler-queue-budapest-20m/` · File: `coupler-queue-budapest-20m.mp4`
    - Trend: Budapest Airport first-ever 20M annual passengers; 20-millionth arrived Dec 9, 2026.
    - Hook: unaware record passenger + limited-edition LEGO Terminal 1 gift; 21M possible by year-end.
