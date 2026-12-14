@@ -1,0 +1,100 @@
+{
+ "accent": [
+  74,
+  222,
+  128
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "bg": [
+  14,
+  20,
+  32
+ ],
+ "caption": "A tiny voice begging \"I want a hamburger, please sir\" turned pets into customers AND cashiers \u2014 3.6 million hashtag views and counting. Yes, the pet versions are AI-made. \ud83c\udf54\ud83d\udc36\nFollow @SumThingPets for daily funny pet videos!\n#Shorts #Pets #FunnyPets #Dogs #Cats",
+ "channel": "SumThing Pets",
+ "handle": "@SumThingPets",
+ "height": 1280,
+ "pin_comment": "Cat customer or dog customer \u2014 who orders better? \ud83c\udf54\ud83d\udc31\ud83d\udc36 Tell us your pick!",
+ "segments": [
+  {
+   "callout": [
+    "3.6 MILLION",
+    "VIEWS?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-bichon-frise-dog-553/720p.mp4",
+   "clip_start": 2,
+   "crop": "right",
+   "kicker": "SUMTHING PETS",
+   "narration": "This pet just ordered a hamburger, and three point six million people watched."
+  },
+  {
+   "callout": [
+    "PLEASE SIR...",
+    "A HAMBURGER"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-onion-on-a-hamburger-5878/720p.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "narration": "The trend is a tiny voice begging, please sir, a hamburger and soda."
+  },
+  {
+   "callout": [
+    "THE CASHIER",
+    "IS THE SAME PET"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-beautiful-domestic-cat-with-green-eyes-4785/720p.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "narration": "Then it cuts to the cashier. It is the exact same pet, staring silently."
+  },
+  {
+   "callout": [
+    "CHIHUAHUA",
+    "1.9 MILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-host-pours-food-for-a-dog-8147/720p.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "kicker": "THEN IT SPREAD",
+   "narration": "A chihuahua version passed one point nine million views by December thirteenth."
+  },
+  {
+   "callout": [
+    "31 CREATORS",
+    "IN 7 DAYS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-cat-eats-food-from-the-bowl-695/720p.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "narration": "Thirty-one creators posted versions in just seven days."
+  },
+  {
+   "callout": [
+    "802 VIDEOS",
+    "YES, IT'S A.I."
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-cat-standing-on-a-table-7835/720p.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "narration": "The hashtag hit eight hundred two videos. Yes, these pet versions are A.I.-made."
+  },
+  {
+   "callout": [
+    "CAT OR DOG?",
+    "3.6 MILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-bichon-frise-dog-553/720p.mp4",
+   "clip_start": 8,
+   "crop": "right",
+   "narration": "Cat or dog, who orders better? This pet just ordered a hamburger."
+  }
+ ],
+ "slug": "2026-12-13-sumthing-pets-hamburger",
+ "tagline": "daily funny pet videos",
+ "title": "This Pet Ordered a Hamburger \u2014 3.6 MILLION Views",
+ "width": 720
+}

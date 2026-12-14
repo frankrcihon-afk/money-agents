@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-13-sumthing-data-claude-office",
+  "title": "Claude Just Moved Into Excel \u2014 And Can SEND Email",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "duration": 30.125,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-13-sumthing-data-claude-office/2026-12-13-sumthing-data-claude-office.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "As of December 9, 2026, Anthropic's Claude is live inside Microsoft 365 across every Claude plan, Free to Enterprise, working in Excel, Word, PowerPoint, and Outlook with context carried across all four apps. In Excel it can clean data, build formulas, and reshape spreadsheets from a description. With write tools enabled it can send email and edit files \u2014 work accounts need admin consent first, and changes are reviewable. Would you let it touch your Excel? Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata\n#Shorts #Excel #AI #Microsoft365 #DataAnalysis",
+  "pin_comment": "Claude in Excel, Word, PowerPoint AND Outlook \u2014 would you let it clean your spreadsheet, or is that a hard no?",
+  "format": "broll-v2",
+  "segment_durations": [
+    4.571,
+    4.432,
+    4.432,
+    4.328,
+    4.328,
+    4.154,
+    3.876
+  ],
+  "clips": [
+    {
+      "file": "coverr-checking-emails-on-a-laptop-967.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-checking-emails-on-a-laptop-967/720p.mp4"
+    },
+    {
+      "file": "coverr-fingers-typing-on-a-laptop-775.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-fingers-typing-on-a-laptop-775/720p.mp4"
+    },
+    {
+      "file": "coverr-calculating-finances-close-up.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-calculating-finances-close-up/720p.mp4"
+    },
+    {
+      "file": "coverr-a-young-man-presenting-results-in-a-meeting-9762.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-young-man-presenting-results-in-a-meeting-9762/720p.mp4"
+    },
+    {
+      "file": "coverr-a-woman-typing-on-a-laptop-3645.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-woman-typing-on-a-laptop-3645/720p.mp4"
+    },
+    {
+      "file": "coverr-browsing-on-laptop-8624.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-browsing-on-laptop-8624/720p.mp4"
+    },
+    {
+      "file": "coverr-opening-a-laptop-6417.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-opening-a-laptop-6417/720p.mp4"
+    }
+  ]
+}

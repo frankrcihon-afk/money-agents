@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-13-inksprocket-wildwood-100m",
+ "channel": "InkSprocket",
+ "handle": "@InkSprocket",
+ "tagline": "daily cartoons & stories",
+ "bg": [
+  30,
+  18,
+  48
+ ],
+ "accent": [
+  255,
+  199,
+  0
+ ],
+ "accent2": [
+  255,
+  107,
+  107
+ ],
+ "title": "97% Loved It. It Still Lost Money?!",
+ "caption": "Laika's Wildwood holds 97% from critics on Rotten Tomatoes (200+ reviews) and is the longest stop-motion film ever at 132 minutes, after 5+ years of production. It opened at $12.3M domestically and finished around $82.8M worldwide against a reported $100M budget \u2014 then hit the Apple Store Top 5 on digital. Masterpiece or flop? Sources: ComicBook.com + Filmmaking News, Dec 13, 2026. Footage is illustrative stock, not studio footage. Follow / subscribe / like @InkSprocket for daily cartoons & stories \u2014 https://linktr.ee/sumthingdata #Shorts #Animation #StopMotion #Wildwood #Movies",
+ "pin_comment": "97% from critics but $82.8M on a reported $100M budget \u2014 is Wildwood a masterpiece, a flop, or both?",
+ "segments": [
+  {
+   "narration": "Ninety-seven percent of critics loved it. So why did this movie lose money?",
+   "callout": [
+    "97% LOVED IT",
+    "LOST MONEY?!"
+   ],
+   "clip": "coverr-dark-forest-1109.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "kicker": "INKSPROCKET"
+  },
+  {
+   "narration": "Wildwood is Laika's stop-motion epic, the longest ever made, at one hundred thirty-two minutes.",
+   "callout": [
+    "WILDWOOD",
+    "132 MINUTES"
+   ],
+   "clip": "coverr-dancing-puppets-1939.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "It took more than five years to make, frame by handmade frame.",
+   "callout": [
+    "5+ YEARS",
+    "HANDMADE"
+   ],
+   "clip": "coverr-old-man-drawing-in-a-notebook-7324.mp4",
+   "clip_start": 2,
+   "crop": "right"
+  },
+  {
+   "narration": "But it opened at just twelve point three million dollars in the U S.",
+   "callout": [
+    "OPENING",
+    "ONLY $12.3M"
+   ],
+   "clip": "coverr-popcorn-flying-from-a-box-with-a-red-background-9217.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "It finished near eighty-two point eight million, against a reported one hundred million budget.",
+   "callout": [
+    "$82.8M vs",
+    "$100M BUDGET"
+   ],
+   "clip": "coverr-a-man-counting-money-9403.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Then it hit the Apple Store top five on digital anyway.",
+   "callout": [
+    "DIGITAL",
+    "TOP 5"
+   ],
+   "clip": "coverr-a-man-watches-an-animated-video-1415.mp4",
+   "clip_start": 2,
+   "crop": "left"
+  },
+  {
+   "narration": "Masterpiece, flop, or both? That ninety-seven percent question starts now.",
+   "callout": [
+    "MASTERPIECE?",
+    "OR FLOP?"
+   ],
+   "clip": "coverr-above-a-misty-forest-518.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  }
+ ]
+}

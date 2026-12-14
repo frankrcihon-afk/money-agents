@@ -1,0 +1,3 @@
+As of December 9, 2026, Anthropic's Claude is live inside Microsoft 365 across every Claude plan, Free to Enterprise, working in Excel, Word, PowerPoint, and Outlook with context carried across all four apps. In Excel it can clean data, build formulas, and reshape spreadsheets from a description. With write tools enabled it can send email and edit files — work accounts need admin consent first, and changes are reviewable. Would you let it touch your Excel? Footage is illustrative stock.
+Follow / subscribe / like @SumThingData for daily data tips — https://linktr.ee/sumthingdata
+#Shorts #Excel #AI #Microsoft365 #DataAnalysis
