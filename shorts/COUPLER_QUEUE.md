@@ -69,3 +69,12 @@ Frank refined: research trends IN GENERAL, link to planes/trains, optimize for S
 
 ### REPLACEMENT claim (Dec 13, 2026 ~10:15 AM ET)
 609 balloons Up house was a DUPLICATE (live Dec 12) — not posted. Replacement claimed: **"Harry Potter's Train Is REAL — 21 Arches, 84 Miles"** — status: claimed, manual additional replacement, Dec 13, 2026. Folder: `2026-12-13-coupler-additional-hogwarts-train/` · File: `coupler-additional-hogwarts-train.mp4`. General trend: Harry Potter HBO #3 on Virlo Dec 13 (~206K views/hour), two-episode Christmas premiere; bridge: real Jacobite/Glenfinnan Viaduct. Cycles: do NOT reuse.
+
+## Big Boy model batch — QUEUED Mon Dec 14, 2026 (Frank Dec 13 evening: "More like that")
+Week 2 winner mold: famous machine + one huge number/record + curiosity title.
+Reserved slots (avoid cycle 10:20/1:20/4:20/7:20): 11:20 AM, 2:50 PM, 8:50 PM ET.
+Merch + subscribe lines INCLUDED (Dec 14 rule). Cross-post IG/TikTok/FB after YT.
+1. **"Concorde Crossed the Atlantic in 2 HOURS 52 — Still a Record"** — Mon Dec 14, 11:20 AM ET — folder `2026-12-14-coupler-bigboy-concorde/` — VIRAL-MOLD PILLAR famous-subject. Hook: Mach 2.04, 60,000 ft, 100 passengers, 2:52:59 record Feb 7 1996 still stands.
+2. **"Flying Scotsman: FIRST Train to 100 MPH — 2.5 MILLION Miles"** — Mon Dec 14, 2:50 PM ET — folder `2026-12-14-coupler-bigboy-flying-scotsman/` — VIRAL-MOLD PILLAR. Hook: built 1923, 97 tonnes, first official 100 mph 1934, 422-mile non-stop record 1989, ~2.5M miles.
+3. **"This Train Ride Is 5,772 MILES — 8 Time Zones, 7 Days"** — Mon Dec 14, 8:50 PM ET — folder `2026-12-14-coupler-bigboy-trans-siberian/` — VIRAL-MOLD PILLAR. Hook: Trans-Siberian Moscow–Vladivostok longest railway, 9,288 km, 8 time zones, ~7 days.
+Status: claimed/queued Dec 13, 2026. Cycles must NOT reuse these topics or slots.
