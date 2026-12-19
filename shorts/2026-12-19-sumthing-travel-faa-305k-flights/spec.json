@@ -1,0 +1,109 @@
+{
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "bg": [
+  10,
+  61,
+  84
+ ],
+ "caption": "The FAA forecasts more than 305,000 flights Dec 21-27 — the busiest Christmas travel period in 20 years. Wed Dec 23 peaks at 49,297 flights (Tue Dec 22: 49,217); Christmas Day is quietest at 31,061, then Dec 27 jumps back to 48,644. AAA: 121.46M Americans traveling Dec 23-Jan 3. Source: FAA forecast released Dec 18, 2026 via Aviation Today (Dec 19): https://aviationtoday.in/civilaviation/airlines/faa-forecasts-busiest-christmas-air-travel-week-in-20-years-with-over-305000-flights/ Follow @SumThingTravel for daily travel hacks — https://linktr.ee/sumthingdata\n#Shorts #Travel #Flights #Christmas #Airports",
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "pin_comment": "Are you flying on Wednesday, December 23 — the busiest day at 49,297 flights — or did you dodge the peak? ✈️🎄",
+ "segments": [
+  {
+   "callout": [
+    "305,000 FLIGHTS",
+    "IN 7 DAYS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/720p.mp4",
+   "clip_start": 8,
+   "crop": "center",
+   "kicker": "WAIT FOR THE PEAK",
+   "narration": "305,000 flights, seven days, and Christmas is not the busiest."
+  },
+  {
+   "callout": [
+    "BUSIEST IN",
+    "20 YEARS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-plane-landing-in-india-3496/720p.mp4",
+   "clip_start": 3,
+   "crop": "center",
+   "kicker": "DEC 21-27",
+   "narration": "The FAA: busiest Christmas travel period in twenty years, December twenty-first to twenty-seventh.",
+   "caption_text": "The FAA calls December 21st to 27th the busiest Christmas travel period in 20 years."
+  },
+  {
+   "callout": [
+    "DEC 23 PEAK",
+    "49,297 FLIGHTS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "kicker": "TUE DEC 22: 49,217",
+   "narration": "Wednesday, December twenty-third peaks at forty-nine thousand, two hundred ninety-seven flights.",
+   "caption_text": "Wednesday, December 23rd peaks at 49,297 flights. Tuesday has 49,217."
+  },
+  {
+   "callout": [
+    "121.46 MILLION",
+    "TRAVELERS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airplane-flying-through-clouds-415/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "AAA FORECAST",
+   "narration": "AAA: one hundred twenty-one point four six million travelers through January third.",
+   "caption_text": "AAA expects 121.46 million Americans traveling December 23rd to January 3rd."
+  },
+  {
+   "callout": [
+    "CHRISTMAS DAY",
+    "31,061"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-christmas-tree-in-the-city-779/720p.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "kicker": "THE QUIETEST",
+   "narration": "Christmas Day is quietest, at thirty-one thousand, sixty-one flights.",
+   "caption_text": "Christmas Day is quietest, at 31,061 flights."
+  },
+  {
+   "callout": [
+    "DEC 27",
+    "48,644"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-heading-to-the-runway-8804/720p.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "kicker": "BACK UP",
+   "narration": "Then December twenty-seventh: forty-eight thousand, six hundred forty-four.",
+   "caption_text": "December 27th jumps back to 48,644 flights."
+  },
+  {
+   "callout": [
+    "FLYING DEC 23?",
+    "THE PEAK"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-sunset-on-a-flight-5299/720p.mp4",
+   "clip_start": 2,
+   "crop": "center",
+   "kicker": "305,000 FLIGHTS",
+   "narration": "Flying December twenty-third? You picked the 305,000-flight peak.",
+   "caption_text": "Flying December 23rd? You picked the peak behind those 305,000 flights."
+  }
+ ],
+ "slug": "2026-12-19-sumthing-travel-faa-305k-flights",
+ "tagline": "daily travel hacks",
+ "title": "305,000 Flights in 7 DAYS — Busiest Christmas in 20 Years"
+}

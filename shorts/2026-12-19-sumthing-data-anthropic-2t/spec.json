@@ -1,0 +1,97 @@
+{
+  "accent": [
+    46,
+    204,
+    113
+  ],
+  "accent2": [
+    56,
+    189,
+    248
+  ],
+  "bg": [
+    11,
+    42,
+    74
+  ],
+  "caption": "Anthropic just crossed $2 TRILLION?! Reported: Anthropic shares closed above a $2 trillion market cap for the first time. Anthropic also announced it will block assistance with LLM pretraining research \u2014 data, tokenizers, architectures, optimizers and scaling \u2014 starting with its next Opus model, per the company post and Reuters. Same day: Google launched Gemini Helium on Dec 18 (55 on the Artificial Analysis Intelligence Index, $1.50/$7.50 per million tokens, 1M context), and the US blacklisted 47 entities over AI chip risks effective Dec 18. Source: AI Museum AI news, Dec 19, 2026: http://aimuseum.se/pages/daily/2026-12-19-ainews.html Footage is illustrative stock.\nFollow @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata\n#Shorts #Anthropic #AI #DataAnalysis #Claude",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "pin_comment": "Anthropic above $2 trillion for the first time \u2014 is it actually worth that, or is this peak AI hype?",
+  "segments": [
+    {
+      "callout": [
+        "$2 TRILLION",
+        "JUST CROSSED?!"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-a-broker-working-with-a-candlestick-chart-7524/720p.mp4",
+      "clip_start": 1,
+      "crop": "center",
+      "kicker": "ANTHROPIC",
+      "narration": "Anthropic just crossed two trillion dollars, reported. That number is half the story."
+    },
+    {
+      "callout": [
+        "FIRST TIME",
+        "ABOVE $2T"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+      "clip_start": 1,
+      "crop": "center",
+      "narration": "Shares closed above a two trillion dollar market cap for the first time."
+    },
+    {
+      "callout": [
+        "BLOCKING",
+        "PRETRAINING HELP"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-coding-developer-7198/720p.mp4",
+      "clip_start": 1,
+      "crop": "center",
+      "narration": "Same day, Anthropic said it will block help with LLM pretraining research."
+    },
+    {
+      "callout": [
+        "DATA TO SCALING",
+        "NEXT OPUS"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-office-building-1731/720p.mp4",
+      "clip_start": 1,
+      "crop": "center",
+      "narration": "Data, tokenizers, architectures, optimizers, scaling \u2014 starting with its next Opus model."
+    },
+    {
+      "callout": [
+        "GEMINI HELIUM",
+        "$1.50 / $7.50"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-a-man-counting-money-9403/720p.mp4",
+      "clip_start": 1,
+      "crop": "center",
+      "narration": "Google's Gemini Helium: one-fifty and seven-fifty per million tokens, one-million context."
+    },
+    {
+      "callout": [
+        "47 BLACKLISTED",
+        "AI CHIP RISKS"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/720p.mp4",
+      "clip_start": 1,
+      "crop": "center",
+      "narration": "And the US blacklisted forty-seven entities over AI chip risks."
+    },
+    {
+      "callout": [
+        "$2 TRILLION",
+        "WORTH IT?"
+      ],
+      "clip": "https://cdn.coverr.co/videos/coverr-a-man-analyzing-the-stock-market-5128/720p.mp4",
+      "clip_start": 1,
+      "crop": "center",
+      "narration": "Two trillion dollars \u2014 tell me, is Anthropic worth it, or is this peak AI?"
+    }
+  ],
+  "slug": "2026-12-19-sumthing-data-anthropic-2t",
+  "tagline": "daily data tips",
+  "title": "Anthropic Just Crossed $2 TRILLION?!"
+}
