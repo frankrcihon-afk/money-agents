@@ -1,0 +1,257 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "duration_range": [
+  120,
+  300
+ ],
+ "longform": true,
+ "endcard_line": "New videos every day.",
+ "channel": "SumThing Math",
+ "handle": "@SumThingMath",
+ "tagline": "daily math tricks",
+ "bg": [
+  74,
+  28,
+  110
+ ],
+ "accent": [
+  255,
+  140,
+  40
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "slug": "2026-12-19-longform-math-pi-trillions-broll",
+ "title": "Pi Now Has 314 TRILLION Digits",
+ "caption": "Pi has been calculated to 314 trillion digits \u2014 in one 110-day run on a single server with 40 huge SSDs. NASA only needs 15 digits, so why compute trillions more? Plus a sentence that memorizes pi for you, and the wildest fact saved for last. Follow / subscribe / like @SumThingMath for daily math tricks \u2014 https://linktr.ee/sumthingdata #Math #Pi #MathTricks #Science",
+ "pin_comment": "How many digits of pi can you recite \u2014 and did the birthday fact surprise you?",
+ "segments": [
+  {
+   "narration": "Three hundred fourteen trillion digits. That is how far humans have now calculated pi, and the strangest fact is saved for the end. Number one: NASA only needs fifteen decimal places for its most accurate interplanetary navigation. Fifteen digits steer spacecraft. So why compute trillions more?",
+   "callout": [
+    "314 Trillion Digits",
+    "NASA Uses 15"
+   ],
+   "kicker": "THE RECORD",
+   "caption_text": "314 trillion digits \u2014 NASA needs just 15.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-ferris-wheel-and-the-blue-sky-1234/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-rocket-ship-launch-animation-9901/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "The race exploded recently. Emma Haruka Iwao reached thirty-one point four trillion digits in twenty nineteen, then one hundred trillion in twenty twenty-two. StorageReview hit one hundred five trillion, then two hundred two trillion in twenty twenty-four. In April twenty twenty-five, Linus Media Group reached three hundred trillion. Every record barely had time to cool down.",
+   "callout": [
+    "100T, 202T, 300T",
+    "The Race Exploded"
+   ],
+   "kicker": "THE RACE",
+   "caption_text": "The record kept doubling in a few years.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-programming-on-a-macbook-6399/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Then StorageReview and Micron took it back. Their calculation finished on November eighteenth, twenty twenty-five, at exactly three hundred fourteen trillion digits, a fitting nod to three point one four. Guinness World Records lists it as the most accurate value of pi. One team, one server, and one hundred ten days without restarting.",
+   "callout": [
+    "314 Trillion",
+    "110 Days Nonstop"
+   ],
+   "kicker": "THE RECORD",
+   "caption_text": "Finished Nov 2025: 314 trillion digits.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-coding-developer-7198/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-woman-spills-a-drink-on-her-hard-drive-5998/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-ferris-wheel-3530/1080p.mp4",
+     "clip_start": 3,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "The hardware is absurd. A single Dell PowerEdge server with two one hundred ninety-two core processors, about one point five terabytes of memory, and forty solid state drives of sixty-one point four four terabytes each. That is roughly two point four petabytes of storage, running the y-cruncher program the whole time.",
+   "callout": [
+    "40 Huge SSDs",
+    "2.4 Petabytes"
+   ],
+   "kicker": "THE MACHINE",
+   "caption_text": "40 SSDs, 384 cores, one server.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-woman-spills-a-drink-on-her-hard-drive-5998/1080p.mp4",
+     "clip_start": 7,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/1080p.mp4",
+     "clip_start": 7,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "So why do it? Not for circles. Pi is a brutal benchmark: it stresses processors, memory, and storage for months, and any tiny hardware error can ruin the result. It is a stress test disguised as mathematics, proving storage systems can survive the same relentless workloads behind modern artificial intelligence.",
+   "callout": [
+    "A Stress Test",
+    "Disguised as Math"
+   ],
+   "kicker": "WHY COMPUTE IT?",
+   "caption_text": "Pi benchmarks hardware for months.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-programming-on-a-macbook-6399/1080p.mp4",
+     "clip_start": 7,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-guy-erases-writing-from-the-whiteboard-7544/1080p.mp4",
+     "clip_start": 1,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-coding-developer-7198/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "You do not need a server to remember pi. Use this sentence: How I wish I could calculate pi. Count the letters: three, one, four, one, five, nine, two. That gives three point one four one five nine two. Chunking digits into small groups is the same trick memory champions use to go much further.",
+   "callout": [
+    "How I Wish I",
+    "Could Calculate Pi"
+   ],
+   "kicker": "MEMORY TRICK",
+   "caption_text": "Count the letters: 3.141592.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-handwriting-in-notebook/1080p.mp4",
+     "clip_start": 1,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-female-student-writing-out-notes-4305/1080p.mp4",
+     "clip_start": 3,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-couple-playing-a-numbers-board-game-5559/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "How much further? Rajveer Meena recited seventy thousand decimal places from memory in twenty fifteen, a Guinness-recognized feat. That is a human brain holding seventy thousand digits in order. Compare that with three hundred fourteen trillion from a machine, and you see why both records are really about endurance.",
+   "callout": [
+    "70,000 Digits",
+    "From Memory?!"
+   ],
+   "kicker": "HUMAN VS MACHINE",
+   "caption_text": "A human recited 70,000 digits.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-female-student-writing-out-notes-4305/1080p.mp4",
+     "clip_start": 10,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-calculating-expenses-with-cash-and-calculator/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-blue-ferris-wheel-4950/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Recap: NASA needs fifteen digits, a human memorized seventy thousand, and a server computed three hundred fourteen trillion. And here is the payoff: that run was the first long enough to contain every possible thirteen-digit combination somewhere inside pi. Your birthday, your phone number, any thirteen digits you choose: they are in there.",
+   "callout": [
+    "Every 13-Digit",
+    "Combo Is Inside"
+   ],
+   "kicker": "THE PAYOFF",
+   "caption_text": "Every 13-digit combo appears in pi.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-ferris-wheel-3530/1080p.mp4",
+     "clip_start": 10,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-cutting-pumpkin-pie-145/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-making-apple-pie-6420/1080p.mp4",
+     "clip_start": 1,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "How many digits of pi can you recite? Tell us in the comments. Like and subscribe for daily math tricks. Follow at SumThing Math.",
+   "callout": [
+    "Follow @SumThingMath"
+   ],
+   "kicker": "",
+   "caption_text": "Like + subscribe for daily math tricks.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-ferris-wheel-and-the-blue-sky-1234/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+  "slug": "2026-12-19-longform-data-pandas-100k-broll",
+  "title": "100,000 Rows. ONE Python Script. DONE",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "duration": 147.832,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-19-longform-data-pandas-100k-broll/2026-12-19-longform-data-pandas-100k-broll.mp4",
+  "width": 1920,
+  "height": 1080,
+  "caption": "A messy 100,000-row CSV \u2014 duplicates, blank cells, dollar signs, mixed date formats \u2014 cleaned, grouped and charted end-to-end in one pandas script: read_csv, drop_duplicates, to_numeric, groupby, monthly trend and export. Final answer: $191.6M in revenue across 93,316 clean orders, with East taking 32%. What is the messiest file you have ever had to clean? Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata #Python #Pandas #DataAnalysis #DataCleaning #Coding",
+  "pin_comment": "What is the messiest file you have ever had to clean \u2014 duplicates, blanks, or dates in three formats?",
+  "format": "broll-v2",
+  "segment_durations": [
+    15.006,
+    16.363,
+    16.363,
+    17.719,
+    19.737,
+    19.458,
+    17.58,
+    16.815,
+    8.676
+  ],
+  "clips": [
+    {
+      "file": "clip_stage8_final.mp4",
+      "source": "clip_stage8_final.mp4"
+    },
+    {
+      "file": "clip_stage8_final.mp4",
+      "source": "clip_stage8_final.mp4"
+    },
+    {
+      "file": "clip_stage1_raw.mp4",
+      "source": "clip_stage1_raw.mp4"
+    },
+    {
+      "file": "clip_stage1_raw.mp4",
+      "source": "clip_stage1_raw.mp4"
+    },
+    {
+      "file": "clip_stage1_raw.mp4",
+      "source": "clip_stage1_raw.mp4"
+    },
+    {
+      "file": "clip_stage2_read.mp4",
+      "source": "clip_stage2_read.mp4"
+    },
+    {
+      "file": "clip_stage2_read.mp4",
+      "source": "clip_stage2_read.mp4"
+    },
+    {
+      "file": "clip_stage2_read.mp4",
+      "source": "clip_stage2_read.mp4"
+    },
+    {
+      "file": "clip_stage3_dupes.mp4",
+      "source": "clip_stage3_dupes.mp4"
+    },
+    {
+      "file": "clip_stage3_dupes.mp4",
+      "source": "clip_stage3_dupes.mp4"
+    },
+    {
+      "file": "clip_stage3_dupes.mp4",
+      "source": "clip_stage3_dupes.mp4"
+    },
+    {
+      "file": "clip_stage4_clean.mp4",
+      "source": "clip_stage4_clean.mp4"
+    },
+    {
+      "file": "clip_stage4_clean.mp4",
+      "source": "clip_stage4_clean.mp4"
+    },
+    {
+      "file": "clip_stage4_clean.mp4",
+      "source": "clip_stage4_clean.mp4"
+    },
+    {
+      "file": "clip_stage5_groupby.mp4",
+      "source": "clip_stage5_groupby.mp4"
+    },
+    {
+      "file": "clip_stage5_groupby.mp4",
+      "source": "clip_stage5_groupby.mp4"
+    },
+    {
+      "file": "clip_stage5_groupby.mp4",
+      "source": "clip_stage5_groupby.mp4"
+    },
+    {
+      "file": "clip_stage6_chart.mp4",
+      "source": "clip_stage6_chart.mp4"
+    },
+    {
+      "file": "clip_stage6_chart.mp4",
+      "source": "clip_stage6_chart.mp4"
+    },
+    {
+      "file": "clip_stage6_chart.mp4",
+      "source": "clip_stage6_chart.mp4"
+    },
+    {
+      "file": "clip_stage7_export.mp4",
+      "source": "clip_stage7_export.mp4"
+    },
+    {
+      "file": "clip_stage7_export.mp4",
+      "source": "clip_stage7_export.mp4"
+    },
+    {
+      "file": "clip_stage8_final.mp4",
+      "source": "clip_stage8_final.mp4"
+    },
+    {
+      "file": "clip_stage8_final.mp4",
+      "source": "clip_stage8_final.mp4"
+    },
+    {
+      "file": "clip_stage8_final.mp4",
+      "source": "clip_stage8_final.mp4"
+    }
+  ]
+}

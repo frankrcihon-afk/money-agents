@@ -1,0 +1,257 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "duration_range": [
+  120,
+  300
+ ],
+ "longform": true,
+ "endcard_line": "New videos every day.",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "slug": "2026-12-19-longform-data-pandas-100k-broll",
+ "title": "100,000 Rows. ONE Python Script. DONE",
+ "caption": "A messy 100,000-row CSV — duplicates, blank cells, dollar signs, mixed date formats — cleaned, grouped and charted end-to-end in one pandas script: read_csv, drop_duplicates, to_numeric, groupby, monthly trend and export. Final answer: $191.6M in revenue across 93,316 clean orders, with East taking 32%. What is the messiest file you have ever had to clean? Follow / subscribe / like @SumThingData for daily data tips — https://linktr.ee/sumthingdata #Python #Pandas #DataAnalysis #DataCleaning #Coding",
+ "pin_comment": "What is the messiest file you have ever had to clean — duplicates, blanks, or dates in three formats?",
+ "segments": [
+  {
+   "narration": "This is the finished answer: one hundred ninety-one point six million dollars of revenue, found inside a messy one-hundred-thousand-row file. Step one starts right now — and stay for the end, because one region quietly owns thirty-two percent of everything.",
+   "callout": [
+    "$191.6M Found",
+    "In the Mess"
+   ],
+   "kicker": "THE RESULT",
+   "caption_text": "The finished answer — now watch the mess become this.",
+   "clips": [
+    {
+     "clip": "clip_stage8_final.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage8_final.mp4",
+     "clip_start": 12,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage1_raw.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step one: meet the mess. One hundred thousand sales rows with mixed date formats, regions written four different ways, revenue stored as text with dollar signs, and blank cells hiding everywhere. In a spreadsheet, this is a weekend of pain. In pandas, it is one script.",
+   "callout": [
+    "100,000 Messy Rows",
+    "4 Ways to Spell East"
+   ],
+   "kicker": "STEP 1 • THE MESS",
+   "caption_text": "Mixed dates, text dollars, blanks, duplicates.",
+   "clips": [
+    {
+     "clip": "clip_stage1_raw.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage1_raw.mp4",
+     "clip_start": 14,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage2_read.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "First, read it in. Import pandas, then read_csv loads all one hundred thousand rows in a single line — shape confirms one hundred thousand rows, six columns. No clicking, no import wizard, no scrolling. But wait until you see how many of these orders are fake.",
+   "callout": [
+    "read_csv",
+    "100,000 Rows Loaded"
+   ],
+   "kicker": "STEP 2 • READ IT IN",
+   "caption_text": "One line loads all 100,000 rows.",
+   "clips": [
+    {
+     "clip": "clip_stage2_read.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage2_read.mp4",
+     "clip_start": 14,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage3_dupes.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step two: kill the duplicates. Drop_duplicates finds four thousand exact copy rows — four thousand fake orders inflating every total. One line, and we are down to ninety-six thousand real rows. Imagine reporting revenue that was four percent imaginary. Next, the blank cells.",
+   "callout": [
+    "4,000 Duplicates",
+    "Gone in One Line"
+   ],
+   "kicker": "STEP 3 • DROP DUPLICATES",
+   "caption_text": "4,000 fake orders, deleted in one line.",
+   "clips": [
+    {
+     "clip": "clip_stage3_dupes.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage3_dupes.mp4",
+     "clip_start": 14,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage4_clean.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step three: fix the types. Strip the dollar signs and commas, convert revenue to real numbers with to_numeric, parse both date formats at once, and standardize every region name. Then drop the blanks: one thousand eight hundred missing revenues and nine hundred missing regions. Ninety-three thousand three hundred sixteen clean orders remain.",
+   "callout": [
+    "93,316 Clean Orders",
+    "Types Fixed"
+   ],
+   "kicker": "STEP 4 • CLEAN THE TYPES",
+   "caption_text": "Text dollars become numbers. Blanks dropped.",
+   "clips": [
+    {
+     "clip": "clip_stage4_clean.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage4_clean.mp4",
+     "clip_start": 14,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage5_groupby.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step four is the magic trick: groupby. Group by region, sum the revenue, count the orders, sort descending — one expression replaces an entire pivot table. Total revenue: one hundred ninety-one point six million dollars. Average order: two thousand fifty-three dollars. But the monthly trend is where it gets interesting.",
+   "callout": [
+    "groupby",
+    "$191.6M Total"
+   ],
+   "kicker": "STEP 5 • GROUPBY",
+   "caption_text": "One groupby replaces the whole pivot table.",
+   "clips": [
+    {
+     "clip": "clip_stage5_groupby.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage5_groupby.mp4",
+     "clip_start": 14,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage6_chart.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step five: the trend. Extract the month from every date, group by month, and plot it. Revenue climbs all year and December peaks at twenty-three point two million dollars — nearly double January. That shape is the story your boss actually wants. Now the final reveal: which region wins?",
+   "callout": [
+    "December Peaks",
+    "$23.2M in One Month"
+   ],
+   "kicker": "STEP 6 • MONTHLY TREND",
+   "caption_text": "December: $23.2M, nearly double January.",
+   "clips": [
+    {
+     "clip": "clip_stage6_chart.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage6_chart.mp4",
+     "clip_start": 14,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage7_export.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "And the answer saved for last: East wins with sixty-one point three million dollars — thirty-two percent of all revenue, ahead of South, West and North. Export the clean data and the region summary with to_csv, and the whole workflow reruns next month in seconds. One script. Done.",
+   "callout": [
+    "East Wins",
+    "32% of Everything"
+   ],
+   "kicker": "THE PAYOFF • EXPORT",
+   "caption_text": "East: $61.3M — 32% of all revenue.",
+   "clips": [
+    {
+     "clip": "clip_stage7_export.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage8_final.mp4",
+     "clip_start": 4,
+     "crop": "center"
+    },
+    {
+     "clip": "clip_stage8_final.mp4",
+     "clip_start": 16,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "What is the messiest file you have ever had to clean? Tell us in the comments. Like, subscribe and follow at SumThing Data for a new data build every day.",
+   "callout": [
+    "Follow @SumThingData"
+   ],
+   "kicker": "",
+   "caption_text": "Like + subscribe for a daily data build.",
+   "clips": [
+    {
+     "clip": "clip_stage8_final.mp4",
+     "clip_start": 0,
+     "crop": "center"
+    }
+   ]
+  }
+ ]
+}
