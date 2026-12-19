@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-19-sumthing-data-claude-sheets-1m",
+  "title": "Claude Built a 1-MILLION-Cell Spreadsheet",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "duration": 27.417,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-19-sumthing-data-claude-sheets-1m/2026-12-19-sumthing-data-claude-sheets-1m.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "Claude Sheets left beta on December 17, 2026 and is rolling out on every plan, including Free. One sheet now holds up to 1 million filled cells with more than 350 functions \u2014 up from a 100,000-cell beta cap. Ask for a tracker or budget and Claude builds tabs and formulas you keep editing together. The catch: macros, VBA, Power Query and DAX are not supported. Sources: Slate / TheDevDrift, Dec 19, 2026: https://www.slate.co.il/en/news/2026-12-19-anthropic-opens-claude-sheets-to-all-plans-including-free Footage is illustrative stock.\nFollow @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata\n#Shorts #Excel #DataAnalysis #AI #Spreadsheets",
+  "pin_comment": "1 million cells and 350+ functions, free \u2014 would you let Claude build your next spreadsheet, or stay in Excel? \ud83d\udcca",
+  "format": "broll-v2",
+  "segment_durations": [
+    4.397,
+    3.945,
+    4.676,
+    3.563,
+    3.389,
+    3.945,
+    3.493
+  ],
+  "clips": [
+    {
+      "file": "coverr-calculating-finances-close-up.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-calculating-finances-close-up/720p.mp4"
+    },
+    {
+      "file": "coverr-a-designer-interacts-with-a-chatbot-making-writing-code-8556.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-designer-interacts-with-a-chatbot-making-writing-code-8556/720p.mp4"
+    },
+    {
+      "file": "coverr-calculating-expenses-with-cash-and-calculator.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-calculating-expenses-with-cash-and-calculator/720p.mp4"
+    },
+    {
+      "file": "coverr-ai-voice-4386.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4"
+    },
+    {
+      "file": "coverr-close-up-of-a-working-girl-3611.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-close-up-of-a-working-girl-3611/720p.mp4"
+    },
+    {
+      "file": "coverr-calculating-expenses-on-smartphone.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-calculating-expenses-on-smartphone/720p.mp4"
+    },
+    {
+      "file": "coverr-close-up-of-a-man-using-a-wireless-mouse-8923.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-close-up-of-a-man-using-a-wireless-mouse-8923/720p.mp4"
+    }
+  ]
+}

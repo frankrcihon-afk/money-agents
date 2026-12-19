@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-19-sumthing-data-claude-sheets-1m",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "Claude Built a 1-MILLION-Cell Spreadsheet",
+ "caption": "Claude Sheets left beta on December 17, 2026 and is rolling out on every plan, including Free. One sheet now holds up to 1 million filled cells with more than 350 functions \u2014 up from a 100,000-cell beta cap. Ask for a tracker or budget and Claude builds tabs and formulas you keep editing together. The catch: macros, VBA, Power Query and DAX are not supported. Sources: Slate / TheDevDrift, Dec 19, 2026: https://www.slate.co.il/en/news/2026-12-19-anthropic-opens-claude-sheets-to-all-plans-including-free Footage is illustrative stock.\nFollow @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata\n#Shorts #Excel #DataAnalysis #AI #Spreadsheets",
+ "pin_comment": "1 million cells and 350+ functions, free \u2014 would you let Claude build your next spreadsheet, or stay in Excel? \ud83d\udcca",
+ "segments": [
+  {
+   "narration": "Claude just built a spreadsheet with one million cells. And it is free.",
+   "callout": [
+    "1 MILLION",
+    "CELLS?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-calculating-finances-close-up/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "CLAUDE SHEETS IS LIVE"
+  },
+  {
+   "narration": "Claude Sheets left beta on December seventeenth, on every plan.",
+   "callout": [
+    "OUT OF BETA",
+    "EVERY PLAN"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-designer-interacts-with-a-chatbot-making-writing-code-8556/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "The beta capped you at one hundred thousand cells. Now it is ten times that.",
+   "callout": [
+    "100K TO",
+    "1 MILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-calculating-expenses-with-cash-and-calculator/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "It packs more than three hundred fifty functions into one sheet.",
+   "callout": [
+    "350+",
+    "FUNCTIONS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Ask for a budget, and it builds the tabs and formulas with you.",
+   "callout": [
+    "ASK IT",
+    "IT BUILDS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-a-working-girl-3611/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "But macros, VBA and Power Query do not survive the move.",
+   "callout": [
+    "NO MACROS",
+    "NO VBA"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-calculating-expenses-on-smartphone/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "So would you trust a free AI with a million cells?",
+   "callout": [
+    "TRUST IT WITH",
+    "1 MILLION?"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-a-man-using-a-wireless-mouse-8923/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  }
+ ]
+}
