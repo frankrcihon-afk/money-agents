@@ -1,0 +1,97 @@
+{
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "bg": [
+  10,
+  61,
+  84
+ ],
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "slug": "2026-12-19-sumthing-travel-uk-52m-flyers",
+ "title": "5.2 MILLION People Fly Out of the UK",
+ "caption": "About 5.2 million passengers are expected to depart UK airports over the festive period, with Sunday, December 20 the busiest day at more than 440,000 departures. Manchester expects its busiest Christmas on record, about 103,000 passengers on Monday, December 21. Even Christmas Day jumps to 150,000 passengers, up 46% versus 10 years ago, and January 1 hits 330,000, up 49%. Source: UK Civil Aviation Authority via Particle, Dec 18-19, 2026: https://particle.news/story/uk-travel-set-for-record-holiday-crowds-as-caa-names-busiest-air-day Footage is illustrative stock.\nFollow @SumThingTravel for daily travel hacks — https://linktr.ee/sumthingdata\n#Shorts #Travel #Flights #Airports #Christmas",
+ "pin_comment": "440,000 people flying out on ONE day, December 20 — are you in that crowd or avoiding airports entirely? ✈️🎄",
+ "segments": [
+  {
+   "narration": "Five point two million people are flying out of the UK this Christmas.",
+   "callout": [
+    "5.2 MILLION",
+    "FLYING OUT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/720p.mp4",
+   "clip_start": 8,
+   "crop": "center",
+   "kicker": "RECORD HOLIDAY"
+  },
+  {
+   "narration": "The busiest day is Sunday, December twentieth: over four hundred forty thousand departures.",
+   "callout": [
+    "DEC 20 PEAK",
+    "440,000+"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-people-boarding-an-airplane-8506/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Manchester expects its busiest Christmas ever, about one hundred three thousand passengers Monday.",
+   "callout": [
+    "MANCHESTER",
+    "103,000 MONDAY"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-boarding-a-plane-5868/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Even Christmas Day jumps to one hundred fifty thousand passengers.",
+   "callout": [
+    "CHRISTMAS DAY",
+    "150,000 FLY"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "That is forty-six percent more than ten years ago.",
+   "callout": [
+    "UP 46%",
+    "IN 10 YEARS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airplane-passenger-6516/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "New Year's Day hits three hundred thirty thousand, up forty-nine percent.",
+   "callout": [
+    "JAN 1: 330,000",
+    "UP 49%"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-heading-to-the-runway-8804/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Five million flyers, one peak day, and Christmas itself is no longer quiet.",
+   "callout": [
+    "5.2 MILLION",
+    "NO QUIET DAY"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-suitcases-at-the-airport-7979/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  }
+ ]
+}

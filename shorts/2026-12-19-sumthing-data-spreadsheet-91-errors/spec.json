@@ -1,0 +1,97 @@
+{
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "slug": "2026-12-19-sumthing-data-spreadsheet-91-errors",
+ "title": "91% of Spreadsheets Have ERRORS?!",
+ "caption": "91% of audited spreadsheets had errors — 49 of 54 in Raymond Panko's research. And AI is not the fix yet: Microsoft's Excel Agent Mode scored 57.2% on 912 SpreadsheetBench tasks versus 71.3% for human experts, and Microsoft itself warned against using in-cell AI for numerical calculations. Check the formula before you trust the total. Sources checked Dec 17, 2026: https://eikonos.ai/blog/ai-for-spreadsheets Footage is illustrative stock.\nFollow @SumThingData for daily data tips — https://linktr.ee/sumthingdata\n#Shorts #Excel #DataAnalysis #Spreadsheets #AI",
+ "pin_comment": "49 of 54 spreadsheets had errors — have you ever found a hidden mistake in a sheet everyone trusted? 📊",
+ "segments": [
+  {
+   "narration": "Ninety-one percent of spreadsheets have errors. Yours probably does too.",
+   "callout": [
+    "91% HAVE",
+    "ERRORS?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-calculating-finances-close-up/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "49 OF 54 AUDITED"
+  },
+  {
+   "narration": "Researchers audited fifty-four spreadsheets. Forty-nine contained errors.",
+   "callout": [
+    "49 OF 54",
+    "HAD ERRORS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-calculating-expenses-with-cash-and-calculator/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "That is ninety-one percent, before AI even touches the file.",
+   "callout": [
+    "91%",
+    "BEFORE AI"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Microsoft's Excel agent scored fifty-seven point two percent on nine hundred twelve tasks.",
+   "callout": [
+    "AI: 57.2%",
+    "912 TASKS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-designer-interacts-with-a-chatbot-making-writing-code-8556/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Human experts scored seventy-one point three percent on the same benchmark.",
+   "callout": [
+    "HUMANS: 71.3%",
+    "STILL AHEAD"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-a-working-girl-3611/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Microsoft even warned: do not use in-cell AI for numerical calculations.",
+   "callout": [
+    "DON'T TRUST",
+    "AI MATH"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-calculating-expenses-on-smartphone/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "So audit the formula, or join the ninety-one percent with errors.",
+   "callout": [
+    "AUDIT IT",
+    "OR JOIN 91%"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-a-man-using-a-wireless-mouse-8923/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  }
+ ]
+}
