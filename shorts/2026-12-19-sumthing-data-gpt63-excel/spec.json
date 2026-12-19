@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-19-sumthing-data-gpt63-excel",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "GPT-6.3 Just Landed INSIDE Excel",
+ "caption": "Microsoft added OpenAI's GPT-6.3 Astra to Copilot in Word, Excel and PowerPoint on December 17, 2026. Eligible users can pick it in Excel, Copilot Cowork and Copilot Studio for jobs like quarterly revenue forecasts. The twist: Astra is billed by usage, not just by the seat, and admins control access and spending. Sources: WorkGPT Dec 19, 2026 https://workgpt.com/en/news/gpt-6-3-astra-microsoft-copilot-word-excel-powerpoint and Microsoft Copilot blog reporting Dec 17-18. Footage is illustrative stock.\nFollow @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata\n#Shorts #Excel #DataAnalysis #AI #ChatGPT",
+ "pin_comment": "GPT-6.3 inside Excel, billed by usage \u2014 would you let it build your quarterly forecast? \ud83d\udcca",
+ "segments": [
+  {
+   "narration": "GPT-6.3 just landed inside Excel. And Microsoft is metering it.",
+   "callout": [
+    "GPT-6.3",
+    "IN EXCEL"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-calculating-finances-close-up/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "OPENAI x MICROSOFT"
+  },
+  {
+   "narration": "On December seventeenth, Astra joined Copilot in Word, Excel, and PowerPoint.",
+   "callout": [
+    "DEC 17",
+    "ASTRA ARRIVES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-designer-interacts-with-a-chatbot-making-writing-code-8556/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Pick the model, and it works with your files and meetings as context.",
+   "callout": [
+    "YOUR FILES",
+    "AS CONTEXT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-calculating-expenses-with-cash-and-calculator/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "Microsoft's example job: running a quarterly revenue forecast.",
+   "callout": [
+    "QUARTERLY",
+    "FORECAST"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "But here is the twist. Astra is billed by usage, not just per seat.",
+   "callout": [
+    "BILLED",
+    "BY USAGE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-a-working-girl-3611/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "Admins control access and spending, and can block it entirely.",
+   "callout": [
+    "ADMINS",
+    "CAN BLOCK IT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-calculating-expenses-on-smartphone/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "So is GPT-6.3 in Excel a superpower, or a meter running?",
+   "callout": [
+    "SUPERPOWER",
+    "OR METER?"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-a-man-using-a-wireless-mouse-8923/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-19-sumthing-travel-1000-christmas-fare",
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "title": "Christmas Flights Now Cost $1,000?!",
+ "caption": "AAA booking data puts the average domestic round-trip Christmas fare at about $1,000, up 14% from last year. AAA expects 121.46 million Americans to travel 50+ miles from December 23 to January 3, including 7.94 million domestic flyers, while Hopper counts roughly 4.2 million departing seats per day from December 20 to 23. Sources: AAA forecast Dec 9 via Dec 18-19, 2026 reports: https://travelmarketnews.com/aaa-christmas-new-year-travel-forecast-121-million-december-2026 Footage is illustrative stock.\nFollow @SumThingTravel for daily travel hacks \u2014 https://linktr.ee/sumthingdata\n#Shorts #Travel #Flights #Airports #ChristmasTravel",
+ "pin_comment": "A $1,000 average Christmas round-trip, up 14% \u2014 are you flying, driving, or staying home? \u2708\ufe0f",
+ "segments": [
+  {
+   "narration": "One thousand dollars. That is the average Christmas flight now.",
+   "callout": [
+    "$1,000",
+    "ROUND-TRIP"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "AAA BOOKING DATA"
+  },
+  {
+   "narration": "AAA says domestic round-trip fares are up fourteen percent.",
+   "callout": [
+    "UP 14%",
+    "IN ONE YEAR"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-heading-to-the-runway-8804/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Seven point nine four million people still plan to fly domestically.",
+   "callout": [
+    "7.94 MILLION",
+    "FLYERS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-people-boarding-an-airplane-8506/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "Airlines scheduled about four point two million seats a day.",
+   "callout": [
+    "4.2 MILLION",
+    "SEATS / DAY"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "That runs December twentieth through the twenty-third.",
+   "callout": [
+    "DEC 20\u201323",
+    "PEAK SEATS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "And one hundred twenty-one million Americans travel overall.",
+   "callout": [
+    "121 MILLION",
+    "TRAVELERS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airplane-passenger-6516/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "So why does one Christmas flight now cost a thousand dollars?",
+   "callout": [
+    "$1,000",
+    "WHY?"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-suitcases-at-the-airport-7979/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}

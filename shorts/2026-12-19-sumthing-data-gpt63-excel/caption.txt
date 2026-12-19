@@ -1,0 +1,3 @@
+Microsoft added OpenAI's GPT-6.3 Astra to Copilot in Word, Excel and PowerPoint on December 17, 2026. Eligible users can pick it in Excel, Copilot Cowork and Copilot Studio for jobs like quarterly revenue forecasts. The twist: Astra is billed by usage, not just by the seat, and admins control access and spending. Sources: WorkGPT Dec 19, 2026 https://workgpt.com/en/news/gpt-6-3-astra-microsoft-copilot-word-excel-powerpoint and Microsoft Copilot blog reporting Dec 17-18. Footage is illustrative stock.
+Follow @SumThingData for daily data tips — https://linktr.ee/sumthingdata
+#Shorts #Excel #DataAnalysis #AI #ChatGPT
