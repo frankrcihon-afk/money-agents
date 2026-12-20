@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-20-inksprocket-chiikawa-33m",
+ "channel": "InkSprocket",
+ "handle": "@InkSprocket",
+ "tagline": "daily cartoons & stories",
+ "bg": [
+  30,
+  18,
+  48
+ ],
+ "accent": [
+  255,
+  199,
+  0
+ ],
+ "accent2": [
+  255,
+  107,
+  107
+ ],
+ "title": "This Tiny Cartoon BEAT Toy Story 5 — 3.3 MILLION Tickets",
+ "caption": "Chiikawa the Movie passed 3.3 million admissions in South Korea, overtaking Toy Story 5 (~2.95 million) to become the #1 animated film of 2026 there, importer Daewon Media said Dec 19, 2026 (Yonhap). It opened Sept 30 and was still playing in week 12. Footage is illustrative stock.\nFollow @InkSprocket for daily cartoons & stories — subscribe for more!\n#Shorts #Animation #Chiikawa #Anime #ToyStory",
+ "pin_comment": "Chiikawa beat Toy Story 5 in Korea — have you seen it yet? 🎬",
+ "segments": [
+  {
+   "narration": "A tiny cartoon just beat Toy Story Five.",
+   "callout": [
+    "BEAT",
+    "TOY STORY 5"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-allianz-cinema-2174/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "CHIIKAWA"
+  },
+  {
+   "narration": "Chiikawa passed three point three million tickets in Korea.",
+   "callout": [
+    "3.3 MILLION",
+    "TICKETS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-striped-colored-black-box-slowly-falls-and-popcorn-falls-out-3024/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "That makes it Korea's number one animated film of twenty twenty-six.",
+   "callout": [
+    "#1 ANIMATED",
+    "FILM OF 2026"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-allianz-cinema-2174/720p.mp4",
+   "clip_start": 4,
+   "crop": "left"
+  },
+  {
+   "narration": "Toy Story Five sits near two point nine five million.",
+   "callout": [
+    "TOY STORY 5",
+    "2.95 MILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-cinematic-dock-670/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Chiikawa opened September thirtieth and kept going.",
+   "callout": [
+    "OPENED",
+    "SEPT 30"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-empire-state-building-1364/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Twelve weeks later, it was still adding admissions.",
+   "callout": [
+    "WEEK 12",
+    "STILL GOING"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-striped-colored-black-box-slowly-falls-and-popcorn-falls-out-3024/720p.mp4",
+   "clip_start": 3,
+   "crop": "right"
+  },
+  {
+   "narration": "So how did the tiniest cartoon win the whole year?",
+   "callout": [
+    "TINIEST CARTOON",
+    "BIGGEST WIN?"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-allianz-cinema-2174/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  }
+ ]
+}
