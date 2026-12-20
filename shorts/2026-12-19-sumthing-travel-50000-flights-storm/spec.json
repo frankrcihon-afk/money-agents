@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-19-sumthing-travel-50000-flights-storm",
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "title": "50,000 Flights vs One HUGE Storm",
+ "caption": "A major storm is forecast to hit central and eastern US early Christmas week \u2014 snow, wind and severe thunderstorms \u2014 just as air travel peaks Wednesday with nearly 50,000 flights, in what could be the busiest holiday period in 20 years. TSA expects to screen more than 18 million travelers. Source: https://www.whro.org/2026-12-19/pack-your-patience-dot-says-as-storms-threaten-holiday-travel Footage is illustrative stock.\nFollow @SumThingTravel for daily travel hacks \u2014 https://linktr.ee/sumthingdata\n#Shorts #Travel #Flights #Airports #TravelTips",
+ "pin_comment": "Flying Wednesday into this storm \u2014 rebook early, or risk it? \u2708\ufe0f\u2744\ufe0f",
+ "segments": [
+  {
+   "narration": "Fifty thousand flights. One huge storm. Same day.",
+   "callout": [
+    "50,000 FLIGHTS",
+    "ONE STORM"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "CHRISTMAS WEEK"
+  },
+  {
+   "narration": "Wednesday is the peak of Christmas air travel.",
+   "callout": [
+    "WEDNESDAY",
+    "THE PEAK"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Nearly fifty thousand flights, busiest in twenty years.",
+   "callout": [
+    "BUSIEST IN",
+    "20 YEARS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-heading-to-the-runway-8804/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "But snow, wind and thunderstorms hit the East and Midwest.",
+   "callout": [
+    "SNOW + WIND",
+    "THUNDERSTORMS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-forest-covered-in-snow-6321/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "TSA expects to screen over eighteen million travelers.",
+   "callout": [
+    "18 MILLION",
+    "SCREENED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Officials say: pack your patience, watch airline updates.",
+   "callout": [
+    "PACK YOUR",
+    "PATIENCE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-people-boarding-an-airplane-8506/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "So what happens when fifty thousand flights meet one storm?",
+   "callout": [
+    "50,000 vs STORM",
+    "WHAT HAPPENS?"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  }
+ ]
+}

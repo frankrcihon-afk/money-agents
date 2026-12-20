@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-19-sumthing-data-1b-business-records",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "$1 BILLION for Boring Business Records?!",
+ "caption": "AI developers are hunting the records businesses already have. A $1 billion initiative, announced Oct 9, 2026 and reported again Dec 19, plans to spend that money over 12 months acquiring and licensing enterprise operational data \u2014 support tickets, SOPs, CRM records, QA docs \u2014 from established companies with 30+ employees. Source: https://markets.financialcontent.com/stocks/article/marketersmedia-2026-12-19-businesses-gain-new-revenue-opportunities-through-ai-data-licensing Footage is illustrative stock.\nFollow @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata\n#Shorts #Excel #DataAnalysis #AI #Business",
+ "pin_comment": "Would you sell your company's old records to train an AI \u2014 yes, no, or only for the right price? \ud83d\udcb0",
+ "segments": [
+  {
+   "narration": "One billion dollars. For boring business records?",
+   "callout": [
+    "$1 BILLION",
+    "FOR RECORDS?"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-looking-at-paperwork-2175/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "AI DATA HUNT"
+  },
+  {
+   "narration": "AI developers want the files companies already have.",
+   "callout": [
+    "AI WANTS",
+    "YOUR FILES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-designer-interacts-with-a-chatbot-making-writing-code-8556/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Support tickets. Procedures. Customer records. Quality docs.",
+   "callout": [
+    "TICKETS + SOPs",
+    "CRM RECORDS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-conference-meeting-9389/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "The plan: spend one billion over twelve months licensing it.",
+   "callout": [
+    "12 MONTHS",
+    "$1 BILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-calculating-finances-close-up/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Targets are established firms with thirty plus employees.",
+   "callout": [
+    "30+ STAFF",
+    "ESTABLISHED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-colorful-office-space-8142/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Why? So AI agents learn how real work actually flows.",
+   "callout": [
+    "TEACH AI",
+    "REAL WORK"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "So why is one billion chasing boring business records?",
+   "callout": [
+    "$1 BILLION",
+    "WHY?"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-looking-at-paperwork-2175/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  }
+ ]
+}
