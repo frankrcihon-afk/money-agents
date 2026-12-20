@@ -1,0 +1,97 @@
+{
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "slug": "2026-12-20-sumthing-data-google-1b-ftc",
+ "title": "Google's $1 BILLION Mistake \u2014 A RECORD Fine",
+ "caption": "Google agreed to a record $1 billion FTC penalty over enabling Gemini for children under 13 without parental consent, the FTC announced Dec 16, 2026 \u2014 the largest COPPA penalty ever, above TikTok's $400 million. The proposed settlement still needs court approval, and Google must offer an AI-free Search option for schools and parents. Footage is illustrative stock.\nFollow @SumThingData for daily data tips \u2014 subscribe for more!\n#Shorts #Google #AI #DataPrivacy #TechNews",
+ "pin_comment": "$1 billion \u2014 should AI ever be switched on for kids by default? \ud83e\udd16",
+ "segments": [
+  {
+   "narration": "One billion dollars. Google just agreed to a record fine.",
+   "callout": [
+    "$1 BILLION",
+    "RECORD FINE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "FTC, DEC 16"
+  },
+  {
+   "narration": "The FTC says Gemini was switched on for kids under thirteen.",
+   "callout": [
+    "GEMINI ON",
+    "UNDER 13"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-printer-at-work-in-the-office-5252/720p.mp4",
+   "clip_start": 2,
+   "crop": "left"
+  },
+  {
+   "narration": "Parents were not properly told, and never consented.",
+   "callout": [
+    "NO PARENTAL",
+    "CONSENT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-puts-the-paper-in-the-printer-machine-4871/720p.mp4",
+   "clip_start": 3,
+   "crop": "right"
+  },
+  {
+   "narration": "It is the largest children's privacy penalty ever.",
+   "callout": [
+    "LARGEST",
+    "EVER"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "TikTok's old record was four hundred million.",
+   "callout": [
+    "TIKTOK: $400M",
+    "BEATEN"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-printer-at-work-in-the-office-5252/720p.mp4",
+   "clip_start": 5,
+   "crop": "left"
+  },
+  {
+   "narration": "Now schools get a Search with no AI at all.",
+   "callout": [
+    "AI-FREE",
+    "SEARCH"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-temp-tahers-video-mp4-6548/720p.mp4",
+   "clip_start": 6,
+   "crop": "right"
+  },
+  {
+   "narration": "Court approval is still pending, so watch this billion.",
+   "callout": [
+    "STILL PENDING",
+    "$1 BILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}

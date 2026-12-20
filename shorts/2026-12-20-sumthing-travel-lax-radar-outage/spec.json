@@ -1,0 +1,97 @@
+{
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "slug": "2026-12-20-sumthing-travel-lax-radar-outage",
+ "title": "ONE Radar Failure Delayed 328 Flights at LAX",
+ "caption": "A partial radar outage on Dec 18, 2026 led the FAA to hold LAX-bound flights from 6:11 to 7:29 p.m. Pacific, with 328 delayed flights, four cancellations and 1,285 projected delay minutes by 7:35 p.m. (Tailwind Times, Dec 19-20). The cause was still unknown Saturday morning. Footage is illustrative stock.\nFollow @SumThingTravel for daily travel hacks \u2014 subscribe for more!\n#Shorts #Travel #Flights #LAX #Airports",
+ "pin_comment": "328 flights delayed by one outage \u2014 what's your worst airport delay? \u2708\ufe0f",
+ "segments": [
+  {
+   "narration": "One radar failure delayed three hundred twenty-eight flights.",
+   "callout": [
+    "328 FLIGHTS",
+    "DELAYED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "LAX, DEC 18"
+  },
+  {
+   "narration": "LAX-bound planes were held for over an hour Friday night.",
+   "callout": [
+    "HELD 78",
+    "MINUTES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ben-gurion-airport-5950/720p.mp4",
+   "clip_start": 2,
+   "crop": "left"
+  },
+  {
+   "narration": "The outage hit the center guiding LAX arrivals.",
+   "callout": [
+    "RADAR",
+    "OUTAGE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-in-israel-5641/720p.mp4",
+   "clip_start": 3,
+   "crop": "right"
+  },
+  {
+   "narration": "Projected delay: one thousand two hundred eighty-five minutes.",
+   "callout": [
+    "1,285 DELAY",
+    "MINUTES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-delta-air-lines-7276/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "Four flights were cancelled outright.",
+   "callout": [
+    "4 FLIGHTS",
+    "CANCELLED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-fastening-seat-belt-on-airplane-7278/720p.mp4",
+   "clip_start": 5,
+   "crop": "left"
+  },
+  {
+   "narration": "Nobody knew the cause by Saturday morning.",
+   "callout": [
+    "CAUSE",
+    "UNKNOWN"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 6,
+   "crop": "right"
+  },
+  {
+   "narration": "One failure, three hundred twenty-eight flights, zero slack.",
+   "callout": [
+    "328 FLIGHTS",
+    "ZERO SLACK"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ben-gurion-airport-5950/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}

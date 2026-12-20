@@ -1,0 +1,97 @@
+{
+ "channel": "SumThing Sports",
+ "handle": "@SumThingSports",
+ "tagline": "daily athlete stories",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "slug": "2026-12-20-sumthing-sports-lakers-no-luka",
+ "title": "No Luka, No Problem \u2014 Lakers Win in Denver",
+ "caption": "The Lakers beat the Nuggets 114-106 in Denver on Dec 19, 2026 without Luka Doncic, closing on a 10-1 run. Austin Reaves had 27 points and eight assists, Grimes scored 25, and Los Angeles won its fourth straight to reach 22-6 despite 17 lead changes (Reuters/HoopMetrics, Dec 20). Footage is illustrative stock.\nFollow @SumThingSports for daily athlete stories \u2014 subscribe for more!\n#Shorts #NBA #Lakers #Basketball #Sports",
+ "pin_comment": "No Luka and still a win in Denver \u2014 are the Lakers for real? \ud83c\udfc0",
+ "segments": [
+  {
+   "narration": "No Luka. Still a win in Denver for the Lakers.",
+   "callout": [
+    "NO LUKA",
+    "STILL WON"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-basketball-hoop-9848/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "DEC 19"
+  },
+  {
+   "narration": "Los Angeles beat the Nuggets one fourteen to one oh six.",
+   "callout": [
+    "114-106",
+    "LAKERS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-slow-mo-basketball-hoop-5187/720p.mp4",
+   "clip_start": 2,
+   "crop": "left"
+  },
+  {
+   "narration": "Austin Reaves dropped twenty-seven with eight assists.",
+   "callout": [
+    "REAVES 27",
+    "8 ASSISTS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-basketball-court-in-auckland-new-zealand-7996/720p.mp4",
+   "clip_start": 3,
+   "crop": "right"
+  },
+  {
+   "narration": "The lead changed seventeen times.",
+   "callout": [
+    "17 LEAD",
+    "CHANGES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-basketball-hoop-9848/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "Then the Lakers closed on a ten-to-one run.",
+   "callout": [
+    "10-1",
+    "CLOSING RUN"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-slow-mo-basketball-hoop-5187/720p.mp4",
+   "clip_start": 5,
+   "crop": "left"
+  },
+  {
+   "narration": "That is four straight wins, twenty-two and six.",
+   "callout": [
+    "22-6",
+    "4 STRAIGHT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-basketball-court-in-auckland-new-zealand-7996/720p.mp4",
+   "clip_start": 6,
+   "crop": "right"
+  },
+  {
+   "narration": "No Luka, no problem, and Denver felt every bit of it.",
+   "callout": [
+    "NO LUKA",
+    "NO PROBLEM"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-basketball-hoop-9848/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}

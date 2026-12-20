@@ -1,0 +1,97 @@
+{
+ "channel": "Coupler & Cockpit",
+ "handle": "@CouplerAndCockpit",
+ "tagline": "daily planes & trains",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  56,
+  189,
+  248
+ ],
+ "accent2": [
+  245,
+  158,
+  11
+ ],
+ "slug": "2026-12-20-coupler-c919-5m-passengers",
+ "title": "5 MILLION Passengers on China's Homegrown Jet",
+ "caption": "China Eastern launched its first scheduled C919 service to Macao on Dec 19, 2026, using its first Wi-Fi-equipped C919. The carrier's 20 C919s have flown over 35,000 commercial flights and carried over five million passengers across 36 routes (China Daily/CGTN/Xinhua via Dec 19-20 reports). Footage is illustrative stock.\n\ud83d\ude82\u2708\ufe0f Coupler & Cockpit merch (logo tees, CLEAR TO CROSS, PLANE vs TRAIN): https://app.amazecommerce.com/shop/couplerandcockpit\nSubscribe @CouplerAndCockpit for daily plane & train stories!\n#Shorts #Aviation #Airplanes #C919 #Planes",
+ "pin_comment": "5 million passengers already \u2014 would you fly China's C919? \u2708\ufe0f Merch: https://app.amazecommerce.com/shop/couplerandcockpit",
+ "segments": [
+  {
+   "narration": "Five million passengers. China's homegrown jet just hit it.",
+   "callout": [
+    "5 MILLION",
+    "PASSENGERS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airplane-in-the-sky-187/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "C919, DEC 19"
+  },
+  {
+   "narration": "China Eastern's C919 fleet passed thirty-five thousand flights.",
+   "callout": [
+    "35,000+",
+    "FLIGHTS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-delta-air-lines-7276/720p.mp4",
+   "clip_start": 2,
+   "crop": "left"
+  },
+  {
+   "narration": "Twenty jets now fly thirty-six routes.",
+   "callout": [
+    "20 JETS",
+    "36 ROUTES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 3,
+   "crop": "right"
+  },
+  {
+   "narration": "On December nineteenth, it landed in Macao for the first time.",
+   "callout": [
+    "FIRST MACAO",
+    "SERVICE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-closing-airplane-window-1200/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "That jet carried free Wi-Fi, a first for the C919.",
+   "callout": [
+    "FIRST C919",
+    "WI-FI"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ben-gurion-airport-5950/720p.mp4",
+   "clip_start": 5,
+   "crop": "left"
+  },
+  {
+   "narration": "Hong Kong and Macao are both covered now.",
+   "callout": [
+    "HONG KONG +",
+    "MACAO"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airplane-in-the-sky-187/720p.mp4",
+   "clip_start": 6,
+   "crop": "right"
+  },
+  {
+   "narration": "Five million riders in, this jet is just getting started.",
+   "callout": [
+    "5 MILLION",
+    "AND CLIMBING"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-delta-air-lines-7276/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}
