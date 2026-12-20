@@ -1,0 +1,97 @@
+{
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "slug": "2026-12-20-sumthing-travel-1-in-3-after-christmas",
+ "title": "1 in 3 Flights After Christmas WON'T Leave on Time",
+ "caption": "Across nine winter holiday seasons of Bureau of Transportation Statistics data (3.5 million domestic flights, checked Dec 18, 2026), Dec 26-29 saw 32.1% of flights delayed or canceled \u2014 Dec 28 was worst at 33.3% late over the last three seasons. Christmas Day itself was far calmer at 11.4% late. Footage is illustrative stock.\nFollow @SumThingTravel for daily travel hacks \u2014 subscribe for more!\n#Shorts #Travel #Flights #ChristmasTravel #Airports",
+ "pin_comment": "Flying home Dec 26-29 or waiting it out \u2014 which would you pick? \u2708\ufe0f",
+ "segments": [
+  {
+   "narration": "One in three flights after Christmas will not leave on time.",
+   "callout": [
+    "1 IN 3 FLIGHTS",
+    "LATE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "BTS DATA"
+  },
+  {
+   "narration": "December twenty-sixth to twenty-ninth is the real trap.",
+   "callout": [
+    "DEC 26-29",
+    "THE TRAP"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ben-gurion-airport-5950/720p.mp4",
+   "clip_start": 2,
+   "crop": "left"
+  },
+  {
+   "narration": "Across nine holiday seasons, thirty-two percent were disrupted.",
+   "callout": [
+    "32.1%",
+    "DISRUPTED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-in-israel-5641/720p.mp4",
+   "clip_start": 3,
+   "crop": "right"
+  },
+  {
+   "narration": "December twenty-eighth is the single worst day.",
+   "callout": [
+    "DEC 28",
+    "WORST DAY"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-delta-air-lines-7276/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "That day, a third of flights arrived late.",
+   "callout": [
+    "33.3%",
+    "LATE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-fastening-seat-belt-on-airplane-7278/720p.mp4",
+   "clip_start": 5,
+   "crop": "left"
+  },
+  {
+   "narration": "Christmas Day itself? Only eleven percent late.",
+   "callout": [
+    "CHRISTMAS DAY",
+    "11.4% LATE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 6,
+   "crop": "right"
+  },
+  {
+   "narration": "Fly on Christmas, or join the one in three.",
+   "callout": [
+    "FLY CHRISTMAS",
+    "OR RISK IT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ben-gurion-airport-5950/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}

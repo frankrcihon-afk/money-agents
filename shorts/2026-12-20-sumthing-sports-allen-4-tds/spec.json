@@ -1,0 +1,97 @@
+{
+ "channel": "SumThing Sports",
+ "handle": "@SumThingSports",
+ "tagline": "daily athlete stories",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "slug": "2026-12-20-sumthing-sports-allen-4-tds",
+ "title": "Down 14-0 \u2014 Josh Allen Threw FOUR Touchdowns",
+ "caption": "Buffalo beat Chicago 34-28 on Dec 19, 2026 after falling behind 14-0, with Josh Allen throwing four touchdown passes (Dec 19 pro sports recap, updated Dec 20). Seattle also won the Saturday doubleheader, scoring the final 16 points to beat Philadelphia 25-17. Footage is illustrative stock.\nFollow @SumThingSports for daily athlete stories \u2014 subscribe for more!\n#Shorts #NFL #Bills #JoshAllen #Football",
+ "pin_comment": "Down 14-0, four touchdowns \u2014 is Josh Allen the comeback king? \ud83c\udfc8",
+ "segments": [
+  {
+   "narration": "Down fourteen to nothing. Josh Allen did the unthinkable.",
+   "callout": [
+    "DOWN 14-0",
+    "ALLEN TIME"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-football-fans-sitting-on-and-standing-near-a-couch-1918/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "DEC 19"
+  },
+  {
+   "narration": "Buffalo looked finished against Chicago on Saturday.",
+   "callout": [
+    "BILLS vs BEARS",
+    "14-0 DOWN"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-anxiously-watching-football-1655/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Then Allen started throwing touchdowns. One, two...",
+   "callout": [
+    "TOUCHDOWN",
+    "AFTER TOUCHDOWN"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-watching-a-football-game-on-his-tv-2021/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "Three, four. Four touchdown passes in one comeback.",
+   "callout": [
+    "4 TOUCHDOWN",
+    "PASSES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-frustrated-fans-watching-a-football-game-3584/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "Buffalo won thirty-four to twenty-eight.",
+   "callout": [
+    "BILLS WIN",
+    "34-28"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-football-fans-sitting-on-and-standing-near-a-couch-1918/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "Seattle finished the doubleheader with sixteen straight points.",
+   "callout": [
+    "SEAHAWKS",
+    "16 STRAIGHT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-girl-watching-a-football-match-6936/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "Never count Allen out, even down fourteen.",
+   "callout": [
+    "NEVER COUNT",
+    "ALLEN OUT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-standing-and-watching-a-football-match-2721/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}

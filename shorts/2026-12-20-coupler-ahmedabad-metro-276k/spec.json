@@ -1,0 +1,97 @@
+{
+ "channel": "Coupler & Cockpit",
+ "handle": "@CouplerAndCockpit",
+ "tagline": "daily planes & trains",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  56,
+  189,
+  248
+ ],
+ "accent2": [
+  245,
+  158,
+  11
+ ],
+ "slug": "2026-12-20-coupler-ahmedabad-metro-276k",
+ "title": "276,470 Riders in ONE DAY \u2014 A Metro Record",
+ "caption": "Ahmedabad-Gandhinagar Metro set its highest-ever single-day ridership on Dec 19, 2026: 276,470 passenger journeys, GMRC announced Dec 20. Match day at Narendra Modi Stadium drove the surge \u2014 services ran until 12:30 a.m. with 78 extra trips, far above recent Saturdays (157,684 and 172,750). Footage is illustrative stock.\n\ud83d\ude82\u2708\ufe0f Coupler & Cockpit merch (logo tees, CLEAR TO CROSS, PLANE vs TRAIN): https://app.amazecommerce.com/shop/couplerandcockpit\nSubscribe @CouplerAndCockpit for daily plane & train stories!\n#Shorts #Trains #Metro #Railways #India",
+ "pin_comment": "276,470 riders in one day \u2014 what's the busiest train you've ever taken? \ud83d\ude82 Merch: https://app.amazecommerce.com/shop/couplerandcockpit",
+ "segments": [
+  {
+   "narration": "Two hundred seventy-six thousand riders. One metro, one day.",
+   "callout": [
+    "276,470 RIDERS",
+    "ONE DAY"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-crowded-subway-in-new-york-8207/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "DEC 19 RECORD"
+  },
+  {
+   "narration": "Ahmedabad's metro just smashed its all-time daily record.",
+   "callout": [
+    "ALL-TIME",
+    "RECORD"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-berlin-underground-train-7268/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "It was match day at the giant Narendra Modi Stadium.",
+   "callout": [
+    "MATCH DAY",
+    "SURGE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-train-station-in-buenos-aires-4245/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "Trains ran until twelve thirty in the morning.",
+   "callout": [
+    "RAN UNTIL",
+    "12:30 AM"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-blue-subway-departing-5836/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "The metro added seventy-eight extra trips to cope.",
+   "callout": [
+    "78 EXTRA",
+    "TRIPS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-berlin-subway-station-8260/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "Recent Saturdays were barely over one hundred seventy thousand.",
+   "callout": [
+    "USUAL: ~170K",
+    "THAT DAY: 276K"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-hoboken-station-946/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "One match moved a whole city, by metro.",
+   "callout": [
+    "ONE MATCH",
+    "276,470 RIDERS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-crowded-subway-in-new-york-8207/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}

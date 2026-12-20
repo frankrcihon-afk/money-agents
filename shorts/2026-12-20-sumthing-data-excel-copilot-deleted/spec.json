@@ -1,0 +1,97 @@
+{
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "slug": "2026-12-20-sumthing-data-excel-copilot-deleted",
+ "title": "Excel Just DELETED This AI Function \u2014 #NAME?",
+ "caption": "Microsoft retired Excel's COPILOT function on Sept 14, 2026. Old answers stay as cached values \u2014 but when a cell recalculates, it returns #NAME? because Excel no longer recognizes the function (Microsoft Support, read Dec 18, 2026; Othor AI, Dec 20). Search your workbook formulas for COPILOT( before it breaks. Footage is illustrative stock.\nFollow @SumThingData for daily data tips \u2014 subscribe for more!\n#Shorts #Excel #Copilot #Microsoft #Spreadsheets",
+ "pin_comment": "Excel deleted its own AI function \u2014 have you checked your sheets for COPILOT(? \ud83d\udcca",
+ "segments": [
+  {
+   "narration": "Excel just deleted its own AI function. Your cells could break.",
+   "callout": [
+    "EXCEL DELETED",
+    "ITS AI FUNCTION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "DEC 20 REPORT"
+  },
+  {
+   "narration": "Microsoft retired the COPILOT function on September fourteenth.",
+   "callout": [
+    "COPILOT()",
+    "RETIRED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-printer-at-work-in-the-office-5252/720p.mp4",
+   "clip_start": 2,
+   "crop": "left"
+  },
+  {
+   "narration": "Old answers stay frozen as cached values, for now.",
+   "callout": [
+    "OLD ANSWERS",
+    "FROZEN"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-puts-the-paper-in-the-printer-machine-4871/720p.mp4",
+   "clip_start": 3,
+   "crop": "right"
+  },
+  {
+   "narration": "But recalculate that cell, and it turns into NAME error.",
+   "callout": [
+    "RECALCULATE =",
+    "#NAME?"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "The number stays, but nobody can prove where it came from.",
+   "callout": [
+    "NO PROOF",
+    "NO SOURCE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-printer-at-work-in-the-office-5252/720p.mp4",
+   "clip_start": 5,
+   "crop": "left"
+  },
+  {
+   "narration": "Search your workbook formulas for COPILOT, even hidden sheets.",
+   "callout": [
+    "SEARCH FOR",
+    "COPILOT("
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-temp-tahers-video-mp4-6548/720p.mp4",
+   "clip_start": 6,
+   "crop": "right"
+  },
+  {
+   "narration": "Check before month-end, or Excel deletes your answer.",
+   "callout": [
+    "CHECK NOW",
+    "OR IT BREAKS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}
