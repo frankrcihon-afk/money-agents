@@ -1,0 +1,97 @@
+{
+ "channel": "Coupler & Cockpit",
+ "handle": "@CouplerAndCockpit",
+ "tagline": "daily planes & trains",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  56,
+  189,
+  248
+ ],
+ "accent2": [
+  245,
+  158,
+  11
+ ],
+ "slug": "2026-12-20-coupler-311m-christmas-flyers",
+ "title": "311 MILLION People Are Flying This Christmas",
+ "caption": "A record 311 million people are scheduled to fly from the top 40 countries between Dec 14 and Jan 3, up from 309 million last year, with US departures rising 2.3% to 72 million (OAG via Financial Times, Dec 20, 2026). Footage is illustrative stock.\n\ud83d\ude82\u2708\ufe0f Coupler & Cockpit merch (logo tees, CLEAR TO CROSS, PLANE vs TRAIN): https://app.amazecommerce.com/shop/couplerandcockpit\nSubscribe @CouplerAndCockpit for daily plane & train stories!\n#Shorts #Aviation #Airplanes #Christmas #Travel",
+ "pin_comment": "311 MILLION Christmas flyers \u2014 are you one of them? \u2708\ufe0f Merch: https://app.amazecommerce.com/shop/couplerandcockpit",
+ "segments": [
+  {
+   "narration": "Three hundred eleven million people are flying this Christmas.",
+   "callout": [
+    "311 MILLION",
+    "FLYERS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "DEC 20 REPORT"
+  },
+  {
+   "narration": "That is a record for the holiday season.",
+   "callout": [
+    "CHRISTMAS",
+    "RECORD"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-city-at-christmas-time-8152/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "The rush runs December fourteenth to January third.",
+   "callout": [
+    "DEC 14",
+    "TO JAN 3"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-delta-air-lines-7276/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "America alone accounts for seventy-two million departures.",
+   "callout": [
+    "72 MILLION",
+    "US DEPARTURES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-plane-over-manhattan-7270/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Last year's total was three hundred nine million.",
+   "callout": [
+    "BEATS 309M",
+    "LAST YEAR"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-nature-through-airplane-window-1639/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "United boosted holiday seats over eight percent.",
+   "callout": [
+    "UNITED",
+    "UP 8.1%"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-plane-landing-in-india-3496/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Every airport on Earth is about to feel it.",
+   "callout": [
+    "EVERY AIRPORT",
+    "PACKED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  }
+ ]
+}

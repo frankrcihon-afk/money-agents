@@ -1,0 +1,97 @@
+{
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "slug": "2026-12-20-sumthing-data-cyera-20b",
+ "title": "This 5-Year-Old Company Is Worth $20 BILLION?!",
+ "caption": "Cyera, a data-security company founded in 2021, just raised $1 billion at a $20 billion valuation \u2014 up about 67% since June and roughly 40 times its level about three years ago (AIPopDB/Calcalist, Dec 20, 2026). Its 2026 funding now totals $2.4 billion. Footage is illustrative stock.\nFollow @SumThingData for daily data tips \u2014 subscribe for more!\n#Shorts #AI #DataSecurity #Cyera #Tech",
+ "pin_comment": "A 5-year-old data company at $20 BILLION \u2014 genius or bubble? \ud83d\udcca",
+ "segments": [
+  {
+   "narration": "A five-year-old company is worth twenty billion dollars.",
+   "callout": [
+    "$20 BILLION",
+    "CYERA"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "DEC 20 REPORT"
+  },
+  {
+   "narration": "Cyera just raised one billion dollars in one round.",
+   "callout": [
+    "RAISED",
+    "$1 BILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "That is up sixty-seven percent since June.",
+   "callout": [
+    "UP 67%",
+    "SINCE JUNE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-digital-billboard-advertisement-2514/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Roughly forty times its value three years ago.",
+   "callout": [
+    "40X",
+    "IN 3 YEARS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-focused-working-space-1555/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "It was only founded in twenty twenty-one.",
+   "callout": [
+    "FOUNDED",
+    "2021"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-designer-interacts-with-a-chatbot-making-writing-code-8556/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Its pitch: control what AI agents do with data.",
+   "callout": [
+    "AI AGENTS",
+    "NEED GUARDS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-a-man-using-a-wireless-mouse-8923/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Guarding data is suddenly a twenty-billion-dollar job.",
+   "callout": [
+    "DATA GUARDS",
+    "$20 BILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}

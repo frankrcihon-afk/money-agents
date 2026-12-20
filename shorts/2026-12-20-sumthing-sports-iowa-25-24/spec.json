@@ -1,0 +1,97 @@
+{
+ "channel": "SumThing Sports",
+ "handle": "@SumThingSports",
+ "tagline": "daily athlete stories",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "slug": "2026-12-20-sumthing-sports-iowa-25-24",
+ "title": "A Fumble Won Iowa Its FIRST Playoff Game?!",
+ "caption": "No. 11 Iowa stunned Tennessee 25-24 on Dec 19, 2026 for its first College Football Playoff win \u2014 Hank Brown fumbled at the 3, recovered it in the end zone with 2:35 left, then Tennessee dropped a walk-in winning touchdown in front of 101,915 fans (USA Today/SI, Dec 19-20). Footage is illustrative stock.\nFollow @SumThingSports for daily athlete stories \u2014 subscribe for more!\n#Shorts #Sports #CollegeFootball #Iowa #CFP",
+ "pin_comment": "Winning a playoff game on your OWN fumble \u2014 luck or destiny? \ud83c\udfc8",
+ "segments": [
+  {
+   "narration": "A fumble just won Iowa its first playoff game.",
+   "callout": [
+    "25-24",
+    "IOWA STUNS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-football-fans-sitting-on-and-standing-near-a-couch-1918/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "DEC 20 REPORT"
+  },
+  {
+   "narration": "Number eleven Iowa beat Tennessee twenty-five to twenty-four.",
+   "callout": [
+    "NO. 11 IOWA",
+    "25-24"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-anxiously-watching-football-1655/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "One hundred one thousand fans watched it happen.",
+   "callout": [
+    "101,915",
+    "FANS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-cheering-soccer-fans-5833/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Hank Brown fumbled at the three-yard line.",
+   "callout": [
+    "FUMBLED",
+    "AT THE 3"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-guys-playing-football-on-a-beach-9725/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Then he recovered it in the end zone.",
+   "callout": [
+    "RECOVERED",
+    "TOUCHDOWN"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-girl-watching-a-football-match-6936/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Tennessee then dropped a walk-in winning touchdown.",
+   "callout": [
+    "DROPPED",
+    "THE WINNER"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-frustrated-fans-watching-a-football-game-3584/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Iowa's first playoff win came by pure chaos.",
+   "callout": [
+    "FIRST CFP WIN",
+    "PURE CHAOS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-football-fans-sitting-on-and-standing-near-a-couch-1918/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  }
+ ]
+}

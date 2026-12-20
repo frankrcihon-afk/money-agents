@@ -1,0 +1,97 @@
+{
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "slug": "2026-12-20-sumthing-travel-haneda-snow",
+ "title": "Snow Just Cancelled Flights at Tokyo Haneda",
+ "caption": "Snow hit Tokyo on Sunday Dec 20, 2026: ANA cancelled 10 evening Haneda flights affecting about 2,300 passengers, JAL cancelled several more, and boards showed roughly a dozen cancellations each direction plus 100+ delayed arrivals (Rising Globe/Nippon TV, Dec 20). Footage is illustrative stock.\nFollow @SumThingTravel for daily travel hacks \u2014 subscribe for more!\n#Shorts #Travel #Flights #Tokyo #Airports",
+ "pin_comment": "Snow in Tokyo cancelling flights \u2014 would you rebook or wait it out? \u2708\ufe0f",
+ "segments": [
+  {
+   "narration": "Snow just cancelled flights at Tokyo Haneda.",
+   "callout": [
+    "HANEDA",
+    "SNOW CHAOS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "SUNDAY DEC 20"
+  },
+  {
+   "narration": "ANA axed ten evening flights in one night.",
+   "callout": [
+    "10 FLIGHTS",
+    "CANCELLED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-forest-covered-in-snow-6321/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "About two thousand three hundred passengers are affected.",
+   "callout": [
+    "2,300",
+    "PASSENGERS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-men-waiting-for-a-flight-1204/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Japan Airlines cancelled several more flights too.",
+   "callout": [
+    "JAL",
+    "ALSO HIT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ben-gurion-airport-5950/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Over one hundred arrivals were running delayed.",
+   "callout": [
+    "100+",
+    "DELAYED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-in-israel-5641/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Even the trains, monorail and buses to the airport slowed right down.",
+   "callout": [
+    "AIRPORT TRAINS",
+    "SLOWED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-curvy-road-in-a-snow-covered-forest-5595/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Check your exact Haneda flight before you leave home.",
+   "callout": [
+    "CHECK BEFORE",
+    "YOU LEAVE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  }
+ ]
+}
