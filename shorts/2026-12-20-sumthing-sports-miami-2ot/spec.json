@@ -1,0 +1,97 @@
+{
+ "channel": "SumThing Sports",
+ "handle": "@SumThingSports",
+ "tagline": "daily athlete stories",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "slug": "2026-12-20-sumthing-sports-miami-2ot",
+ "title": "DOUBLE Overtime?! Miami Survives 35-33",
+ "caption": "No. 7 Miami outlasted No. 10 Texas Tech 35-33 in double overtime in the College Football Playoff first round, Dec 19\u201320, 2026 \u2014 an instant classic at Hard Rock Stadium (HornFootball / StatMuse, Dec 20). Footage is illustrative stock.\nFollow @SumThingSports for daily athlete stories \u2014 subscribe for more!\n#Shorts #Sports #CollegeFootball #Miami #CFP",
+ "pin_comment": "35-33 in DOUBLE overtime \u2014 best playoff game ever? \ud83c\udfc8",
+ "segments": [
+  {
+   "narration": "Double overtime. Two points. Playoff survival.",
+   "callout": [
+    "DOUBLE OT",
+    "35-33"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-football-fans-sitting-on-and-standing-near-a-couch-1918/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "DEC 20 REPORT"
+  },
+  {
+   "narration": "Miami and Texas Tech went to war Saturday night.",
+   "callout": [
+    "MIAMI vs",
+    "TEXAS TECH"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-anxiously-watching-football-1655/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Number seven versus number ten. Nobody blinked.",
+   "callout": [
+    "#7 vs #10",
+    "NOBODY BLINKED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-watching-a-football-game-on-his-tv-2021/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "Regulation was not enough. Neither was one overtime.",
+   "callout": [
+    "NOT ENOUGH",
+    "GO AGAIN"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-frustrated-fans-watching-a-football-game-3584/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "In double overtime, Miami finally escaped, thirty-five thirty-three.",
+   "callout": [
+    "MIAMI ESCAPES",
+    "35-33"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-football-fans-sitting-on-and-standing-near-a-couch-1918/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "An instant classic at Hard Rock Stadium.",
+   "callout": [
+    "INSTANT",
+    "CLASSIC"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-girl-watching-a-football-match-6936/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "Win by two in double OT, or go home. Miami lives.",
+   "callout": [
+    "WIN BY 2",
+    "OR GO HOME"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-standing-and-watching-a-football-match-2721/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}

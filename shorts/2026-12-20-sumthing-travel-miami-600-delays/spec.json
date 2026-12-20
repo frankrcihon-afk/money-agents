@@ -1,0 +1,97 @@
+{
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "slug": "2026-12-20-sumthing-travel-miami-600-delays",
+ "title": "600+ Delays at ONE Airport \u2014 Miami Meltdown",
+ "caption": "Miami International logged 600+ delayed flights and 52 cancellations by Saturday evening Dec 19, 2026 (FlightAware via WSVN), still recovering from Friday weather and a baggage-network outage. Miami-Dade forecast 180,000+ passengers each day Dec 19\u201320 and 3.25M through Jan 4. Footage is illustrative stock.\nFollow @SumThingTravel for daily travel hacks \u2014 subscribe for more!\n#Shorts #Travel #Flights #Airports #Miami",
+ "pin_comment": "600 delays at ONE airport \u2014 are you flying this Christmas week? \u2708\ufe0f",
+ "segments": [
+  {
+   "narration": "Six hundred delays. One airport. One day.",
+   "callout": [
+    "600+ DELAYS",
+    "ONE AIRPORT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "DEC 20 REPORT"
+  },
+  {
+   "narration": "Miami International melted down Saturday evening.",
+   "callout": [
+    "MIAMI",
+    "MELTDOWN"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ben-gurion-airport-5950/720p.mp4",
+   "clip_start": 2,
+   "crop": "left"
+  },
+  {
+   "narration": "FlightAware counted over six hundred delayed flights.",
+   "callout": [
+    "600+ FLIGHTS",
+    "DELAYED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-in-israel-5641/720p.mp4",
+   "clip_start": 3,
+   "crop": "right"
+  },
+  {
+   "narration": "Plus fifty-two cancellations on top of that.",
+   "callout": [
+    "52 FLIGHTS",
+    "CANCELLED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-delta-air-lines-7276/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "Friday weather plus a baggage outage started it.",
+   "callout": [
+    "WEATHER +",
+    "BAGGAGE OUTAGE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-fastening-seat-belt-on-airplane-7278/720p.mp4",
+   "clip_start": 5,
+   "crop": "left"
+  },
+  {
+   "narration": "Now one hundred eighty thousand passengers a day arrive.",
+   "callout": [
+    "180,000",
+    "PER DAY"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 6,
+   "crop": "right"
+  },
+  {
+   "narration": "Christmas week has zero slack. Check your flight now.",
+   "callout": [
+    "ZERO SLACK",
+    "CHECK NOW"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ben-gurion-airport-5950/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}
