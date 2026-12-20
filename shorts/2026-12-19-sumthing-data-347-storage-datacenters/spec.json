@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-19-sumthing-data-347-storage-datacenters",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "347 Storage Units Are Becoming AI DATA CENTERS",
+ "caption": "347 self-storage sites are becoming small, low-latency AI data centers. Prime Group Holdings, the largest US self-storage operator, is partnering with Microsoft; the first site in Marietta, Georgia — approved in August, expected operating later this month — will deliver 18 megawatts of AI inference, with a one-time 30,000-gallon water-and-glycol cooling fill and sound barriers. The full 347-site buildout could take about 10 years, tiny next to SpaceX's planned 6-gigawatt Colossus 3 in Arizona. Source: https://news.dropstab.com/aggregator/e2mb4mpd-firm-plans-to-turn-347-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership Footage is illustrative stock.\nFollow @SumThingData for daily data tips — https://linktr.ee/sumthingdata\n#Shorts #AI #DataAnalysis #DataCenters #Microsoft",
+ "pin_comment": "Would you want an AI data center in a storage unit near you — yes or no? 🏢",
+ "segments": [
+  {
+   "narration": "Three hundred forty-seven storage units, becoming AI data centers. Wait for cooling.",
+   "callout": [
+    "347 STORAGE UNITS",
+    "AI DATA CENTERS?"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-putting-clothes-in-the-warehouse-4939/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "STORAGE → AI"
+  },
+  {
+   "narration": "Prime Group, America's largest self-storage operator, partners with Microsoft.",
+   "callout": [
+    "PRIME GROUP",
+    "+ MICROSOFT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-office-building-1731/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "First site: Marietta, Georgia — approved in August, operating later this month.",
+   "callout": [
+    "MARIETTA, GEORGIA",
+    "THIS MONTH"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-city-building-at-night-4149/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Eighteen megawatts of AI inference, close by for low latency.",
+   "callout": [
+    "18 MEGAWATTS",
+    "LOW LATENCY"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-router-ports-and-cables/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Cooling: a one-time thirty-thousand-gallon water-and-glycol fill, plus sound barriers.",
+   "callout": [
+    "30,000 GALLONS",
+    "ONE-TIME FILL"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-power-cable-connection/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Three hundred forty-seven could take ten years — tiny beside SpaceX's six-gigawatt Colossus Three.",
+   "callout": [
+    "10 YEARS",
+    "vs 6 GIGAWATTS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-room-under-construction-1316/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "So why are three hundred forty-seven storage units becoming AI data centers?",
+   "callout": [
+    "347 UNITS",
+    "WHY?"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-putting-clothes-in-the-warehouse-4939/720p.mp4",
+   "clip_start": 8,
+   "crop": "center"
+  }
+ ]
+}

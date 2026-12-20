@@ -1,0 +1,101 @@
+{
+ "accent": [
+  74,
+  222,
+  128
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "bg": [
+  14,
+  20,
+  32
+ ],
+ "caption": "A dog in a suit reads the news entirely in barks on @barkingnewstv — and #barkingnews has 5,934 videos and 111M views on TikTok. Its Dec 11 “Underwater” report passed 2.5 million plays; 37 creators posted AI versions in 7 days, and a cat rival, Meowing News, exists. 🐶🗞️\nSource: https://remakethetrend.com/trends/barking-news-ai-trend/ (figures read Dec 19, 2026)\nFootage is illustrative stock.\nFollow @SumThingPets for daily funny pet videos!\n#Shorts #Pets #FunnyPets #Dogs #BarkingNews",
+ "channel": "SumThing Pets",
+ "handle": "@SumThingPets",
+ "height": 1280,
+ "pin_comment": "Dog anchor or cat anchor — Barking News or Meowing News? 🐶🐱 Tell us who gets your vote!",
+ "segments": [
+  {
+   "callout": [
+    "DOG ANCHORS",
+    "111 MILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-black-labrador-5769/720p.mp4",
+   "clip_start": 1.5,
+   "crop": "center",
+   "kicker": "BARKING NEWS",
+   "narration": "This dog anchors the news, and its hashtag hit one hundred eleven million views."
+  },
+  {
+   "callout": [
+    "SUIT. DESK.",
+    "ONLY BARKS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-dog-looking-into-the-camera-2211/720p.mp4",
+   "clip_start": 1.5,
+   "crop": "center",
+   "narration": "Barking News is a TikTok channel where a suited dog reads news entirely in barks."
+  },
+  {
+   "callout": [
+    "UNDERWATER",
+    "2.5M PLAYS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-dog-drinks-water-from-a-portable-pet-water-bottle-8512/720p.mp4",
+   "clip_start": 7,
+   "crop": "center",
+   "kicker": "DECEMBER 11",
+   "narration": "Its December eleventh Underwater report passed two point five million plays."
+  },
+  {
+   "callout": [
+    "2.9 MILLION",
+    "LISTED VIEWS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-cute-australian-shepherd-in-the-city-570/720p.mp4",
+   "clip_start": 1.5,
+   "crop": "center",
+   "narration": "Listed versions totaled about two point nine million views on December nineteenth."
+  },
+  {
+   "callout": [
+    "5,934",
+    "VIDEOS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-dog-running-towards-the-camera-6026/720p.mp4",
+   "clip_start": 4,
+   "crop": "center",
+   "kicker": "#BARKINGNEWS",
+   "narration": "The hashtag holds five thousand nine hundred thirty-four videos."
+  },
+  {
+   "callout": [
+    "37 CREATORS",
+    "MEOWING NEWS?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-cute-australian-shepherd-in-the-city-570/720p.mp4",
+   "clip_start": 9,
+   "crop": "center",
+   "narration": "Thirty-seven creators posted A.I. versions in seven days. A cat rival, Meowing News, exists."
+  },
+  {
+   "callout": [
+    "CAT OR DOG?",
+    "111 MILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-black-labrador-5769/720p.mp4",
+   "clip_start": 8,
+   "crop": "center",
+   "narration": "Cat or dog? This dog anchors the news, with one hundred eleven million hashtag views."
+  }
+ ],
+ "slug": "2026-12-19-sumthing-pets-barking-news-111m",
+ "tagline": "daily funny pet videos",
+ "title": "This Dog Anchors the NEWS — 111 MILLION Views",
+ "width": 720
+}
