@@ -1,0 +1,97 @@
+{
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "slug": "2026-12-20-sumthing-travel-west-coast-storm-2488",
+ "title": "2,488 Delays \u2014 West Coast Storm Hits Flights",
+ "caption": "A West Coast storm hit Christmas travel Sunday Dec 20, 2026: 2,488 US flight delays and 185 cancellations by Sunday morning Pacific time, with the FAA warning of possible ground stops at Seattle and San Francisco after noon PT and 45 mph gusts at SFO (The Contrail, Dec 20). Footage is illustrative stock.\nFollow @SumThingTravel for daily travel hacks \u2014 subscribe for more!\n#Shorts #Travel #Flights #Airports #Storm",
+ "pin_comment": "2,488 delays already \u2014 are you flying through the West Coast this week? \u2708\ufe0f",
+ "segments": [
+  {
+   "narration": "Two thousand four hundred eighty-eight flights already delayed.",
+   "callout": [
+    "2,488",
+    "DELAYS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "SUNDAY DEC 20"
+  },
+  {
+   "narration": "A West Coast storm just hit Christmas travel.",
+   "callout": [
+    "WEST COAST",
+    "STORM"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-clouds-in-fanal-madeira-island-4146/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "One hundred eighty-five flights were cancelled by morning.",
+   "callout": [
+    "185",
+    "CANCELLED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ben-gurion-airport-5950/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Seattle and San Francisco face possible ground stops.",
+   "callout": [
+    "GROUND STOPS",
+    "POSSIBLE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-in-israel-5641/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "San Francisco gusts could hit forty-five miles per hour.",
+   "callout": [
+    "45 MPH",
+    "GUSTS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-cloudy-day-in-fanal-madeira-island-3143/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Packed holiday planes mean missed connections wait days.",
+   "callout": [
+    "24\u201348 HOUR",
+    "WAITS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-man-using-phone-at-airport-2719/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Check your flight before you leave for the airport.",
+   "callout": [
+    "CHECK BEFORE",
+    "YOU LEAVE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  }
+ ]
+}

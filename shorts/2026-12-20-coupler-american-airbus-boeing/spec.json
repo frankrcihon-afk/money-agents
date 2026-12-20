@@ -1,0 +1,97 @@
+{
+ "channel": "Coupler & Cockpit",
+ "handle": "@CouplerAndCockpit",
+ "tagline": "daily planes & trains",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  56,
+  189,
+  248
+ ],
+ "accent2": [
+  245,
+  158,
+  11
+ ],
+ "slug": "2026-12-20-coupler-american-airbus-boeing",
+ "title": "American May DITCH Boeing for Airbus?!",
+ "caption": "American Airlines \u2014 whose wide-body fleet is all Boeing \u2014 is reportedly weighing splitting its next long-haul order between the Airbus A350 and Boeing 787 Dreamliner (Speculate, Dec 20, 2026). It expects 137 wide-bodies by end of 2026, including 47 aging 777-200ERs to replace. Footage is illustrative stock.\n\ud83d\ude82\u2708\ufe0f Coupler & Cockpit merch (logo tees, CLEAR TO CROSS, PLANE vs TRAIN): https://app.amazecommerce.com/shop/couplerandcockpit\nSubscribe @CouplerAndCockpit for daily plane & train stories!\n#Shorts #Aviation #Airplanes #Boeing #Airbus",
+ "pin_comment": "American flying AIRBUS wide-bodies \u2014 yes or never? \u2708\ufe0f Merch: https://app.amazecommerce.com/shop/couplerandcockpit",
+ "segments": [
+  {
+   "narration": "American Airlines may ditch Boeing for Airbus.",
+   "callout": [
+    "AMERICAN MAY",
+    "DITCH BOEING"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "DEC 20 REPORT"
+  },
+  {
+   "narration": "Its entire wide-body fleet is Boeing today.",
+   "callout": [
+    "ALL-BOEING",
+    "WIDE-BODIES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-delta-air-lines-7276/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Now it is weighing the Airbus A350 against the Dreamliner.",
+   "callout": [
+    "A350 vs",
+    "787"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-plane-over-manhattan-7270/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "American expects one hundred thirty-seven wide-bodies this year.",
+   "callout": [
+    "137",
+    "WIDE-BODIES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-nature-through-airplane-window-1639/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Forty-seven aging triple-sevens need replacing.",
+   "callout": [
+    "47 JETS",
+    "TO REPLACE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-plane-landing-in-india-3496/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Boeing shares fell four point one percent Monday.",
+   "callout": [
+    "BOEING",
+    "DOWN 4.1%"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-closing-airplane-window-1200/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "One order could split a loyal fleet in two.",
+   "callout": [
+    "ONE ORDER",
+    "TWO RIVALS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  }
+ ]
+}

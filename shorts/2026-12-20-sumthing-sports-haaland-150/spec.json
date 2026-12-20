@@ -1,0 +1,97 @@
+{
+ "channel": "SumThing Sports",
+ "handle": "@SumThingSports",
+ "tagline": "daily athlete stories",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "slug": "2026-12-20-sumthing-sports-haaland-150",
+ "title": "150 in 148 Games \u2014 Haaland Ties Shearer",
+ "caption": "Erling Haaland's brace in Man City's 2-1 win over Hull took him to 150 Premier League goal involvements in just 148 appearances \u2014 equalling Alan Shearer's record as fastest ever \u2014 then 151 total with 127 goals and 24 assists (Reuters, Dec 19-20, 2026). He has scored against all 26 teams he has faced. Footage is illustrative stock.\nFollow @SumThingSports for daily athlete stories \u2014 subscribe for more!\n#Shorts #Sports #PremierLeague #Haaland #ManCity",
+ "pin_comment": "150 involvements in 148 games \u2014 is Haaland already the Premier League GOAT? \u26bd",
+ "segments": [
+  {
+   "narration": "Haaland just tied a record nobody touches.",
+   "callout": [
+    "150 IN",
+    "148 GAMES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-scoring-a-goal-in-a-soccer-match-8415/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "DEC 20 REPORT"
+  },
+  {
+   "narration": "One hundred fifty goal involvements in one hundred forty-eight games.",
+   "callout": [
+    "150",
+    "INVOLVEMENTS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-cheering-soccer-fans-5833/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "That equals Alan Shearer as the fastest ever.",
+   "callout": [
+    "TIES",
+    "SHEARER"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-soccer-match-with-a-view-4337/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "His second goal made it one hundred fifty-one.",
+   "callout": [
+    "151",
+    "TOTAL"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-guys-kick-a-soccer-ball-to-each-other-2441/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "One hundred twenty-seven goals. Twenty-four assists.",
+   "callout": [
+    "127 GOALS",
+    "24 ASSISTS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-playing-with-a-soccer-ball-6539/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "He has scored against all twenty-six teams faced.",
+   "callout": [
+    "26 TEAMS",
+    "ALL SCORED ON"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-goalkeeper-during-a-soccer-match-30/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "City won two-one. Haaland owns the record book.",
+   "callout": [
+    "HAALAND",
+    "OWNS IT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-scoring-a-goal-in-a-soccer-match-8415/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  }
+ ]
+}

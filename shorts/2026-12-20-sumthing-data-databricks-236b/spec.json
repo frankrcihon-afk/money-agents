@@ -1,0 +1,97 @@
+{
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "slug": "2026-12-20-sumthing-data-databricks-236b",
+ "title": "Databricks Just Hit $236 BILLION?!",
+ "caption": "Databricks is raising $4 billion at a $236 billion valuation \u2014 up 24% since August \u2014 after crossing an $8 billion annual revenue run rate (Speculate, Dec 20, 2026). Less than 10% of that revenue comes from reselling AI tokens. Footage is illustrative stock.\nFollow @SumThingData for daily data tips \u2014 subscribe for more!\n#Shorts #AI #Databricks #DataAnalysis #Tech",
+ "pin_comment": "Databricks at $236 BILLION without going public \u2014 smart or scary? \ud83d\udcca",
+ "segments": [
+  {
+   "narration": "A data company just hit two hundred thirty-six billion dollars.",
+   "callout": [
+    "$236 BILLION",
+    "DATABRICKS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "DEC 20 REPORT"
+  },
+  {
+   "narration": "Databricks is raising four billion dollars in new funding.",
+   "callout": [
+    "RAISING",
+    "$4 BILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Its valuation jumped twenty-four percent since August.",
+   "callout": [
+    "UP 24%",
+    "SINCE AUGUST"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-digital-billboard-advertisement-2514/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Revenue already passed eight billion dollars a year.",
+   "callout": [
+    "REVENUE",
+    "$8 BILLION+"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-focused-working-space-1555/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "And under ten percent comes from reselling AI tokens.",
+   "callout": [
+    "UNDER 10%",
+    "AI TOKENS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "The boss says staying private avoids market craziness.",
+   "callout": [
+    "STAYING",
+    "PRIVATE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-puts-the-paper-in-the-printer-machine-4871/720p.mp4",
+   "clip_start": 3,
+   "crop": "right"
+  },
+  {
+   "narration": "Data is the gold. Databricks owns the mine.",
+   "callout": [
+    "DATA IS",
+    "THE GOLD"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}
