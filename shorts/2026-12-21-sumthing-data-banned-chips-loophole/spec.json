@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-21-sumthing-data-banned-chips-loophole",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "BANNED Chips, LEGAL Loophole — Microsoft Named?!",
+ "caption": "Former White House adviser Chris McGuire told 60 Minutes on Dec 20, 2026 that Microsoft, Amazon, Google and Oracle rent advanced AI computing power to Chinese companies from U.S. data centers — legal because the chips never physically enter China, and November rules restricted overseas data centers, not U.S. ones (60 Minutes Dec 20, 2026; Chip Dispatch/Superpower Daily Dec 20, 2026). Footage is illustrative stock.\nFollow @SumThingData for daily data tips — subscribe for more!\n#Shorts #AI #Nvidia #Microsoft #Data",
+ "pin_comment": "Banned chips, legal rental — loophole or smart business? 💻",
+ "segments": [
+  {
+   "narration": "Banned AI chips. A legal loophole. Sixty Minutes just exposed it.",
+   "callout": [
+    "BANNED CHIPS",
+    "LEGAL LOOPHOLE?"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "DEC 20 REPORT"
+  },
+  {
+   "narration": "America banned selling Nvidia's best chips to Chinese companies.",
+   "callout": [
+    "CHIP SALES",
+    "BANNED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "But former official Chris McGuire says the power is rented remotely.",
+   "callout": [
+    "RENTED",
+    "REMOTELY"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-designer-interacts-with-a-chatbot-making-writing-code-8556/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Microsoft, Amazon, Google and Oracle were all named.",
+   "callout": [
+    "MICROSOFT + AMAZON",
+    "GOOGLE + ORACLE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-office-building-1731/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "The chips stay in America. Chinese firms rent the computing power.",
+   "callout": [
+    "CHIPS STAY",
+    "POWER RENTED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-focused-working-space-1555/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "November rules restricted overseas data centers, not U.S. ones.",
+   "callout": [
+    "OVERSEAS RULES",
+    "U.S. GAP"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "And that is the legal loophole behind banned AI chips.",
+   "callout": [
+    "BANNED CHIPS",
+    "LEGAL LOOPHOLE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  }
+ ]
+}

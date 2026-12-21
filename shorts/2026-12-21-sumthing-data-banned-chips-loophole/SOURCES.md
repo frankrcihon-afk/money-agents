@@ -1,0 +1,8 @@
+# Sources
+VIRAL-TREND: 60 Minutes Dec 20, 2026 segment — former White House adviser Chris McGuire said Microsoft, Amazon, Google and Oracle rent advanced AI computing power to Chinese companies from U.S. data centers; legal loophole because chips never physically enter China; November 2026 rules restricted overseas data centers, not U.S. ones. Sources: 60 Minutes Dec 20, 2026 via Chip Dispatch https://chipdispatch.com/articles/microsoft-amazon-google-rent-ai-compute-to-china-ex-official-says and Superpower Daily https://superpowerdaily.com/posts/60-minutes-highlights-u-s-cloud-access-gap-in-china-chip-restrictions (both Dec 20, 2026).
+
+Former White House adviser Chris McGuire told 60 Minutes on Dec 20, 2026 that Microsoft, Amazon, Google and Oracle rent advanced AI computing power to Chinese companies from U.S. data centers — legal because the chips never physically enter China, and November rules restricted overseas data centers, not U.S. ones (60 Minutes Dec 20, 2026; Chip Dispatch/Superpower Daily Dec 20, 2026). Footage is illustrative stock.
+Follow @SumThingData for daily data tips — subscribe for more!
+#Shorts #AI #Nvidia #Microsoft #Data
+
+Clips: Coverr (license-safe) — https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4, https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/720p.mp4, https://cdn.coverr.co/videos/coverr-a-designer-interacts-with-a-chatbot-making-writing-code-8556/720p.mp4, https://cdn.coverr.co/videos/coverr-office-building-1731/720p.mp4, https://cdn.coverr.co/videos/coverr-focused-working-space-1555/720p.mp4, https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4, https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4
