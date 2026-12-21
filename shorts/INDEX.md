@@ -1487,3 +1487,6 @@ Fleet 133 subs (was 89 Dec 13): Coupler 66, Sports 24, Travel 13, Math 9, Data 8
 
 ## Dec 21, 2026 — hourly big-creator sweep (2:52–2:56 PM ET)
 - No new uploads, 0 comments posted: all 8 creators' baselines still newest (MrBeast _ZUqEla8nko 2d, MrBeast Gaming LSKR1NUtAM4 2d, Stokes 9ByxvyTdgew 2d, Mark Rober C57hGV_qovw 5d, Ryan k_bIJIvZZoQ 2w, Dude Perfect 3smXu_QkcXU ~20h, Zach King FcVn_x53ujo ~3h, Airrack RQ5LAvNKGrE 3w). Hourly top-up: only last-24h uploads Zach King FcVn_x53ujo + Dude Perfect 3smXu_QkcXU, both already commented on by all eight fleet channels; Dude Perfect SE2Fa0pj0xA outside 24h window — no eligible top-up. Dec 21 silly: all eight 3/3 at cap. All 16 tabs loaded, no bot block.
+
+## Dec 21, 2026 — big-creator back-catalog (~3:41 PM ET)
+- 0 posted: no silly headroom left — all eight fleet channels (SumThing Data, Coupler & Cockpit, InkSprocket, SumThing Math, SumThing Travel, SumThing Sports, SumThing Pets, SumThing ASMR) already at today's 3/3 silly cap (Coupler filled by the 12:42 PM peak run; confirmed in the 1:53 PM and 2:52 PM hourly sweeps). New uploads outrank back-catalog, so this run stood down. Back-catalog rotation unchanged (next: Mark Rober).
