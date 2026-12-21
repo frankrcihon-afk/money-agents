@@ -160,3 +160,74 @@ All 11 tests checked are RUNNING, watch-time share "—" on every variant, no wi
 
 ### ONE adjustment for next week
 **Bridge every Short to a broadly viral subject/record (the Coupler Big Boy model) — famous machine/person/film + one huge number in frame 1 and title — and cut niche-only tutorial/product-news topics, especially on Data** (67 avg views over 52 Shorts; its best was the bridged MrBeast-numbers Short). Fewer, bigger-subject Shorts beat volume in a narrow niche; Math (695 avg on 19) and Travel (598 on 47) prove the per-Short average, not the count, drives subs. Same builds must carry the weakest-metric fixes: Shorts frame-1 open loop + seamless loop ending to lift stayed-to-watch/avg % toward 80%, and Saturday long-form thumbnails that add the missing piece (never echo the title) with the payoff in the first 5 seconds to lift CTR off 0% and retention toward 50%.
+
+## Sunday Review — Week 3 (Dec 14–20, 2026)
+Read Sun Dec 20, 2026, 7:40–8:00 PM ET from YouTube Studio (dashboard/Content/per-video Analytics/Test & compare) + other platforms 7:59–8:00 PM. Read-only; concurrent 7:06 PM sweep + 7:20 PM Shorts runs were active — several Shorts published "just now" during the read, Math gained a Dec 20 Short between reads, Pets went 4→5 subs during the run. Counts are as-read and will have moved. Note: channels published heavily Dec 14–18 despite the Dec 14 pause note in memory (432 Shorts tallied this week).
+
+### Subscribers + views (Studio)
+| Channel | Subs (was Dec 13) | Views last 28d | Watch hrs 28d | Shorts stayed-to-watch 28d |
+|---|---|---|---|---|
+| Coupler & Cockpit | 66 (40) | 79.3K | 221.3 | 43.8% |
+| SumThing Sports | 24 (16) | 56.8K | 179.9 | 43.5% |
+| SumThing Travel | 13 (11) | 41.5K | 103.8 | 36.9% |
+| SumThing Math | 9 (8) | 22.2K | 57.4 | 41.9% |
+| SumThing Data | 8 (9) | 12.6K | 35.0 | 27.9% |
+| InkSprocket | 6 (2) | 16.7K | 40.6 | 34.0% |
+| SumThing Pets | 5 (1; 4 at first read) | 2.6K | 4.8 | 23.1% |
+| SumThing ASMR | 2 (2) | 113 | 0.3 | 27.6% |
+| **Fleet** | **133** (was 89 Dec 13, 8 Dec 7) | | | |
+
+### Dec 14–20 publications (Content list sums at read time)
+| Channel | Shorts (n) | Week views | Avg/Short (approx) | Long-forms (n) |
+|---|---|---|---|---|
+| Coupler & Cockpit | 158* | 27,747 (27,440 Shorts + 307 long) | ~174 | 11 |
+| SumThing Sports | 78 | 19,212 | ~246 | 2 |
+| InkSprocket | 21 | 8,594 | ~409 | 0 |
+| SumThing Math | 20 (21 by 7:55 PM) | 5,105 (5,106) | ~255 | 0 |
+| SumThing Travel | 73 | 3,882 | ~53 | 1 |
+| SumThing Data | 78 | 3,530 | ~45 | 1 |
+| SumThing Pets | 3 | 1,243 | ~414 | 0 |
+| SumThing ASMR | 1 | 0 | 0 | 0 |
+| **Fleet** | **432** | **~69,313** | **~160** | **15** |
+\* Coupler tally is date-sorted and likely undercounts: views-sort showed Dec 14 Shorts (Blue Angels G-Suit 1,225; "18 inches…" 1,069) absent from the date-sorted pages traversed. Treat Coupler week count/sum as incomplete, not exact. Averages for channels other than Coupler divide total week views (incl. long-form) by Shorts count — approximate.
+
+### Week's ranking (Shorts by views)
+- **Top Short overall: Coupler & Cockpit "Wait… The A350 Cockpit Has NO Windshield Wiper?!" — 1,799 (Dec 18).** Top per channel: Sports 12-1 49ers 1,388 (Dec 14) · InkSprocket "$237M Lost…" 1,123 (Dec 18) · Math 2027-prime 993 (Dec 17) · Pets hamburger 853 (Dec 19) · Data "AI 'Cured' Diabetes…" 607 (Dec 18) · Travel Coldest Town 478 (Dec 16) · ASMR fireplace 0 (Dec 19, only Short).
+- **Top format: Big Boy model, fewer-and-bigger** — InkSprocket (~409 avg on 21), Pets (~414 on 3) and Math (~255 on 20) posted least and averaged most; Coupler/Sports famous-machine/record subjects own the top two Shorts and 44 of 44 net new subs are mostly theirs (Coupler +26, Sports +8).
+- **Bottom format: high-volume niche/news churn** — Data 78 Shorts at ~45 avg (subs actually fell 9→8; lowest "The Excel Formula That Catches Duplicate Charges" 0 views, Dec 17, settled) and Travel 73 at ~53 avg. ASMR's single fireplace Short sat at 0 views. Volume without a famous subject again did not compound — same verdict as Week 2, now on 151 Data+Travel Shorts.
+- Shorts retention read: latest-video avg % viewed Math 40.0%, InkSprocket Zootopia 45.4%, Pets Dog 43.5% — all far under the 80% target; stayed-to-watch 23.1% (Pets) to 43.8% (Coupler), Data lowest of established channels at 27.9%.
+
+### Long-form CTR & retention (targets: CTR 5%+, avg % viewed 50%+)
+Dec 19 four + Sports Dec 16 (Analytics, since published):
+| Video | Views | CTR (impr.) | Avg view | % viewed |
+|---|---|---|---|---|
+| Data "100,000 Rows…" Dec 19 (TndjNOBb6l4) | 0 | 0.0% (101) | 0:00 / 2:28 | 0% |
+| Coupler Big Boy Dec 19 (41rUoccKHVs) | 8 | 0.6% (510) | 0:35 / 2:21 | 24% |
+| Coupler $17 plane ticket Dec 19 (g2nuxHso3Tc) | 19 | 0.9% (~1.1K) | 2:33 / 8:10 | 31% |
+| Travel Denver airport Dec 19 (e9LqSzxVJlQ) | 6 | 0.9% (581) | 1:08 / 2:49 | 40% |
+| Sports comebacks Dec 19 (79kpKmuEseo) | 0 | 0.0% (39) | 0:00 / 2:46 | 0% |
+| Sports "149–0" Dec 16 (gso56TfZv2M) | 21 | 0.6% (996) | 0:18 / 9:14 | 3% |
+Coupler published 11 long-forms this week (307 views total); CTR/retention for the other 9 not read — blank, not estimated. InkSprocket/Math Saturday long-forms were daily-limit blocked Dec 19 (files ready, retry pending); Pets/ASMR no long-form.
+Dec 12 six update: Data KPI 3 views, 0.0% CTR (74), 0% viewed · Coupler NYC–Boston 10, 0.0% (230), 0% · InkSprocket Pip 6, 2.4% (42), 19% · Math 10 tricks 9, 4.7% (64), 26% · Travel Amsterdam 4, 0.0% (88), 0% · Sports walk-ons 2, 0.0% (76), 0%.
+- **Weakest metric of the week: long-form CTR, third week running — every Dec 19 long-form at 0.0–0.9% (target 5%+), four of Dec 12 six still 0.0%.** Playbook fix: title+thumbnail as one unit, thumbnail adds the missing piece and never echoes the title, one huge focal number/object readable at phone size. Second-weakest: retention — Sports "149–0" 3% (0:18 of 9:14); no Dec 19 long-form cleared 50% (best Travel 40%). Fix: payoff/result in first 5 seconds, open loop, re-hook every 30–45s; shorter runtime until retention proves out.
+
+### Thumbnail Test & compare
+- **Earlier seven tests ALL ENDED Dec 19–20 with NO winner declared and watch-time share "—" on every variant** (Data Dec 3/5/6, Travel Dec 5/6, Sports Dec 5/6). No winning angle (number/stat vs pain point vs payoff) can be named — impressions/views were too low for YouTube to call any of them. Do not lean thumbnails on a guess; the binding constraint is CTR/impressions, not variant choice.
+- Dec 12 tests still RUNNING (~5d 15–17h left), shares "—": Data KPI ("SEE EVERYTHING AT ONCE" / "5 KPIs ZERO SCROLLING" / "THAT EASY?!"), Coupler NYC–Boston ("DOOR TO DOOR" / "3H30M FLAT" / "NO WAY?!"), Travel Amsterdam ("100KM" / "1500 BRIDGES" / "WAIT REALLY"), Sports walk-ons ("NO SCHOLARSHIP NO PROBLEM" / "0 OFFERS 6 RINGS" / "HE WALKED ON?!"). InkSprocket Pip + Math: no test (unverified).
+- Dec 19 tests RUNNING: Data pandas ("MESSY IN CLEAN OUT" / "$191.6M FOUND IN THE MESS" / "THAT FAST?!", ~12d 16h left); Coupler Big Boy, Coupler $17 ticket, Travel Denver, Sports comebacks (variant texts not read). 6 of Coupler's 11 week long-forms flagged test-running. No test started/stopped/swapped (read-only).
+
+### Other platforms (read Dec 20, 7:59–8:00 PM ET)
+- Instagram @couplerandcockpit: NOT READ — signed out, redirected to login; login not attempted (parked logins). @sumthingdata not checked (suspended/selfie wall, Frank-only).
+- Facebook Coupler & Cockpit Page: NOT READ — signed out (one-tap Continue not used); Page status/followers unconfirmed, nothing reactivated.
+- TikTok @coupler.and.cockpit: PARKED per Dec 20 playbook — not opened.
+- X @sumthingdata: NOT REACHABLE — HTTP 403 on one public check, no retries.
+- LinkedIn SumThing Data page: REACHED signed-in — 1 follower; last 7d: 17 search appearances (+325%), 1 post impression, 0 visitors, 0 new followers.
+- Reddit: u/sumthingdata and r/sumthingdata both "couldn't find" — neither exists publicly as read.
+
+### Monetization progress (MONETIZATION.md thresholds, per channel — not fleet-summed)
+- **Closest: Coupler & Cockpit YouTube Partner expanded subs 66/500 = 13.2%** (was 8.0%).
+- **Second-closest: SumThing Sports subs 24/500 = 4.8%** (was 3.2%). Next: Coupler Shorts/views 79.3K (28d) / 3M in 90d = ~2.6% (28d proxy; 90-day figure not read).
+- Instagram/Facebook/TikTok/X/Reddit: no reachable counts this week, 0 measurable progress.
+
+### ONE adjustment for next week
+**Cut the churn, keep the subject: cap Data and Travel Shorts volume and put every slot on a Big Boy-model subject (famous machine/person/film + one huge number, frame-1 open loop, seamless loop ending) — the fewer-and-bigger channels (InkSprocket ~409 avg, Pets ~414, Math ~255) out-averaged Data (~45 on 78) and Travel (~53 on 73) by 5–9x, and Coupler+Sports' famous-subject Shorts delivered 34 of 44 net new subs.** Same builds carry the weakest-metric fix: Saturday long-form title+thumbnail as one unit (thumbnail adds the missing piece, never echoes the title, one huge focal number) with payoff in the first 5 seconds, since CTR stayed 0.0–0.9% and all seven finished thumbnail tests ended winnerless for lack of impressions. ASMR needs a new trigger format or fewer, stronger posts — its one Short got 0 views.
