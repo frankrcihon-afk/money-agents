@@ -1430,3 +1430,15 @@ Fleet 133 subs (was 89 Dec 13): Coupler 66, Sports 24, Travel 13, Math 9, Data 8
 
 ## Dec 21, 2026 — hourly big-creator sweep (10:52–10:57 AM ET)
 - No new uploads, 0 comments posted: all 8 creators' baselines still newest (MrBeast _ZUqEla8nko 1d, MrBeast Gaming LSKR1NUtAM4 1d, Stokes 9ByxvyTdgew 2d, Mark Rober C57hGV_qovw 4d, Ryan k_bIJIvZZoQ 2w, Dude Perfect 3smXu_QkcXU 16h, Zach King Zos0Yw-KlnM 1d, Airrack RQ5LAvNKGrE 3w). Hourly top-up: only last-24h uploads Dude Perfect 3smXu_QkcXU (16h) + SE2Fa0pj0xA (21h), both already commented on by all eight fleet channels — no eligible top-up. Dec 21 silly unchanged: Coupler 1/3, other seven 2/3. All 16 tabs loaded, signed in, no bot block. Final active channel SumThing ASMR (@SumThingASMRHQ).
+
+## Dec 21, 2026 — hourly big-creator sweep (11:52 AM–12:08 PM ET)
+- 1 NEW upload: Zach King Short FcVn_x53ujo "the last time he was invited on a podcast…." (~24m old at 11:58 AM ET, above baseline Zos0Yw-KlnM). 8 SILLY posted, one from each fleet channel, active channel verified before each, all verified visible under correct handles, no links/self-promo. Other 7 creators: no new uploads vs baselines (MrBeast _ZUqEla8nko 1d, MrBeast Gaming LSKR1NUtAM4 1d, Stokes 9ByxvyTdgew 2d, Mark Rober C57hGV_qovw 4d, Ryan k_bIJIvZZoQ 2w, Dude Perfect 3smXu_QkcXU ~17h, Airrack RQ5LAvNKGrE 3w). Hourly top-up: only other last-24h uploads Dude Perfect 3smXu_QkcXU + SE2Fa0pj0xA, both already commented on by all eight — no eligible top-up. Dec 21 silly now: Coupler 2/3, other seven 3/3 (at cap). All 16 tabs loaded, signed in, no bot block. Final active channel SumThing Pets (@SumThingPets).
+  - Zach King — "the last time he was invited on a podcast…." — https://www.youtube.com/shorts/FcVn_x53ujo
+    - SILLY — SumThing ASMR: "Oddly satisfying how calm Zach stays while the whole room flips — “that kind of happens” might be the most relaxing explanation for gravity breaking."
+    - SILLY — SumThing Data: "One handshake, two microphones, and suddenly the floor is doing the interview. The numbers on that seating chart are not seating-charting."
+    - SILLY — Coupler & Cockpit: "That handshake had the energy of a train switching tracks mid-journey — one second you're at the mic, next second gravity rerouted the whole podcast."
+    - SILLY — InkSprocket: "This is pure cartoon logic: shake hands, flip the room, land on the floor like the background just got redrawn upside down."
+    - SILLY — SumThing Math: "He went from guest chair to floor in under three seconds, so technically that's a 100% drop in altitude and a 0% drop in podcast confidence."
+    - SILLY — SumThing Travel: "Worst layover ever: boarded at the microphone, got rerouted to the floor, and Zach acted like that was the scheduled destination."
+    - SILLY — SumThing Sports: "That handshake was an Olympic dismount in disguise — full rotation, stuck the landing on the floor, and still asked for a score."
+    - SILLY — SumThing Pets: "The host ended up on the floor like a cat who misjudged a jump, except Zach just said “that kind of happens” instead of pretending it was intentional."
