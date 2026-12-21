@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-20-sumthing-data-ramp-78b",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "This Expense App Is Worth $78 BILLION?!",
+ "caption": "Ramp raised $3 billion at a $78 billion valuation \u2014 its third raise of 2026, after $44B in June and $60B in October. It expects over $2.5B annualized revenue, $350B+ purchase volume and 100,000 customers (Ramp/PRNewswire, Dec 16, 2026). Footage is illustrative stock.\nFollow @SumThingData for daily data tips \u2014 subscribe for more!\n#Shorts #Fintech #Ramp #Data #Business",
+ "pin_comment": "$78 BILLION for an expense app \u2014 genius or bubble? \ud83d\udcca",
+ "segments": [
+  {
+   "narration": "Seventy-eight billion dollars. For an expense app.",
+   "callout": [
+    "$78 BILLION",
+    "EXPENSE APP"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-giving-cashier-a-credit-card-9719/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "DEC 20 REPORT"
+  },
+  {
+   "narration": "Ramp just raised three billion more dollars.",
+   "callout": [
+    "RAISED",
+    "$3 BILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "That is its third giant raise this year alone.",
+   "callout": [
+    "THIRD RAISE",
+    "THIS YEAR"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-focused-working-space-1555/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "June: forty-four billion. October: sixty billion.",
+   "callout": [
+    "$44B \u2192 $60B",
+    "IN MONTHS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-a-man-using-a-wireless-mouse-8923/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "One hundred thousand businesses now use it.",
+   "callout": [
+    "100,000",
+    "CUSTOMERS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-designer-interacts-with-a-chatbot-making-writing-code-8556/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Over three hundred fifty billion in purchases yearly.",
+   "callout": [
+    "$350 BILLION",
+    "PURCHASES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-setting-up-apple-pay-923/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "And that is how an expense app hit seventy-eight billion.",
+   "callout": [
+    "$78 BILLION",
+    "HOW?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-giving-cashier-a-credit-card-9719/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  }
+ ]
+}

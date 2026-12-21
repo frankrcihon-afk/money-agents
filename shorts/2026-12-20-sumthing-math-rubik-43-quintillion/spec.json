@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-20-sumthing-math-rubik-43-quintillion",
+ "channel": "SumThing Math",
+ "handle": "@SumThingMath",
+ "tagline": "daily math tricks",
+ "bg": [
+  76,
+  29,
+  149
+ ],
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "title": "43 QUINTILLION Ways \u2014 Solved in 20 Moves?!",
+ "caption": "A 3x3 Rubik's Cube has exactly 43,252,003,274,489,856,000 reachable positions \u2014 about 43 quintillion \u2014 yet every one can be solved in 20 moves or fewer (Radboud University mathematics). Footage is illustrative stock.\nFollow @SumThingMath for daily math tricks \u2014 subscribe for more!\n#Shorts #Math #RubiksCube #MathTricks #Puzzle",
+ "pin_comment": "43 quintillion scrambles, 20 moves max \u2014 can YOU solve one? \ud83e\udde9",
+ "segments": [
+  {
+   "narration": "Forty-three quintillion scrambles. One tiny cube.",
+   "callout": [
+    "43 QUINTILLION",
+    "SCRAMBLES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-playing-with-a-rubik-s-cube-9064/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "VIRAL MATH"
+  },
+  {
+   "narration": "That is every reachable Rubik's Cube position.",
+   "callout": [
+    "EVERY",
+    "POSITION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-girl-playing-with-a-rubik-s-cube-6259/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Eight corners. Twelve edges. Astronomical math.",
+   "callout": [
+    "8 CORNERS",
+    "12 EDGES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-trying-to-solve-a-rubik-s-cube-3065/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "The exact number has twenty digits.",
+   "callout": [
+    "20 DIGITS",
+    "EXACTLY"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-drawing-a-cube-1525/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Yet no scramble needs over twenty moves.",
+   "callout": [
+    "MAX",
+    "20 MOVES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-playing-with-a-rubik-s-cube-9064/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Mathematicians proved that limit in twenty ten.",
+   "callout": [
+    "PROVED",
+    "2010"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-is-typing-something-on-the-whiteboard-426/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "And that is how forty-three quintillion fits in twenty moves.",
+   "callout": [
+    "43 QUINTILLION",
+    "20 MOVES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-playing-with-a-rubik-s-cube-9064/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  }
+ ]
+}

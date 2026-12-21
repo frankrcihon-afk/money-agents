@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-20-coupler-eurostar-hack",
+ "channel": "Coupler & Cockpit",
+ "handle": "@CouplerAndCockpit",
+ "tagline": "daily planes & trains",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  56,
+  189,
+  248
+ ],
+ "accent2": [
+  245,
+  158,
+  11
+ ],
+ "title": "Eurostar Just Admitted a HACK Before Christmas",
+ "caption": "Eurostar disclosed on Dec 20, 2026 a Dec 17 security incident at a supplier that may have exposed names, emails, travel dates, routes, booking references and seat numbers \u2014 no payment info, passport details or passwords (Reuters via Cybersecurity News, Dec 20, 2026). Footage is illustrative stock.\n\ud83d\ude82\u2708\ufe0f Coupler & Cockpit merch (logo tees, CLEAR TO CROSS, PLANE vs TRAIN): https://app.amazecommerce.com/shop/couplerandcockpit\nSubscribe @CouplerAndCockpit for daily plane & train stories!\n#Shorts #Trains #Eurostar #Railways #Travel",
+ "pin_comment": "Would a hack like this stop you riding Eurostar at Christmas? \ud83d\ude82 Merch: https://app.amazecommerce.com/shop/couplerandcockpit",
+ "segments": [
+  {
+   "narration": "Eurostar just admitted a hack. Days before Christmas.",
+   "callout": [
+    "EUROSTAR",
+    "HACKED?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-moving-train-6272/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "DEC 20 DISCLOSURE"
+  },
+  {
+   "narration": "It happened December seventeenth, at a supplier.",
+   "callout": [
+    "DEC 17",
+    "SUPPLIER BREACH"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-hoboken-station-946/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Names, emails and booking details may be exposed.",
+   "callout": [
+    "BOOKING DETAILS",
+    "EXPOSED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-crowded-subway-in-new-york-8207/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Even your route and seat number could leak.",
+   "callout": [
+    "ROUTE + SEAT",
+    "COULD LEAK"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-berlin-underground-train-7268/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "But no payments, passports or passwords were taken.",
+   "callout": [
+    "NO PAYMENTS",
+    "NO PASSWORDS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-blue-subway-departing-5836/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Eurostar warns: watch for fake journey messages.",
+   "callout": [
+    "WATCH FOR",
+    "FAKE MESSAGES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-berlin-subway-station-8260/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "And that is the hack Eurostar admitted before Christmas.",
+   "callout": [
+    "BEFORE",
+    "CHRISTMAS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-moving-train-6272/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  }
+ ]
+}

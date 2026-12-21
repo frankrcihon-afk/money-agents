@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-20-sumthing-sports-ravens-steelers-tie",
+ "channel": "SumThing Sports",
+ "handle": "@SumThingSports",
+ "tagline": "daily athlete stories",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "title": "13-13 TIE \u2014 Ravens Eliminated by NOBODY Winning?!",
+ "caption": "The Ravens and Steelers tied 13-13 in overtime on Dec 20, 2026 \u2014 eliminating Baltimore from the playoffs. Baltimore went 0-for-13 on third down with 10 penalties (BaltimoreRavens.com, Dec 20, 2026). Footage is illustrative stock.\nFollow @SumThingSports for daily athlete stories \u2014 subscribe for more!\n#Shorts #Sports #NFL #Ravens #Steelers",
+ "pin_comment": "Eliminated by a TIE \u2014 is that the worst way to miss the playoffs? \ud83c\udfc8",
+ "segments": [
+  {
+   "narration": "Thirteen thirteen. Nobody won. Baltimore is out.",
+   "callout": [
+    "13-13 TIE",
+    "RAVENS OUT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-anxiously-watching-football-1655/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "DEC 20 FINAL"
+  },
+  {
+   "narration": "The Ravens and Steelers tied in overtime today.",
+   "callout": [
+    "OVERTIME",
+    "TIE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-football-fans-sitting-on-and-standing-near-a-couch-1918/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "That tie officially eliminated Baltimore.",
+   "callout": [
+    "BALTIMORE",
+    "ELIMINATED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-frustrated-fans-watching-a-football-game-3584/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Zero for thirteen on third down. Zero.",
+   "callout": [
+    "0-FOR-13",
+    "THIRD DOWN"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-standing-and-watching-a-football-match-2721/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Ten penalties for seventy-five yards too.",
+   "callout": [
+    "10 PENALTIES",
+    "75 YARDS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-girl-watching-a-football-match-6936/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "They allowed thirteen points and still went home.",
+   "callout": [
+    "13 POINTS",
+    "ALLOWED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-watching-a-football-game-on-his-tv-2021/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "And that is how nobody winning eliminated Baltimore.",
+   "callout": [
+    "NOBODY WON",
+    "RAVENS OUT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-anxiously-watching-football-1655/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  }
+ ]
+}
