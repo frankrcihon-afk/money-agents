@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-21-sumthing-data-blackstone-5b",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "$5 BILLION for 13 Data Centers?!",
+ "caption": "Blackstone Digital Infrastructure Trust completed a $5 billion acquisition of 13 newly built data centers in Indiana and Mississippi with 647 megawatts of IT power, fully leased to Amazon Data Services on a 12-year weighted average term with 2.75% annual rent increases (press release / 8-K, Dec 21, 2026; $1.9 billion IPO proceeds contributed at closing Dec 18). Footage is illustrative stock.\nFollow @SumThingData for daily data tips \u2014 subscribe for more!\n#Shorts #AI #DataCenters #Blackstone #Amazon",
+ "pin_comment": "$5 billion for 13 data centers \u2014 is AI infrastructure the new real estate? \ud83d\udcbb",
+ "segments": [
+  {
+   "narration": "Five billion dollars. Thirteen data centers. One giant Amazon lease.",
+   "callout": [
+    "$5 BILLION",
+    "13 DATA CENTERS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "DEC 21 DEAL"
+  },
+  {
+   "narration": "Blackstone just closed the deal in Indiana and Mississippi.",
+   "callout": [
+    "BLACKSTONE",
+    "CLOSES BIG"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-office-building-1731/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Together they pack six hundred forty seven megawatts of power.",
+   "callout": [
+    "647 MEGAWATTS",
+    "OF POWER"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Amazon Data Services leases both campuses in full.",
+   "callout": [
+    "AMAZON LEASES",
+    "EVERYTHING"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-designer-interacts-with-a-chatbot-making-writing-code-8556/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "The average lease runs twelve years, rent rising yearly.",
+   "callout": [
+    "12-YEAR LEASE",
+    "RENT UP 2.75%"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-focused-working-space-1555/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "AI does not just need chips. It needs buildings and electricity.",
+   "callout": [
+    "AI NEEDS",
+    "POWER + BUILDINGS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "And that is how thirteen buildings reached five billion dollars.",
+   "callout": [
+    "$5 BILLION",
+    "13 DATA CENTERS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  }
+ ]
+}
