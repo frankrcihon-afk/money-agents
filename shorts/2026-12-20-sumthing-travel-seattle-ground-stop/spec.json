@@ -1,0 +1,97 @@
+{
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "slug": "2026-12-20-sumthing-travel-seattle-ground-stop",
+ "title": "Snow Just STOPPED Seattle Flights Cold",
+ "caption": "The FAA put a ground stop on Seattle-bound flights Sunday afternoon Dec 20, 2026 for snow and ice at Sea-Tac, with Delta at 37 cancellations and SkyWest at 44; Delta's waiver covers Dec 20-21 travel rebooked by Dec 24 (FAA Advisory 086 / TheTravel, Dec 20). Footage is illustrative stock.\nFollow @SumThingTravel for daily travel hacks \u2014 subscribe for more!\n#Shorts #Travel #Flights #Seattle #Airports",
+ "pin_comment": "Snow ground-stopped Seattle the Sunday before Christmas \u2014 would you rebook or risk it? \u2708\ufe0f",
+ "segments": [
+  {
+   "narration": "Snow just stopped Seattle flights cold.",
+   "callout": [
+    "SEATTLE",
+    "GROUND STOP"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-forest-covered-in-snow-6321/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "DEC 20 REPORT"
+  },
+  {
+   "narration": "The FAA halted planes bound for Sea-Tac on Sunday afternoon.",
+   "callout": [
+    "FAA",
+    "HALTED FLIGHTS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Snow and ice made arrivals stack up fast.",
+   "callout": [
+    "SNOW + ICE",
+    "AT SEA-TAC"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-curvy-road-in-a-snow-covered-forest-5595/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Delta cancelled thirty-seven flights there.",
+   "callout": [
+    "DELTA",
+    "37 CANCELLED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-delta-air-lines-7276/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "SkyWest cancelled forty-four more.",
+   "callout": [
+    "SKYWEST",
+    "44 CANCELLED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Delta lets you rebook free for travel through Christmas Eve.",
+   "callout": [
+    "FREE REBOOK",
+    "BY DEC 24"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-man-using-phone-at-airport-2719/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Check your flight before snow checks you.",
+   "callout": [
+    "CHECK FIRST",
+    "SEATTLE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-forest-covered-in-snow-6321/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  }
+ ]
+}

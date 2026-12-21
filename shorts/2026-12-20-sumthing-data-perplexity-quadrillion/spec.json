@@ -1,0 +1,97 @@
+{
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "slug": "2026-12-20-sumthing-data-perplexity-quadrillion",
+ "title": "1 QUADRILLION Tokens \u2014 Perplexity Hit $35 BILLION",
+ "caption": "Perplexity says it processed over 1 quadrillion tokens this year and closed a round at a $35 billion valuation with substantial Nvidia backing \u2014 revenue up 4.5x, enterprise 48% of revenue including 52 of the Fortune 100 (TechCrunch, Dec 14, 2026). Footage is illustrative stock.\nFollow @SumThingData for daily data tips \u2014 subscribe for more!\n#Shorts #AI #Perplexity #Data #Tech",
+ "pin_comment": "1 QUADRILLION tokens and a $35 BILLION valuation \u2014 is Perplexity worth it? \ud83d\udcca",
+ "segments": [
+  {
+   "narration": "One quadrillion tokens. That is not a typo.",
+   "callout": [
+    "1 QUADRILLION",
+    "TOKENS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "DEC 20 REPORT"
+  },
+  {
+   "narration": "Perplexity processed that many this year alone.",
+   "callout": [
+    "PERPLEXITY",
+    "DID THAT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-designer-interacts-with-a-chatbot-making-writing-code-8556/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "It just closed funding at thirty-five billion dollars.",
+   "callout": [
+    "$35 BILLION",
+    "VALUATION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Nvidia backed the round in a big way.",
+   "callout": [
+    "NVIDIA",
+    "BACKED IT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-digital-billboard-advertisement-2514/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Revenue grew four and a half times in a year.",
+   "callout": [
+    "REVENUE",
+    "UP 4.5X"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-focused-working-space-1555/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Fifty-two Fortune one hundred firms now pay it.",
+   "callout": [
+    "52 OF",
+    "FORTUNE 100"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-a-man-using-a-wireless-mouse-8923/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Search became work \u2014 one quadrillion tokens at a time.",
+   "callout": [
+    "1 QUADRILLION",
+    "TOKENS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}
