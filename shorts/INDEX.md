@@ -1341,3 +1341,10 @@ Fleet 133 subs (was 89 Dec 13): Coupler 66, Sports 24, Travel 13, Math 9, Data 8
 
 ## Dec 20, 2026 — hourly big-creator sweep (11:52 PM ET–12:01 AM ET Dec 21)
 - No new uploads, 0 comments posted: all 8 creators' baselines still newest (MrBeast _ZUqEla8nko 1d, MrBeast Gaming LSKR1NUtAM4 1d, Stokes 9ByxvyTdgew 1d, Mark Rober C57hGV_qovw 4d, Ryan k_bIJIvZZoQ 2w, Dude Perfect 3smXu_QkcXU 5h, Zach King Zos0Yw-KlnM 1d, Airrack RQ5LAvNKGrE 3w). Hourly top-up: only last-24h uploads Dude Perfect 3smXu_QkcXU (5h) + SE2Fa0pj0xA (10h), both skipped due cap earlier Dec 20; all eight fleet channels at Dec 20 silly cap 3/3, no top-up — both eligible Dec 21 while within 24h. All 16 tabs loaded, signed-in UI visible, no bot block.
+
+## Dec 21, 2026 — hourly big-creator sweep (12:52–1:22 AM ET)
+- No new uploads vs baselines on any of the 8 watched creators. Hourly-sweep top-up: only last-24h uploads Dude Perfect 3smXu_QkcXU (6h) + SE2Fa0pj0xA (11h). 15 SILLY posted, all verified visible under correct handle, active channel verified before each, no links/self-promo. Dec 21 silly: Coupler 1/3, other seven 2/3. Coupler skipped on SE2Fa0pj0xA — already had a visible comment there from Dec 20 (previously unlogged), no duplicate.
+  - Dude Perfect — "CHOOSE YOUR CHARACTER 😤" — https://www.youtube.com/shorts/3smXu_QkcXU
+    - SILLY (hourly-sweep top-up) — SumThing Data, Coupler & Cockpit, InkSprocket, SumThing Math, SumThing Travel, SumThing Sports, SumThing Pets, SumThing ASMR (all eight)
+  - Dude Perfect — "Clap on the Bounce 🤣" — https://www.youtube.com/shorts/SE2Fa0pj0xA
+    - SILLY (hourly-sweep top-up) — SumThing Data, InkSprocket, SumThing Math, SumThing Travel, SumThing Sports, SumThing Pets, SumThing ASMR (seven; Coupler already commented Dec 20)
