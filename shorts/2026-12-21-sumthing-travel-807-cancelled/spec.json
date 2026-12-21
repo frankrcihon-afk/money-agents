@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-21-sumthing-travel-807-cancelled",
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "title": "807 Flights Cancelled in ONE Day?!",
+ "caption": "On Dec 20, 2026, 807 flights were canceled and over 6,700 delayed within, into, or out of the US as the FAA halted flights at Seattle, Newark, and San Francisco, TheTravel reported Dec 21. Delta alone canceled 118 flights, most to and from snow-hit Seattle. Check your airline app before heading to the airport this Christmas week. Footage is illustrative stock.\nFollow @SumThingTravel for daily travel hacks \u2014 subscribe for more!\n#Shorts #Travel #Flights #Airports #TravelTips",
+ "pin_comment": "807 cancellations in one day \u2014 are you flying this Christmas week?",
+ "segments": [
+  {
+   "narration": "Eight hundred seven flights. Cancelled. In one day.",
+   "callout": [
+    "807 FLIGHTS",
+    "CANCELLED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Plus over six thousand seven hundred delays.",
+   "callout": [
+    "6,700+",
+    "DELAYS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "The FAA halted flights at three major hubs.",
+   "callout": [
+    "FAA HALTED",
+    "3 HUBS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-men-waiting-for-a-flight-1204/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Seattle snow. Newark volume. San Francisco fog.",
+   "callout": [
+    "SEATTLE",
+    "NEWARK, SFO"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-forest-covered-in-snow-6321/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Delta alone cancelled one hundred eighteen flights.",
+   "callout": [
+    "DELTA",
+    "118 CANCELLED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Most of them tied to snow-hit Seattle.",
+   "callout": [
+    "MOSTLY",
+    "SEATTLE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "And that is how one day broke Christmas travel.",
+   "callout": [
+    "ONE DAY",
+    "BROKE TRAVEL"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-21-sumthing-data-320b-startups",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "4 AI Deals Ate $88.6 BILLION?!",
+ "caption": "Buyers spent more than $320 billion acquiring venture-backed startups with disclosed prices by mid-December 2026, Crunchbase data published Dec 21 shows \u2014 up 40.5% from nearly $228 billion in all of 2025. Four AI deals total $88.6 billion: SpaceX-Anysphere $60B, Nvidia-Hugging Face $12.9B, AMD-World Labs $8.2B, Stripe-OpenRouter $7.5B. Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips\n#Shorts #AI #DataAnalysis #Startups #TechNews",
+ "pin_comment": "$320 billion in startup deals \u2014 is AI worth it, or is this a bubble?",
+ "segments": [
+  {
+   "narration": "Three hundred twenty billion dollars. On startups. In one year.",
+   "callout": [
+    "$320 BILLION",
+    "ONE YEAR"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "That is what buyers spent by mid-December.",
+   "callout": [
+    "BY",
+    "MID-DECEMBER"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-office-building-1731/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Up forty percent from all of last year.",
+   "callout": [
+    "UP 40%",
+    "VS 2025"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "But four AI deals did most of the damage.",
+   "callout": [
+    "4 AI DEALS",
+    "DID IT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-focused-working-space-1555/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "SpaceX and Cursor alone: sixty billion.",
+   "callout": [
+    "SPACEX-CURSOR",
+    "$60 BILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Together, those four total eighty-eight point six billion.",
+   "callout": [
+    "TOGETHER",
+    "$88.6 BILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-office-building-1731/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "And that is how four deals ate a year.",
+   "callout": [
+    "4 DEALS",
+    "ATE A YEAR"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  }
+ ]
+}
