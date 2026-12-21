@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-21-sumthing-data-nvidia-13b-huggingface",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "Nvidia's $13 BILLION Deal Just Hit a Wall?!",
+ "caption": "EU competition officials will screen Nvidia's roughly $13 billion bid for New York AI startup Hugging Face, the European Commission said Monday Dec 21, 2026, after Nvidia referred the deal for review in November (Wall Street Journal, Dec 21, 2026). Nvidia agreed the deal in September to promote open-weight AI models challenging OpenAI and Anthropic. It now needs EU sign-off to close. Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips\n#Shorts #AI #Nvidia #DataAnalysis #TechNews",
+ "pin_comment": "$13 billion for an AI startup \u2014 genius move or way too much?",
+ "segments": [
+  {
+   "narration": "Thirteen billion dollars. And Europe just stepped in.",
+   "callout": [
+    "$13 BILLION",
+    "EU STEPPED IN"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Nvidia wants to buy AI startup Hugging Face.",
+   "callout": [
+    "NVIDIA BUYS",
+    "HUGGING FACE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-office-building-1731/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "The deal was agreed back in September.",
+   "callout": [
+    "AGREED IN",
+    "SEPTEMBER"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Now EU regulators will screen the whole thing.",
+   "callout": [
+    "EU REGULATORS",
+    "SCREEN IT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-designer-interacts-with-a-chatbot-making-writing-code-8556/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Nvidia itself referred it for review in November.",
+   "callout": [
+    "REFERRED IN",
+    "NOVEMBER"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-focused-working-space-1555/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "The goal: open AI models challenging OpenAI.",
+   "callout": [
+    "CHALLENGING",
+    "OPENAI"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "And that is how thirteen billion hit a wall.",
+   "callout": [
+    "$13 BILLION",
+    "HIT A WALL"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  }
+ ]
+}
