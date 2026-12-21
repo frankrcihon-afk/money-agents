@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-21-sumthing-data-cloudflare-86b",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "One AI Deal Just Hit $8.6 BILLION?!",
+ "caption": "Cloudflare signed a seven-year compute agreement worth more than $8.6 billion with an unnamed U.S. AI company \u2014 $7.9 billion for dedicated CPU infrastructure plus over $750 million in extra cloud services, its first deal reserving hardware for one customer (i10X News, Dec 20, 2026, covering Dec 14-20). Footage is illustrative stock.\nFollow @SumThingData for daily data tips \u2014 subscribe for more!\n#Shorts #AI #Cloudflare #Data #Tech",
+ "pin_comment": "Would you sign an $8.6 billion compute deal for seven years? \ud83d\udcbb",
+ "segments": [
+  {
+   "narration": "Eight point six billion dollars. One AI compute deal. Seven years.",
+   "callout": [
+    "$8.6 BILLION",
+    "ONE AI DEAL"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 1,
+   "crop": "center",
+   "kicker": "DEC 20 REPORT"
+  },
+  {
+   "narration": "Cloudflare just signed it with an unnamed American AI company.",
+   "callout": [
+    "CLOUDFLARE",
+    "SIGNS BIG"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Seven point nine billion buys dedicated CPU infrastructure.",
+   "callout": [
+    "$7.9 BILLION",
+    "DEDICATED CPUs"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-designer-interacts-with-a-chatbot-making-writing-code-8556/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Another seven hundred fifty million plus covers extra cloud services.",
+   "callout": [
+    "$750M+ MORE",
+    "CLOUD SERVICES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-office-building-1731/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "It is Cloudflare's first deal reserving hardware for one customer.",
+   "callout": [
+    "FIRST EVER",
+    "RESERVED HARDWARE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-focused-working-space-1555/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "AI agents need ordinary compute too, not just giant GPUs.",
+   "callout": [
+    "AGENTS NEED",
+    "ORDINARY COMPUTE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "And that is how one AI deal reached eight point six billion.",
+   "callout": [
+    "$8.6 BILLION",
+    "ONE AI DEAL"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  }
+ ]
+}
