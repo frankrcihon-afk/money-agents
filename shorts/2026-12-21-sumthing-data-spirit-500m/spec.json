@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-21-sumthing-data-spirit-500m",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "Google Paid $10M for 500 MILLION Messages?!",
+ "caption": "A bankruptcy judge approved Google's $10 million purchase of Spirit Airlines' internal records \u2014 about 100 million emails and 500 million Teams messages, with medical and payroll records cut out and re-identification banned (Reuters, reported Dec 21, 2026). A rival had offered $12.5 million. Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips\n#Shorts #AI #DataAnalysis #Google #TechNews",
+ "pin_comment": "Would you sell a dead company's inbox for $10 million?",
+ "segments": [
+  {
+   "narration": "Five hundred million messages. Google just bought them.",
+   "callout": [
+    "500 MILLION",
+    "MESSAGES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "They belonged to Spirit Airlines. The airline is gone.",
+   "callout": [
+    "SPIRIT AIRLINES",
+    "IS GONE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-office-building-1731/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "About one hundred million emails came with them.",
+   "callout": [
+    "100 MILLION",
+    "EMAILS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "A judge approved the price: ten million dollars.",
+   "callout": [
+    "PRICE",
+    "$10 MILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-focused-working-space-1555/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Medical and payroll records were cut out first.",
+   "callout": [
+    "PRIVATE RECORDS",
+    "CUT OUT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "A rival even offered twelve point five million.",
+   "callout": [
+    "RIVAL OFFERED",
+    "$12.5 MILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-office-building-1731/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "And that is why old inboxes are now treasure.",
+   "callout": [
+    "OLD INBOXES",
+    "= TREASURE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  }
+ ]
+}
