@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-21-sumthing-travel-seattle-350k-power",
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "title": "350,000 People Might Lose Christmas?!",
+ "caption": "A surprise Seattle snowstorm dropped about 5 inches, closed all three Sea-Tac runways at one point Sunday, and left about 350,000 customers without power Monday afternoon with a possible dark Christmas ahead (AP, Dec 21, 2026). Sea-Tac saw 312 cancellations Sunday and 90 more Monday. Footage is illustrative stock.\nFollow @SumThingTravel for daily travel hacks \u2014 subscribe for more!\n#Shorts #Travel #Flights #Seattle #Christmas",
+ "pin_comment": "Would you fly into a snowstorm for Christmas?",
+ "segments": [
+  {
+   "narration": "Three hundred fifty thousand people are sitting without power tonight.",
+   "callout": [
+    "350,000",
+    "NO POWER"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-forest-covered-in-snow-6321/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "A surprise snowstorm just slammed into Seattle this weekend.",
+   "callout": [
+    "SEATTLE",
+    "SNOWSTORM"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Five inches of snow shut all three airport runways down.",
+   "callout": [
+    "5 INCHES",
+    "3 RUNWAYS SHUT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Sunday alone saw three hundred twelve flights cancelled there.",
+   "callout": [
+    "SUNDAY",
+    "312 CANCELLED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-men-waiting-for-a-flight-1204/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Monday brought ninety more cancellations at the airport too.",
+   "callout": [
+    "MONDAY",
+    "90 MORE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Now a dark Christmas is genuinely possible for thousands.",
+   "callout": [
+    "DARK",
+    "CHRISTMAS?"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-forest-covered-in-snow-6321/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "And that is why this storm owns Christmas travel.",
+   "callout": [
+    "STORM OWNS",
+    "CHRISTMAS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  }
+ ]
+}
