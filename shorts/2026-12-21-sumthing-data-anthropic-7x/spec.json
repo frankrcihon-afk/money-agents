@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-21-sumthing-data-anthropic-7x",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "Claude Earns 7X More Per User Than ChatGPT?!",
+ "caption": "Counterpoint Research's Q3 2026 comparison, reported Dec 21, 2026, put Anthropic at $18.16 in monthly revenue per user — about 7x OpenAI — with 312 million monthly users versus OpenAI's 1.3 billion; the count includes subscriptions, business payments and API fees, so it is not a subscriber price (Daxow/Counterpoint Research, Dec 21, 2026). Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips\n#Shorts #AI #Claude #ChatGPT #DataAnalysis",
+ "pin_comment": "Would you rather have 1.3 billion users, or 7x the revenue per user?",
+ "segments": [
+  {
+   "narration": "Seven times more money from every single user.",
+   "callout": [
+    "7X MORE",
+    "PER USER"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-designer-interacts-with-a-chatbot-making-writing-code-8556/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "That's Anthropic, the company behind Claude AI.",
+   "callout": [
+    "ANTHROPIC",
+    "CLAUDE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-developer-7198/720p.mp4",
+   "clip_start": 1,
+   "crop": "left"
+  },
+  {
+   "narration": "It averaged eighteen dollars, sixteen cents, monthly per user.",
+   "callout": [
+    "$18.16",
+    "PER USER"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-busy-day-at-work-6394/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "OpenAI has one point three billion monthly users.",
+   "callout": [
+    "OPENAI",
+    "1.3B USERS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/720p.mp4",
+   "clip_start": 2,
+   "crop": "right"
+  },
+  {
+   "narration": "Anthropic has just three hundred twelve million.",
+   "callout": [
+    "ANTHROPIC",
+    "312M USERS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-colleagues-discussing-work-351/720p.mp4",
+   "clip_start": 1,
+   "crop": "right"
+  },
+  {
+   "narration": "Its count includes business and API payments.",
+   "callout": [
+    "BUSINESS +",
+    "API PAYMENTS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-hands-typing-on-a-laptop-8987/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "And that's why Claude earns seven times more.",
+   "callout": [
+    "7X MORE",
+    "PER USER"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-designer-interacts-with-a-chatbot-making-writing-code-8556/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  }
+ ]
+}

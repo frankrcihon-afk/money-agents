@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-21-sumthing-math-52-factorial",
+ "channel": "SumThing Math",
+ "handle": "@SumThingMath",
+ "tagline": "daily math tricks",
+ "bg": [
+  76,
+  29,
+  149
+ ],
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "title": "Your Card Shuffle Has NEVER Existed Before?!",
+ "caption": "A 52-card deck has 52! possible orders \u2014 about 8.07 x 10^67, a 68-digit number \u2014 so a properly shuffled deck has almost certainly never been in that exact order before (Effortless Math, facts checked Nov 22, 2026). Footage is illustrative stock.\nFollow / subscribe / like @SumThingMath for daily math tricks\n#Shorts #Math #Cards #Probability #MathFacts",
+ "pin_comment": "Did you know your last shuffle was probably brand new in history?",
+ "segments": [
+  {
+   "narration": "Your shuffle has probably never existed before.",
+   "callout": [
+    "NEVER",
+    "EXISTED BEFORE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-daughter-wins-a-game-of-uno-against-her-mom-3094/720p.mp4",
+   "clip_start": 2,
+   "crop": "right"
+  },
+  {
+   "narration": "Fifty two cards. Then fifty one. Then fifty.",
+   "callout": [
+    "52 x 51 x 50",
+    "..."
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Multiply all the way down: fifty two factorial.",
+   "callout": [
+    "52!",
+    "FACTORIAL"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-is-typing-something-on-the-whiteboard-426/720p.mp4",
+   "clip_start": 2,
+   "crop": "right"
+  },
+  {
+   "narration": "That is a sixty eight digit number of orders.",
+   "callout": [
+    "68-DIGIT",
+    "NUMBER"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-female-student-writing-out-notes-4305/720p.mp4",
+   "clip_start": 3,
+   "crop": "right"
+  },
+  {
+   "narration": "Shuffle every second since the Big Bang?",
+   "callout": [
+    "EVERY SECOND",
+    "SINCE BIG BANG"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-rolls-a-dice-and-moves-a-piece-playing-a-board-game-8152/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "You would still miss almost every single possible order in that deck.",
+   "callout": [
+    "STILL MISS",
+    "ALMOST ALL"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/720p.mp4",
+   "clip_start": 8,
+   "crop": "center"
+  },
+  {
+   "narration": "And that is why your shuffle is brand new.",
+   "callout": [
+    "YOUR SHUFFLE",
+    "BRAND NEW"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-daughter-wins-a-game-of-uno-against-her-mom-3094/720p.mp4",
+   "clip_start": 8,
+   "crop": "right"
+  }
+ ]
+}
