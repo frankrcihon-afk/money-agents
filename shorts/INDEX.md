@@ -1632,3 +1632,6 @@ Fleet 133 subs (was 89 Dec 13): Coupler 66, Sports 24, Travel 13, Math 9, Data 8
 - SumThing Sports — "LeBron Played AGAINST His Son — 549 Christmas Points?!" — 26.92s — `2026-12-26-sumthing-sports-lebron-bronny-549/` — VIRAL-TREND: LeBron 21st Christmas game vs Bronny, 549 Christmas points, 148 assists record (ESPN Insights Dec 26). **POSTED: https://youtube.com/shorts/9WVKykUmGhE — comment PINNED.**
 - SumThing Pets — "1.5 MILLION Views — This Cat Dodged Its Medicine?!" — **BLOCKED: daily upload limit again; queued ready next run.**
 - SumThing ASMR — "Creamy Keyboard ASMR — No Talking" — **BLOCKED: daily upload limit again; queued ready next run.**
+
+## Dec 26, 2026 — big-creator back-catalog (~3:41 PM ET)
+- 0 posted: no silly headroom left — all eight fleet channels (SumThing Data, Coupler & Cockpit, InkSprocket, SumThing Math, SumThing Travel, SumThing Sports, SumThing Pets, SumThing ASMR) already at today's 3/3 silly cap from the morning hourly big-creator sweeps (Zach King 9p1I5nP4TYQ, Mark Rober Vd0ZKnoib7A, Dude Perfect xgHpFPZHJZk; Coupler filled on Airrack rboninyLdiU at 10:03–10:17 AM ET; confirmed again in the 12:52 PM hourly sweep). New uploads outrank back-catalog, so this run stood down. Back-catalog rotation unchanged (next: Mark Rober).
