@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-26-sumthing-math-largest-prime-41m-digits",
+  "title": "The Largest Prime Has 41 MILLION Digits?!",
+  "channel": "SumThing Math",
+  "handle": "@SumThingMath",
+  "duration": 33.878,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-26-sumthing-math-largest-prime-41m-digits/2026-12-26-sumthing-math-largest-prime-41m-digits.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "The largest known prime is 2^136,279,841 - 1, with 41,024,320 digits \u2014 only the 52nd known Mersenne prime. Luke Durant found it Oct 12, 2024 via GIMPS; a GPU in Dublin flagged it and one in San Antonio confirmed it, beating the old record by over 16 million digits (GIMPS, Oct 21, 2024; still the record as of Dec 2026). Footage is illustrative stock.\nFollow / subscribe / like @SumThingMath for daily math tricks\n#Shorts #Math #PrimeNumbers #MathFacts #Science",
+  "pin_comment": "41 million digits and it only divides by 1 and itself \u2014 could you ever read it?",
+  "format": "broll-v2",
+  "segment_durations": [
+    5.511,
+    4.676,
+    3.91,
+    5.545,
+    4.432,
+    3.597,
+    6.206
+  ],
+  "clips": [
+    {
+      "file": "coverr-coding-sequences-9906.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/720p.mp4"
+    },
+    {
+      "file": "coverr-a-guy-is-typing-something-on-the-whiteboard-426.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-guy-is-typing-something-on-the-whiteboard-426/720p.mp4"
+    },
+    {
+      "file": "coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/720p.mp4"
+    },
+    {
+      "file": "coverr-coding-developer-7198.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-coding-developer-7198/720p.mp4"
+    },
+    {
+      "file": "coverr-coding-on-a-laptop-2116.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/720p.mp4"
+    },
+    {
+      "file": "coverr-programming-on-a-macbook-6399.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-programming-on-a-macbook-6399/720p.mp4"
+    },
+    {
+      "file": "coverr-coding-sequences-9906.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/720p.mp4"
+    }
+  ]
+}

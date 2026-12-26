@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-26-sumthing-data-nvidia-28pct",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "Nvidia Is Just 28% of AI's FUTURE?!",
+ "caption": "J.P. Morgan Asset Management's December 2026 AI Tracker tallied 43.86 GW of announced frontier-lab compute agreements deploying in 2026 or later: NVIDIA GPUs 12.11 GW (28%), while Broadcom, Amazon and Google custom chips together hold 23 GW (52.4%, about 1.9x NVIDIA). This is announced future capacity, not current chip shipments (VLSI Korea Research analysis of the JPMorgan AI Tracker, Dec 26, 2026; Chinese coverage Dec 25, 2026). Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips\n#Shorts #Nvidia #AI #DataAnalysis #Chips",
+ "pin_comment": "Is 28% of future AI compute still dominance — or is the custom-chip era here?",
+ "segments": [
+  {
+   "narration": "Nvidia owns just twenty-eight percent of AI's future compute.",
+   "callout": [
+    "NVIDIA",
+    "JUST 28%"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "That's announced frontier-lab deals from twenty twenty-six onward, not today's shipments.",
+   "callout": [
+    "FUTURE DEALS",
+    "NOT SHIPMENTS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "J.P. Morgan Asset Management tallied forty-three point eight six gigawatts across those agreements.",
+   "callout": [
+    "43.86 GW",
+    "TALLIED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-focused-working-space-1555/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Nvidia holds twelve point one one gigawatts, still the largest single slice.",
+   "callout": [
+    "NVIDIA",
+    "12.11 GW"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-typing-on-a-laptop-keyboard-8013/720p.mp4",
+   "clip_start": 1,
+   "crop": "left"
+  },
+  {
+   "narration": "But Broadcom, Amazon and Google custom chips together reach twenty-three gigawatts.",
+   "callout": [
+    "CUSTOM CHIPS",
+    "23 GW"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-man-asks-chtgpt-a-question-about-wormholes-7452/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "That's fifty-two point four percent, one point nine times Nvidia.",
+   "callout": [
+    "52.4%",
+    "1.9X NVIDIA"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 6,
+   "crop": "left"
+  },
+  {
+   "narration": "And that's why Nvidia owns just twenty-eight percent of AI's future.",
+   "callout": [
+    "NVIDIA",
+    "JUST 28%"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  }
+ ]
+}

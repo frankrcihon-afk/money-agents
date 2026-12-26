@@ -1,0 +1,3 @@
+The largest known prime is 2^136,279,841 - 1, with 41,024,320 digits — only the 52nd known Mersenne prime. Luke Durant found it Oct 12, 2024 via GIMPS; a GPU in Dublin flagged it and one in San Antonio confirmed it, beating the old record by over 16 million digits (GIMPS, Oct 21, 2024; still the record as of Dec 2026). Footage is illustrative stock.
+Follow / subscribe / like @SumThingMath for daily math tricks
+#Shorts #Math #PrimeNumbers #MathFacts #Science

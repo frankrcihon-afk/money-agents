@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-26-sumthing-data-nvidia-28pct",
+  "title": "Nvidia Is Just 28% of AI's FUTURE?!",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "duration": 32.173,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-26-sumthing-data-nvidia-28pct/2026-12-26-sumthing-data-nvidia-28pct.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "J.P. Morgan Asset Management's December 2026 AI Tracker tallied 43.86 GW of announced frontier-lab compute agreements deploying in 2026 or later: NVIDIA GPUs 12.11 GW (28%), while Broadcom, Amazon and Google custom chips together hold 23 GW (52.4%, about 1.9x NVIDIA). This is announced future capacity, not current chip shipments (VLSI Korea Research analysis of the JPMorgan AI Tracker, Dec 26, 2026; Chinese coverage Dec 25, 2026). Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips\n#Shorts #Nvidia #AI #DataAnalysis #Chips",
+  "pin_comment": "Is 28% of future AI compute still dominance \u2014 or is the custom-chip era here?",
+  "format": "broll-v2",
+  "segment_durations": [
+    3.945,
+    4.919,
+    5.337,
+    4.745,
+    5.267,
+    3.91,
+    4.05
+  ],
+  "clips": [
+    {
+      "file": "coverr-ai-voice-4386.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4"
+    },
+    {
+      "file": "coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4"
+    },
+    {
+      "file": "coverr-focused-working-space-1555.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-focused-working-space-1555/720p.mp4"
+    },
+    {
+      "file": "coverr-typing-on-a-laptop-keyboard-8013.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-typing-on-a-laptop-keyboard-8013/720p.mp4"
+    },
+    {
+      "file": "coverr-man-asks-chtgpt-a-question-about-wormholes-7452.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-man-asks-chtgpt-a-question-about-wormholes-7452/720p.mp4"
+    },
+    {
+      "file": "coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4"
+    },
+    {
+      "file": "coverr-ai-voice-4386.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4"
+    }
+  ]
+}
