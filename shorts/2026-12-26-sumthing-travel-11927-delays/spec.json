@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-26-sumthing-travel-11927-delays",
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "title": "11,927 Flights Delayed in ONE Day?!",
+ "caption": "FlightAware counted 11,927 delays and 477 cancellations for flights within, into or out of the US on Wednesday, Dec 23, 2026, followed by 8,247 delays Thursday and 4,052 on Christmas Day (FlightAware counts reported Dec 26, 2026). Delays spread to clear-sky cities because the same plane flies several trips a day. Footage is illustrative stock.\nFollow / subscribe / like @SumThingTravel for daily travel tips\n#Shorts #Travel #Flights #Airports #TravelTips",
+ "pin_comment": "11,927 delays in one day \u2014 were you stuck in this mess?",
+ "segments": [
+  {
+   "narration": "Eleven thousand nine hundred twenty-seven flights were delayed in one day.",
+   "callout": [
+    "11,927",
+    "DELAYS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-men-waiting-for-a-flight-1204/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "That was Wednesday, December twenty-third, across US flights.",
+   "callout": [
+    "DEC 23",
+    "ONE DAY"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/720p.mp4",
+   "clip_start": 1,
+   "crop": "right"
+  },
+  {
+   "narration": "Another four hundred seventy-seven flights were cancelled outright.",
+   "callout": [
+    "477",
+    "CANCELLED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-forest-covered-in-snow-6321/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Thursday still logged eight thousand two hundred forty-seven delays.",
+   "callout": [
+    "THURSDAY",
+    "8,247 MORE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-curvy-road-in-a-snow-covered-forest-5595/720p.mp4",
+   "clip_start": 2,
+   "crop": "left"
+  },
+  {
+   "narration": "Even Christmas Day saw four thousand fifty-two delayed flights.",
+   "callout": [
+    "CHRISTMAS",
+    "4,052 DELAYS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-boarding-a-plane-5868/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "One late plane cascades, because it flies several trips daily.",
+   "callout": [
+    "ONE PLANE",
+    "CASCADES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "And that's how one day delayed eleven thousand nine hundred twenty-seven flights.",
+   "callout": [
+    "11,927",
+    "DELAYS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-waiting-at-the-airport-2036/720p.mp4",
+   "clip_start": 6,
+   "crop": "right"
+  }
+ ]
+}
