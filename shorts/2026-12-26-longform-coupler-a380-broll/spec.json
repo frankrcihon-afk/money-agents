@@ -1,0 +1,257 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "duration_range": [
+  120,
+  300
+ ],
+ "longform": true,
+ "endcard_line": "New videos every day.",
+ "channel": "Coupler & Cockpit",
+ "handle": "@CouplerAndCockpit",
+ "tagline": "daily planes & trains",
+ "bg": [
+  18,
+  38,
+  66
+ ],
+ "accent": [
+  255,
+  176,
+  32
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "slug": "2026-12-26-longform-coupler-a380-broll",
+ "title": "This Plane Fits 853 People?! The A380 Story",
+ "caption": "The Airbus A380 is the largest passenger plane ever built: certified for 853 people, wider than it is long, and only 251 were ever made before production ended in 2021. Would you fly on one? Follow @CouplerAndCockpit for daily plane & train stories!\n\ud83d\ude82\u2708\ufe0f Coupler & Cockpit merch (logo tees, CLEAR TO CROSS, PLANE vs TRAIN): https://app.amazecommerce.com/shop/couplerandcockpit\nSubscribe @CouplerAndCockpit for daily plane & train stories!\n#Aviation #Airplanes #A380 #Airbus #Planes",
+ "pin_comment": "853 seats on one plane \u2014 dream flight or flying sardine can? \ud83d\ude82 https://app.amazecommerce.com/shop/couplerandcockpit",
+ "segments": [
+  {
+   "narration": "This is the largest passenger plane ever built, certified to carry eight hundred fifty-three people on two full decks. Step one is the size, and it breaks your sense of scale. Stay to the end for why they stopped building it.",
+   "callout": [
+    "853 People",
+    "One Plane"
+   ],
+   "kicker": "THE RESULT",
+   "caption_text": "The largest passenger plane ever.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-airplane-in-the-sky-187/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-airplane-flying-through-clouds-415/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step one: the size. The A380 wingspan is seventy-nine point seven five metres, about two hundred sixty-two feet, which is wider than the plane is long. Airports had to rebuild gates and taxiways just to fit its wings inside the lines.",
+   "callout": [
+    "Wider Than",
+    "It Is Long"
+   ],
+   "kicker": "1 OF 6 \u2022 THE SIZE",
+   "caption_text": "262-foot wingspan, two full decks.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-planes-heading-to-the-runway-8804/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-plane-engine-in-the-air-2809/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-plane-landing-in-india-3496/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step two: the seats. Typical layouts carry around five hundred twenty-five people, but the certified maximum is eight hundred fifty-three in an all-economy layout. Airlines used the space for bars, lounges, and even showers instead of packing in every seat.",
+   "callout": [
+    "Certified for",
+    "853 Seats"
+   ],
+   "kicker": "2 OF 6 \u2022 THE SEATS",
+   "caption_text": "Bars and showers beat max seats.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-canadian-airplane-flying-8789/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-view-of-clouds-from-an-airplane-6487/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-nature-through-airplane-window-1639/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step three: the debut. It first flew on April twenty-seventh, two thousand five, and entered service with Singapore Airlines in October two thousand seven. For passengers it became famous for being quiet and roomy, a double-decker hotel with wings.",
+   "callout": [
+    "First Flight",
+    "2005"
+   ],
+   "kicker": "3 OF 6 \u2022 THE DEBUT",
+   "caption_text": "In service from October 2007.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-delta-air-lines-7276/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-airplane-in-the-sky-187/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-airplane-flying-through-clouds-415/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step four: the problem. Four engines burn more fuel than two, and airlines shifted to smaller twin-engine planes flying point to point. A giant plane only wins when every one of those hundreds of seats is full, every single flight.",
+   "callout": [
+    "Four Engines",
+    "Big Problem"
+   ],
+   "kicker": "4 OF 6 \u2022 THE PROBLEM",
+   "caption_text": "Twins beat giants on fuel.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-planes-heading-to-the-runway-8804/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-plane-engine-in-the-air-2809/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step five: the end. In February two thousand nineteen, after Emirates cut its order, Airbus announced production would stop. The two hundred fifty-first and final A380 was delivered to Emirates on December sixteenth, two thousand twenty-one.",
+   "callout": [
+    "Only 251",
+    "Ever Built"
+   ],
+   "kicker": "5 OF 6 \u2022 THE END",
+   "caption_text": "Final delivery: December 2021.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-plane-landing-in-india-3496/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-canadian-airplane-flying-8789/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-view-of-clouds-from-an-airplane-6487/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "And the payoff: the A380 did not disappear. Emirates alone took one hundred twenty-three of them and plans to keep flying the type for years. The biggest passenger plane ever built is still up there, just rarer than Airbus ever planned. And every time one rolls past a terminal window, the whole gate still stops to watch it go.",
+   "callout": [
+    "Still Flying",
+    "Today"
+   ],
+   "kicker": "6 OF 6 \u2022 THE PAYOFF",
+   "caption_text": "Emirates took 123 of 251.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-nature-through-airplane-window-1639/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-delta-air-lines-7276/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-airplane-in-the-sky-187/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Recap: eight hundred fifty-three certified seats, a wingspan wider than its length, first flight in two thousand five, and only two hundred fifty-one built. Too big to win, too amazing to forget. That is the part people remember long after the numbers fade, and it is exactly why this story keeps getting retold to every new generation of fans, students, travelers, and curious minds watching right now.",
+   "callout": [
+    "Too Big",
+    "To Forget"
+   ],
+   "kicker": "RECAP",
+   "caption_text": "853 seats. 251 built. Still flying.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-airplane-flying-through-clouds-415/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-planes-heading-to-the-runway-8804/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Would you fly on an A380, or is eight hundred fifty-three seats a hard pass? Tell us in the comments. Like and subscribe for daily plane and train stories. Follow at Coupler and Cockpit.",
+   "callout": [
+    "Follow @CouplerAndCockpit"
+   ],
+   "kicker": "",
+   "caption_text": "Like + subscribe for daily machine stories.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-plane-engine-in-the-air-2809/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  }
+ ]
+}

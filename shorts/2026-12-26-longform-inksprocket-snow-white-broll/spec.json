@@ -1,0 +1,257 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "duration_range": [
+  120,
+  300
+ ],
+ "longform": true,
+ "endcard_line": "New videos every day.",
+ "channel": "InkSprocket",
+ "handle": "@InkSprocket",
+ "tagline": "daily cartoons & stories",
+ "bg": [
+  58,
+  28,
+  92
+ ],
+ "accent": [
+  255,
+  120,
+  200
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "slug": "2026-12-26-longform-inksprocket-snow-white-broll",
+ "title": "2 MILLION Drawings for ONE Cartoon?!",
+ "caption": "Snow White (1937) took about 750 artists, nearly 2 million drawings, and $1.49 million during the Great Depression \u2014 and it invented the animated feature film. Could you draw 24 frames for one second? Follow / subscribe / like @InkSprocket for daily cartoons & stories \u2014 https://linktr.ee/sumthingdata\n#Animation #Cartoons #Disney #SnowWhite #HandDrawn",
+ "pin_comment": "24 drawings for ONE second of cartoon \u2014 could you do it?",
+ "segments": [
+  {
+   "narration": "Here is the result first: one cartoon needed nearly two million drawings, about seven hundred fifty artists, and one point four nine million dollars in nineteen thirty-seven. Step one is why anyone thought that was a good idea. The payoff is what it earned.",
+   "callout": [
+    "2 Million",
+    "Drawings"
+   ],
+   "kicker": "THE RESULT",
+   "caption_text": "One cartoon. Two million drawings.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-female-video-editor-in-a-production-studio-55/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-man-watches-an-animated-video-1415/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-allianz-cinema-2174/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step one: the gamble. Walt Disney wanted a full-length animated feature when cartoons were short novelties before the real movie. Skeptics called it Disney's Folly, doubting audiences would sit through eighty-three minutes of drawings.",
+   "callout": [
+    "Disney's",
+    "Folly"
+   ],
+   "kicker": "1 OF 6 \u2022 THE GAMBLE",
+   "caption_text": "83 minutes of drawings?",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-watching-a-movie-2283/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-rocket-ship-launch-animation-9901/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-drawing-in-a-notebook-6453/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step two: the math of motion. Film runs at twenty-four frames per second, so every second of movement needs up to twenty-four separate drawings, each slightly different. Multiply that by eighty-three minutes and the mountain of paper explains itself.",
+   "callout": [
+    "24 Frames",
+    "Every Second"
+   ],
+   "kicker": "2 OF 6 \u2022 THE MATH",
+   "caption_text": "24 drawings per second.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-a-drawing-sketchbook-on-a-stony-coast-5284/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-popcorn-flying-from-a-box-with-a-red-background-9217/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-female-video-editor-in-a-production-studio-55/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step three: the army. Roughly seven hundred fifty artists worked on the film over about three years, producing nearly two million drawings and sketches. Animators studied live actors and real animals brought into the studio to get movement right.",
+   "callout": [
+    "750 Artists",
+    "3 Years"
+   ],
+   "kicker": "3 OF 6 \u2022 THE ARMY",
+   "caption_text": "Live models, real animals, 750 artists.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-man-watches-an-animated-video-1415/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-allianz-cinema-2174/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-watching-a-movie-2283/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step four: the money. The budget ballooned to about one point four nine million dollars during the Great Depression, when a typical Disney short cost only tens of thousands. Walt borrowed against everything to finish it. Failure would have ended the studio.",
+   "callout": [
+    "$1.49 Million",
+    "In 1937"
+   ],
+   "kicker": "4 OF 6 \u2022 THE MONEY",
+   "caption_text": "A fortune during the Depression.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-rocket-ship-launch-animation-9901/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-drawing-in-a-notebook-6453/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-a-drawing-sketchbook-on-a-stony-coast-5284/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step five: the invention. The multiplane camera layered painted glass at different distances, giving a flat cartoon real depth as the camera moved through a forest. It cost seventy-five thousand dollars to build, and you can still feel it in every scene.",
+   "callout": [
+    "The Multiplane",
+    "Camera"
+   ],
+   "kicker": "5 OF 6 \u2022 THE INVENTION",
+   "caption_text": "Layers of glass, real depth.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-popcorn-flying-from-a-box-with-a-red-background-9217/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-female-video-editor-in-a-production-studio-55/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-man-watches-an-animated-video-1415/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "And the payoff, saved for last: Snow White premiered on December twenty-first, nineteen thirty-seven, and earned about eight million dollars in its original worldwide release. The folly paid for a brand-new studio and invented the animated feature film. And audiences who had never cried at drawings suddenly understood that animation could carry a whole story.",
+   "callout": [
+    "It Earned",
+    "$8 Million"
+   ],
+   "kicker": "6 OF 6 \u2022 THE PAYOFF",
+   "caption_text": "The folly built a studio.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-allianz-cinema-2174/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-watching-a-movie-2283/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-rocket-ship-launch-animation-9901/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Recap: twenty-four drawings a second, seven hundred fifty artists, nearly two million drawings, one point four nine million dollars, and eight million back. Every animated movie since stands on this mountain of paper. That is the part people remember long after the numbers fade, and it is exactly why this story keeps getting retold to every new generation of fans, students, travelers, and curious minds watching right now.",
+   "callout": [
+    "The Mountain",
+    "Of Paper"
+   ],
+   "kicker": "RECAP",
+   "caption_text": "1937: animation grew up.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-drawing-in-a-notebook-6453/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-a-drawing-sketchbook-on-a-stony-coast-5284/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-popcorn-flying-from-a-box-with-a-red-background-9217/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Could you draw twenty-four frames for one second of cartoon? Tell us in the comments. Like and subscribe for daily cartoons and stories. Follow at InkSprocket.",
+   "callout": [
+    "Follow @InkSprocket"
+   ],
+   "kicker": "",
+   "caption_text": "Like + subscribe for daily cartoons.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-female-video-editor-in-a-production-studio-55/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  }
+ ]
+}

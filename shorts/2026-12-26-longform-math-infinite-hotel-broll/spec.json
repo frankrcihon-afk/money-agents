@@ -1,0 +1,257 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "duration_range": [
+  120,
+  300
+ ],
+ "longform": true,
+ "endcard_line": "New videos every day.",
+ "channel": "SumThing Math",
+ "handle": "@SumThingMath",
+ "tagline": "daily math tricks",
+ "bg": [
+  74,
+  28,
+  110
+ ],
+ "accent": [
+  255,
+  140,
+  40
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "slug": "2026-12-26-longform-math-infinite-hotel-broll",
+ "title": "A FULL Hotel With INFINITE Empty Rooms?!",
+ "caption": "Hilbert's Hotel has infinitely many rooms, all full \u2014 yet it can always fit one more guest, infinitely many more, even infinite busloads. Infinity breaks every rule you know. Which trick breaks your brain most? Follow / subscribe / like @SumThingMath for daily math tricks \u2014 https://linktr.ee/sumthingdata\n#Math #Infinity #MathTricks #MentalMath #Puzzle",
+ "pin_comment": "The hotel is FULL but always has room \u2014 which trick breaks your brain?",
+ "segments": [
+  {
+   "narration": "Here is the result first: a hotel that is completely full can always fit another guest. Not sometimes. Always. Step one is the setup, and by the end we will fit infinitely many busloads into a hotel with zero empty rooms.",
+   "callout": [
+    "Full Hotel",
+    "Room Anyway"
+   ],
+   "kicker": "THE RESULT",
+   "caption_text": "Completely full. Always room.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-calculating-expenses-with-cash-and-calculator/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-couple-playing-a-numbers-board-game-5559/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step one: the setup. Imagine a hotel with infinitely many rooms, numbered one, two, three, forever, and every single room is occupied. A normal hotel would turn you away. This one, dreamed up by mathematician David Hilbert, just smiles.",
+   "callout": [
+    "Infinite Rooms",
+    "All Full"
+   ],
+   "kicker": "1 OF 6 \u2022 THE SETUP",
+   "caption_text": "Rooms 1, 2, 3, forever. All full.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-board-games-4988/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-guy-erases-writing-from-the-whiteboard-7544/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-handwriting-in-notebook/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step two: one new guest arrives. The manager asks everyone to move up one room. Room one goes to room two, room two to room three, and so on forever. Nobody is left without a room, and room one is now free for the newcomer.",
+   "callout": [
+    "Everyone Moves",
+    "Up One"
+   ],
+   "kicker": "2 OF 6 \u2022 ONE GUEST",
+   "caption_text": "Shift up one: room 1 opens.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-man-counting-money-9403/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-woman-counting-her-money-1976/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step three: infinitely many guests arrive at once. Now everyone moves to double their room number. Room one to two, room two to four, room three to six. Every odd-numbered room empties, and there are infinitely many odd rooms for the new crowd.",
+   "callout": [
+    "Double Your",
+    "Room Number"
+   ],
+   "kicker": "3 OF 6 \u2022 INFINITE GUESTS",
+   "caption_text": "Odd rooms open up, infinitely many.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-calculating-expenses-with-cash-and-calculator/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-couple-playing-a-numbers-board-game-5559/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-board-games-4988/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step four: why does this work? With finite numbers, a part is always smaller than the whole. With infinity, the odd numbers alone are just as numerous as all the numbers. That is not a trick. That is the actual definition of infinite.",
+   "callout": [
+    "A Part Equals",
+    "The Whole"
+   ],
+   "kicker": "4 OF 6 \u2022 WHY IT WORKS",
+   "caption_text": "Odds alone match all numbers.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-guy-erases-writing-from-the-whiteboard-7544/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-handwriting-in-notebook/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-man-counting-money-9403/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step five: it gets worse. Infinitely many buses arrive, each with infinitely many passengers. Using prime numbers, the manager can still assign every single passenger a unique room. Infinity times infinity still fits inside infinity.",
+   "callout": [
+    "Infinite Buses",
+    "Still Fit"
+   ],
+   "kicker": "5 OF 6 \u2022 INFINITE BUSES",
+   "caption_text": "Infinity times infinity fits.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-woman-counting-her-money-1976/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-calculating-expenses-with-cash-and-calculator/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "And the payoff: this is why zero point nine nine nine repeating equals exactly one, and why infinity is not a number you can reach. It is a size with its own rules, and the full hotel is the friendliest way to feel those rules break. Once you see it, you can never look at the word full the same way again.",
+   "callout": [
+    "Infinity Has",
+    "Its Own Rules"
+   ],
+   "kicker": "6 OF 6 \u2022 THE PAYOFF",
+   "caption_text": "Not a number. A size.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-couple-playing-a-numbers-board-game-5559/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-board-games-4988/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-guy-erases-writing-from-the-whiteboard-7544/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Recap: shift up one for a guest, double for infinitely many, primes for infinite buses. A full hotel with infinite rooms always has room, because a part of infinity can equal the whole. That is the part people remember long after the numbers fade, and it is exactly why this story keeps getting retold to every new generation of fans, students, travelers, and curious minds watching right now.",
+   "callout": [
+    "Always",
+    "Room"
+   ],
+   "kicker": "RECAP",
+   "caption_text": "Shift, double, primes. Always room.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-handwriting-in-notebook/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-man-counting-money-9403/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-woman-counting-her-money-1976/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Which trick breaks your brain most? Tell us in the comments. Like and subscribe for daily math tricks. Follow at SumThing Math.",
+   "callout": [
+    "Follow @SumThingMath"
+   ],
+   "kicker": "",
+   "caption_text": "Like + subscribe for daily math tricks.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  }
+ ]
+}

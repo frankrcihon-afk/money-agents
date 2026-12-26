@@ -1,0 +1,257 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "duration_range": [
+  120,
+  300
+ ],
+ "longform": true,
+ "endcard_line": "New videos every day.",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "slug": "2026-12-26-longform-data-interview-questions-broll",
+ "title": "The 6 Questions EVERY Data Interview Asks",
+ "caption": "Six questions decide most data analyst interviews: duplicates, joins, missing customers, messy data, averages that lie, and explaining it to a boss. Master these and you walk in ready. Which one would trip you up? Follow / subscribe / like @SumThingData for daily data tips \u2014 https://linktr.ee/sumthingdata\n#Excel #DataAnalysis #SQL #DataAnalyst #InterviewPrep",
+ "pin_comment": "Which of the 6 questions would trip you up in an interview?",
+ "segments": [
+  {
+   "narration": "Here is the finished result first: six questions decide most data interviews, and by the end you will have a clean answer for every one. Question one starts right now, and question six is the one that actually gets people hired.",
+   "callout": [
+    "6 Questions",
+    "Decide It"
+   ],
+   "kicker": "THE RESULT",
+   "caption_text": "Six questions. Six clean answers.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-coding-developer-7198/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Question one: find the duplicate rows. Group by the columns that should be unique, then keep only groups with a count greater than one. That single pattern proves you can audit data before you analyze it, which is exactly what hiring managers want to hear first.",
+   "callout": [
+    "Find the",
+    "Duplicates"
+   ],
+   "kicker": "1 OF 6",
+   "caption_text": "GROUP BY, then count greater than one.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-programming-on-a-macbook-6399/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-calculating-finances-close-up/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Question two: which customers never bought anything? A left join from customers to orders, keeping rows where the order is null, finds the missing people an inner join silently deletes. Interviewers love this because real reports lose money exactly this way.",
+   "callout": [
+    "The Missing",
+    "Customers"
+   ],
+   "kicker": "2 OF 6",
+   "caption_text": "LEFT JOIN finds who vanished.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-handwriting-in-notebook/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-guy-erases-writing-from-the-whiteboard-7544/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Question three: the data is a mess, now what? Trim the extra spaces, standardize the capitals, remove exact duplicates, and check for blanks before any formula. Say your cleaning order out loud. A calm sequence beats a clever trick every single time.",
+   "callout": [
+    "Clean It",
+    "First"
+   ],
+   "kicker": "3 OF 6",
+   "caption_text": "Trim, standardize, dedupe, check blanks.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-coding-developer-7198/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-programming-on-a-macbook-6399/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Question four: why is the average lying? One huge outlier can drag a mean far from a typical customer, so compare it with the median and look at the distribution. Naming that trap shows judgment, not just syntax, and judgment is what separates analysts from spreadsheet operators.",
+   "callout": [
+    "The Average",
+    "Lies"
+   ],
+   "kicker": "4 OF 6",
+   "caption_text": "Mean vs median exposes outliers.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-calculating-finances-close-up/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-handwriting-in-notebook/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Question five: total sales by segment, fast. In a spreadsheet that is a pivot table. In Python, one groupby line replaces a slow loop through every row. Whichever tool they name, answer with the grouping idea first, then the exact clicks or code.",
+   "callout": [
+    "Group It",
+    "In One Move"
+   ],
+   "kicker": "5 OF 6",
+   "caption_text": "Pivot table or groupby: same idea.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-guy-erases-writing-from-the-whiteboard-7544/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-coding-developer-7198/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "And question six, the payoff: explain your finding to a boss in one sentence. Lead with the number, say what changed, then recommend the action. No jargon, no query dump. Interviews are won by people who can translate numbers into decisions.",
+   "callout": [
+    "Explain It",
+    "Like a Human"
+   ],
+   "kicker": "6 OF 6",
+   "caption_text": "Number, change, recommendation.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-programming-on-a-macbook-6399/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Recap: duplicates, missing customers, cleaning order, lying averages, grouping, and one clear sentence for the boss. Six questions, six patterns, and now none of them can ambush you in the room.",
+   "callout": [
+    "Six Patterns",
+    "Zero Ambush"
+   ],
+   "kicker": "RECAP",
+   "caption_text": "Duplicates to decisions: covered.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-calculating-finances-close-up/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-close-up-of-handwriting-in-notebook/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-a-guy-erases-writing-from-the-whiteboard-7544/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Which question would trip you up? Tell us in the comments. Like and subscribe for daily data tips. Follow at SumThing Data.",
+   "callout": [
+    "Follow @SumThingData"
+   ],
+   "kicker": "",
+   "caption_text": "Like + subscribe for daily data tips.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  }
+ ]
+}

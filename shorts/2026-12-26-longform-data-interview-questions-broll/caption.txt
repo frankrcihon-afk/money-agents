@@ -1,0 +1,2 @@
+Six questions decide most data analyst interviews: duplicates, joins, missing customers, messy data, averages that lie, and explaining it to a boss. Master these and you walk in ready. Which one would trip you up? Follow / subscribe / like @SumThingData for daily data tips — https://linktr.ee/sumthingdata
+#Excel #DataAnalysis #SQL #DataAnalyst #InterviewPrep

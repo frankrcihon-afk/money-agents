@@ -1,0 +1,257 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "duration_range": [
+  120,
+  300
+ ],
+ "longform": true,
+ "endcard_line": "New videos every day.",
+ "channel": "SumThing Sports",
+ "handle": "@SumThingSports",
+ "tagline": "daily athlete stories",
+ "bg": [
+  10,
+  26,
+  54
+ ],
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "slug": "2026-12-26-longform-sports-wilt-100-broll",
+ "title": "100 Points. ZERO Cameras. Wilt's Impossible Night",
+ "caption": "On March 2, 1962, Wilt Chamberlain scored 100 points in one NBA game \u2014 and there is no video footage of it. 36 field goals, 28 free throws, 48 minutes, 4,124 witnesses. Is it the greatest record ever? Follow / subscribe / like @SumThingSports for daily athlete stories \u2014 https://linktr.ee/sumthingdata\n#Sports #NBA #Records #Basketball #WiltChamberlain",
+ "pin_comment": "100 points with no video footage \u2014 greatest record ever, or too good to believe?",
+ "segments": [
+  {
+   "narration": "Here is the result first: one hundred points in a single NBA game, and not one second of video footage exists. Step one is the night itself. Stay to the end for the photograph that replaced the film.",
+   "callout": [
+    "100 Points",
+    "Zero Cameras"
+   ],
+   "kicker": "THE RESULT",
+   "caption_text": "The greatest game nobody filmed.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-basketball-hoop-9848/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-slow-mo-basketball-hoop-5187/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-empty-basketball-court-3935/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step one: the night. March second, nineteen sixty-two, Hershey, Pennsylvania. Wilt Chamberlain and the Philadelphia Warriors faced the New York Knicks in a small arena, in front of just four thousand one hundred twenty-four fans.",
+   "callout": [
+    "March 2, 1962",
+    "Hershey, PA"
+   ],
+   "kicker": "1 OF 6 \u2022 THE NIGHT",
+   "caption_text": "4,124 fans. One legend.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-cheering-crowd-1136/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-athletics-field-7207/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-basketball-hoop-9848/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step two: the scoring. Wilt had twenty-three points in the first quarter, forty-one by halftime, and sixty-nine entering the fourth. The crowd started chanting for one hundred, and his teammates kept feeding him the ball on every possession.",
+   "callout": [
+    "69 Points",
+    "After Three"
+   ],
+   "kicker": "2 OF 6 \u2022 THE SCORING",
+   "caption_text": "The crowd chanted for 100.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-slow-mo-basketball-hoop-5187/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-empty-basketball-court-3935/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-cheering-crowd-1136/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step three: the impossible part. Wilt was a career fifty-one percent free-throw shooter, yet that night he made twenty-eight of thirty-two from the line. Add thirty-six field goals, all worth two points with no three-point line, and you get exactly one hundred.",
+   "callout": [
+    "28 of 32",
+    "Free Throws"
+   ],
+   "kicker": "3 OF 6 \u2022 THE IMPOSSIBLE PART",
+   "caption_text": "His worst skill became perfect.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-athletics-field-7207/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-basketball-hoop-9848/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-slow-mo-basketball-hoop-5187/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step four: the full line. Forty-eight minutes played, twenty-five rebounds, and a one hundred sixty-nine to one hundred forty-seven win. He set records that night for field goals made, field goals attempted, and points in a half, with fifty-nine.",
+   "callout": [
+    "48 Minutes",
+    "25 Rebounds"
+   ],
+   "kicker": "4 OF 6 \u2022 THE FULL LINE",
+   "caption_text": "169-147. Records everywhere.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-empty-basketball-court-3935/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-cheering-crowd-1136/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-athletics-field-7207/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Step five: the missing film. The game was not televised, and no video footage has ever been recovered. All that survives is a radio recording of the fourth quarter, later preserved in the National Recording Registry.",
+   "callout": [
+    "No Footage",
+    "Exists"
+   ],
+   "kicker": "5 OF 6 \u2022 THE MISSING FILM",
+   "caption_text": "Only radio audio survives.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-basketball-hoop-9848/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-slow-mo-basketball-hoop-5187/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-empty-basketball-court-3935/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "And the payoff: the famous image is not an action shot. It is Wilt in the locker room, holding a plain piece of paper with one hundred handwritten on it. The greatest scoring night ever is remembered by a photo of a sign. More than six decades later, nobody has come close, and the paper sign is still the proof.",
+   "callout": [
+    "One Photo",
+    "One Number"
+   ],
+   "kicker": "6 OF 6 \u2022 THE PAYOFF",
+   "caption_text": "A handwritten 100 is the icon.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-cheering-crowd-1136/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-athletics-field-7207/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-basketball-hoop-9848/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Recap: one hundred points, thirty-six field goals, twenty-eight free throws, forty-eight minutes, four thousand witnesses, zero cameras. Some records you watch. This one you have to believe. That is the part people remember long after the numbers fade, and it is exactly why this story keeps getting retold to every new generation of fans, students, travelers, and curious minds watching right now.",
+   "callout": [
+    "You Have to",
+    "Believe It"
+   ],
+   "kicker": "RECAP",
+   "caption_text": "100 points. Zero cameras.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-slow-mo-basketball-hoop-5187/1080p.mp4",
+     "clip_start": 5,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-empty-basketball-court-3935/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    },
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-cheering-crowd-1136/1080p.mp4",
+     "clip_start": 2,
+     "crop": "center"
+    }
+   ]
+  },
+  {
+   "narration": "Is one hundred points the greatest record in sports? Tell us in the comments. Like and subscribe for daily athlete stories. Follow at SumThing Sports.",
+   "callout": [
+    "Follow @SumThingSports"
+   ],
+   "kicker": "",
+   "caption_text": "Like + subscribe for daily athlete stories.",
+   "clips": [
+    {
+     "clip": "https://cdn.coverr.co/videos/coverr-athletics-field-7207/1080p.mp4",
+     "clip_start": 8,
+     "crop": "center"
+    }
+   ]
+  }
+ ]
+}
