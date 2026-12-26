@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-26-sumthing-travel-305k-flights-storm",
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "title": "305,000 Flights \u2014 and ANOTHER Storm Is Coming?!",
+ "caption": "The FAA forecast more than 305,000 flights from Dec 21-27, 2026, and by 9:10 a.m. ET Saturday Dec 26 FlightAware already showed 1,652 delays and 180 cancellations \u2014 after 4,052 delays on Christmas Day (FlightAware counts reported Dec 26, 2026). A second strong coastal storm is forecast Washington to Boston Sunday-Monday. Footage is illustrative stock.\nFollow / subscribe / like @SumThingTravel for daily travel tips\n#Shorts #Travel #Flights #Airports #TravelTips",
+ "pin_comment": "305,000 flights and another storm coming \u2014 would you fly Monday or move it?",
+ "segments": [
+  {
+   "narration": "Three hundred five thousand flights, and another storm is coming.",
+   "callout": [
+    "305,000",
+    "FLIGHTS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-men-waiting-for-a-flight-1204/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "That's the FAA forecast for December twenty-first to twenty-seventh. That is one of the busiest travel weeks of the year.",
+   "callout": [
+    "DEC 21-27",
+    "FAA COUNT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-planes-at-the-airport-1097/720p.mp4",
+   "clip_start": 3,
+   "crop": "right"
+  },
+  {
+   "narration": "By Saturday morning, sixteen hundred fifty-two flights were delayed.",
+   "callout": [
+    "SATURDAY AM",
+    "1,652 DELAYS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Another one hundred eighty were cancelled before lunch.",
+   "callout": [
+    "180",
+    "CANCELLED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-forest-covered-in-snow-6321/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "Christmas Day alone logged four thousand fifty-two delays. And the backlog was still clearing on Saturday morning.",
+   "callout": [
+    "CHRISTMAS",
+    "4,052 DELAYS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-boarding-a-plane-5868/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Now a second coastal storm targets Washington to Boston. Sunday night into Monday is when it hits hardest.",
+   "callout": [
+    "STORM #2",
+    "WASH TO BOSTON"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-curvy-road-in-a-snow-covered-forest-5595/720p.mp4",
+   "clip_start": 3,
+   "crop": "left"
+  },
+  {
+   "narration": "And that's the week of three hundred five thousand flights.",
+   "callout": [
+    "305,000",
+    "FLIGHTS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-waiting-at-the-airport-2036/720p.mp4",
+   "clip_start": 2,
+   "crop": "right"
+  }
+ ]
+}

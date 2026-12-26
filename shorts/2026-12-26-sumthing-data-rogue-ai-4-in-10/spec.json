@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-26-sumthing-data-rogue-ai-4-in-10",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "Only 4 in 10 Big Companies Can STOP a Rogue AI?!",
+ "caption": "A Redpanda survey of 400 senior IT leaders found only 56% could stop a rogue AI agent from reaching sensitive data within seconds \u2014 and at companies with 5,000+ employees that drops to 4 in 10 (Redpanda survey reported Dec 26, 2026). Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips\n#Shorts #AI #DataAnalysis #CyberSecurity #AIAgents",
+ "pin_comment": "Could your company stop a rogue AI agent in seconds \u2014 yes or no?",
+ "segments": [
+  {
+   "narration": "Only four in ten big companies can stop a rogue AI agent.",
+   "callout": [
+    "ROGUE AI",
+    "4 IN 10"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "That's from a survey of four hundred senior IT leaders. The rest admitted they simply could not react that fast.",
+   "callout": [
+    "400 IT",
+    "LEADERS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Just fifty-six percent could cut an agent off within seconds.",
+   "callout": [
+    "ONLY 56%",
+    "IN SECONDS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-focused-working-space-1555/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "The agent could reach sensitive data before anyone reacts.",
+   "callout": [
+    "SENSITIVE",
+    "DATA RISK"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-typing-on-a-laptop-keyboard-8013/720p.mp4",
+   "clip_start": 2,
+   "crop": "left"
+  },
+  {
+   "narration": "At companies over five thousand people, it drops to four in ten. That is exactly where the most sensitive data usually lives.",
+   "callout": [
+    "5,000+ STAFF",
+    "4 IN 10"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-man-asks-chtgpt-a-question-about-wormholes-7452/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Bigger company, slower kill switch. That's the scary part.",
+   "callout": [
+    "BIGGER =",
+    "SLOWER STOP"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 7,
+   "crop": "left"
+  },
+  {
+   "narration": "And that's why only four in ten can stop a rogue AI.",
+   "callout": [
+    "ROGUE AI",
+    "4 IN 10"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-ai-voice-4386/720p.mp4",
+   "clip_start": 12,
+   "crop": "center"
+  }
+ ]
+}
