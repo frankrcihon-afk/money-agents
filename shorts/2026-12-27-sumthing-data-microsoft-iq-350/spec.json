@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-27-sumthing-data-microsoft-iq-350",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "350+ Connectors in ONE AI?!",
+ "caption": "Microsoft IQ brings together Work IQ, Fabric IQ, Foundry IQ and Web IQ, plus more than 350 third-party connectors, so agents can use company context across tools like Excel and Power BI (Microsoft Azure blog, Dec 2026, reported Dec 27). Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips\n#Shorts #Excel #AI #DataAnalysis #Microsoft",
+ "pin_comment": "350+ connectors in one AI \u2014 helpful, or too much access?",
+ "segments": [
+  {
+   "narration": "Three hundred fifty connectors. One AI brain.",
+   "callout": [
+    "350+ CONNECTORS",
+    "ONE AI?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Microsoft IQ links work, data, agents, and the web.",
+   "callout": [
+    "MICROSOFT IQ",
+    "4 PARTS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-typing-on-a-laptop-keyboard-8013/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "Work IQ knows how your team actually works.",
+   "callout": [
+    "WORK IQ",
+    "YOUR TEAM"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-colleagues-discussing-work-at-the-office-914/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "Fabric IQ knows what your business numbers mean.",
+   "callout": [
+    "FABRIC IQ",
+    "YOUR NUMBERS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "Web IQ adds live news from outside the company.",
+   "callout": [
+    "WEB IQ",
+    "LIVE NEWS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-young-man-showing-results-in-a-meeting-726/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "Excel and Power BI questions get company context.",
+   "callout": [
+    "EXCEL +",
+    "POWER BI"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-team-prepares-for-a-business-meeting-169/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  },
+  {
+   "narration": "And that's how one AI got three hundred fifty connectors.",
+   "callout": [
+    "350+ CONNECTORS",
+    "ONE AI?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4",
+   "clip_start": 8,
+   "crop": "center"
+  }
+ ]
+}
