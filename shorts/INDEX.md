@@ -1867,3 +1867,6 @@ Fleet 133 subs (was 89 Dec 13): Coupler 66, Sports 24, Travel 13, Math 9, Data 8
 - SumThing Sports — "4 Touchdowns on ONLY 17 Completions?!" — 21.70s, 720x1280, -21.4 dB — `2026-12-27-sumthing-sports-burrow-4td-17/` — VIRAL-TREND: Burrow 4 TDs/17 completions/117 yards (Precedent Daily/HornFootball Dec 27). **POSTED: https://youtube.com/shorts/Ck3f32fRYJc — comment PINNED.**
 - SumThing Pets — "148 MILLION Views — Pets Don't Care?!" — `2026-12-26-sumthing-pets-gojo-148m/` — VIRAL-TREND (queued). **BLOCKED: daily upload limit again; queued ready next run.**
 - SumThing ASMR — "Snow Crunching ASMR — No Talking" — `2026-12-26-sumthing-asmr-snow-crunch/` — VIRAL-MOLD PILLAR classic trigger (queued). **BLOCKED: daily upload limit again; queued ready next run.**
+
+## Dec 27, 2026 — hourly big-creator sweep (4:52–5:03 PM ET)
+- No new uploads on any of the 8 creators vs Dec 26 baselines (MrBeast Cpu37OcZkDs 1d, MrBeast Gaming LSKR1NUtAM4 8d, Stokes 9ByxvyTdgew 8d, Mark Rober Vd0ZKnoib7A 2d, Ryan k_bIJIvZZoQ 3w, Dude Perfect NdrrxNLAWgQ 1d, Zach King 9p1I5nP4TYQ 1d, Airrack rboninyLdiU 5d). All 16 tabs loaded (Videos + Shorts, Latest order), signed in, no bot block. Top-up: no last-24h uploads needing comments; all eight fleet channels at Dec 27 silly cap 3/3 after back-catalog run. No comments posted. Final active channel SumThing ASMR (@SumThingASMRHQ).
