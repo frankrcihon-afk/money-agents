@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-27-sumthing-data-claude-excel",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "Claude Just Moved INSIDE Excel?!",
+ "caption": "Microsoft began rolling out Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 in Microsoft Copilot on Dec 22, 2026 \u2014 in Word, Excel and PowerPoint, plus Copilot Chat, Cowork and Studio, connected to your files and meetings through Work IQ (Microsoft Copilot Blog Dec 22, 2026, reported Dec 25-26). Availability varies by region and organization. Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips\n#Shorts #Excel #Claude #AI #DataAnalysis",
+ "pin_comment": "Claude inside Excel \u2014 would you pick it over GPT for your spreadsheet?",
+ "segments": [
+  {
+   "narration": "Claude just moved inside Excel.",
+   "callout": [
+    "CLAUDE",
+    "INSIDE EXCEL"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Microsoft is rolling out two new Claude models in Copilot.",
+   "callout": [
+    "TWO CLAUDE",
+    "MODELS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-typing-on-a-laptop-keyboard-8013/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "Opus five point six and Sonnet five point six.",
+   "callout": [
+    "OPUS + SONNET",
+    "5.6"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-colleagues-discussing-work-at-the-office-914/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "They work in Excel, Word, and PowerPoint.",
+   "callout": [
+    "EXCEL, WORD",
+    "POWERPOINT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "Work IQ connects them to your files and meetings.",
+   "callout": [
+    "YOUR FILES",
+    "CONNECTED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-young-man-showing-results-in-a-meeting-726/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "Budgets and month-end reports are the pitch.",
+   "callout": [
+    "BUDGETS",
+    "MONTH-END"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-team-prepares-for-a-business-meeting-169/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  },
+  {
+   "narration": "And that's how Claude moved inside Excel.",
+   "callout": [
+    "CLAUDE",
+    "INSIDE EXCEL"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4",
+   "clip_start": 8,
+   "crop": "center"
+  }
+ ]
+}
