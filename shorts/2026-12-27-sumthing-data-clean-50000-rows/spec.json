@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-27-sumthing-data-clean-50000-rows",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "Excel AI Cleans 50,000 ROWS?!",
+ "caption": "Copilot Clean Data in Excel finds and fixes messy data \u2014 mixed currencies, uneven rounding \u2014 with reviewable suggestion cards. Microsoft says it works best up to about 100 columns and 50,000 rows, for Copilot customers in Excel for the web and Windows (Microsoft Support, checked Dec 27, 2026). Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips\n#Shorts #Excel #DataAnalysis #AI #Spreadsheets",
+ "pin_comment": "Would you trust AI to clean 50,000 rows of your spreadsheet?",
+ "segments": [
+  {
+   "narration": "Excel AI can now clean fifty thousand rows.",
+   "callout": [
+    "50,000 ROWS",
+    "CLEANED BY AI"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Copilot Clean Data hunts mixed currencies and uneven rounding.",
+   "callout": [
+    "MIXED CURRENCIES",
+    "FOUND"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-typing-on-a-laptop-keyboard-8013/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "It shows suggestion cards before changing anything.",
+   "callout": [
+    "REVIEW FIRST",
+    "THEN APPLY"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-colleagues-discussing-work-at-the-office-914/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "Microsoft says it works best up to one hundred columns.",
+   "callout": [
+    "100 COLUMNS",
+    "MAX SWEET SPOT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "And fifty thousand rows is the sweet spot ceiling.",
+   "callout": [
+    "50,000 ROWS",
+    "CEILING"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-young-man-showing-results-in-a-meeting-726/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "It is rolling out to Copilot customers on web and Windows.",
+   "callout": [
+    "WEB + WINDOWS",
+    "ROLLING OUT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-team-prepares-for-a-business-meeting-169/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  },
+  {
+   "narration": "And that's how Excel AI cleans fifty thousand rows.",
+   "callout": [
+    "50,000 ROWS",
+    "CLEANED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4",
+   "clip_start": 8,
+   "crop": "center"
+  }
+ ]
+}
