@@ -1842,3 +1842,15 @@ Fleet 133 subs (was 89 Dec 13): Coupler 66, Sports 24, Travel 13, Math 9, Data 8
 
 ## Dec 27, 2026 — hourly big-creator sweep (3:52–4:01 PM ET)
 - No new uploads on any of the 8 creators vs Dec 26 baselines (MrBeast Cpu37OcZkDs 1d, MrBeast Gaming LSKR1NUtAM4 8d, Stokes 9ByxvyTdgew 8d, Mark Rober Vd0ZKnoib7A 2d, Ryan k_bIJIvZZoQ 3w, Dude Perfect NdrrxNLAWgQ 1d, Zach King 9p1I5nP4TYQ 1d, Airrack rboninyLdiU 5d). All 16 tabs loaded (Videos + Shorts, Latest order), signed in, no bot block. Top-up: no last-24h uploads (closest items all shown 1d, already commented). No comments posted. Dec 27 silly unchanged by this run: Coupler 1/3, Data/InkSprocket/Math/Travel/Sports/Pets/ASMR 2/3, with remaining headroom claimed by the 3:41 PM back-catalog run. Final active channel Coupler & Cockpit.
+
+## Dec 27, 2026 — back-catalog discovery outcome (3:43–4:18 PM ET)
+- Outcome: 9 SILLY back-catalog comments POSTED (9/9), active channel verified before every comment, each verified visible under correct handle; no skips/blocks/duplicates/wrong-channel. Dec 27 silly now 3/3 all eight channels. Rotation started Mark Rober (repeated once, different videos); next creator Ryan Trahan. Final active channel SumThing ASMR (@SumThingASMRHQ).
+  - Coupler & Cockpit — Mark Rober "World's Largest Jello Pool- Can you swim in Jello?" (DPZzrlFCD_I, ~229M views, 7y) — Dec 27 — silly
+  - Coupler & Cockpit — Ryan Trahan "I Tried Every Seat on the Most Expensive Airline" (ymvjfu_Hm_8, 72M, 2y) — Dec 27 — silly
+  - SumThing Data — Dude Perfect "Water Bottle Flip 2 | Dude Perfect" (VJwoSfTOhyM, 714M, 9y) — Dec 27 — silly
+  - InkSprocket — Zach King "Furniture Optical Illusions - Zach King Magic" (FHJ3CMWnVxY, 92M, 7y) — Dec 27 — silly
+  - SumThing Math — Airrack "I Made The World's Largest Pizza (132 Feet)" (LrTKeT8xBRg, 32M, 3y) — Dec 27 — silly
+  - SumThing Travel — MrBeast "$1 vs $500,000 Plane Ticket!" (1WEAJ-DFkHE, 630M, 3y) — Dec 27 — silly
+  - SumThing Sports — MrBeast Gaming "1 vs 100 Player Manhunt!" (dLDj2TTyMGM, 166M, 5y) — Dec 27 — silly
+  - SumThing Pets — Stokes Twins "I Found 100 Puppies From A Dumpster!" (yf_J3vKDDg8, 90M, 3y) — Dec 27 — silly
+  - SumThing ASMR — Mark Rober "Backyard Squirrel Maze 1.0- Ninja Warrior Course" (hFZFjoX2cGg, 149M, 6y) — Dec 27 — silly
