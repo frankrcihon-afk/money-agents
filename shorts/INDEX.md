@@ -1836,3 +1836,6 @@ Fleet 133 subs (was 89 Dec 13): Coupler 66, Sports 24, Travel 13, Math 9, Data 8
 
 ## Dec 27, 2026 — hourly big-creator sweep (2:52–2:59 PM ET)
 - No new uploads on any of the 8 creators vs Dec 26 baselines (MrBeast Cpu37OcZkDs 1d, MrBeast Gaming LSKR1NUtAM4 8d, Stokes 9ByxvyTdgew 8d, Mark Rober Vd0ZKnoib7A 2d, Ryan k_bIJIvZZoQ 3w, Dude Perfect NdrrxNLAWgQ 1d, Zach King 9p1I5nP4TYQ 1d, Airrack rboninyLdiU 5d). All 16 tabs loaded (Videos + Shorts, Latest order), signed in, no bot block. Top-up: no last-24h uploads needing comments. No comments posted. Dec 27 silly unchanged: Coupler 1/3, Data/InkSprocket/Math/Travel/Sports/Pets/ASMR 2/3. Final active channel SumThing Travel (@SumThingTravel).
+
+## Dec 27, 2026 — back-catalog discovery run (~3:41 PM ET) — CLAIMED
+- Claim (job big-creator-backcatalog, before posting): Dec 27 silly Coupler 1/3, Data/InkSprocket/Math/Travel/Sports/Pets/ASMR 2/3 (hourly top-up MrBeast Cpu37OcZkDs all eight, Dude Perfect NdrrxNLAWgQ seven; no new big-creator uploads through 2:52 PM sweep). This run fills remaining headroom: Coupler 2, others 1 each = 9 SILLY back-catalog comments, rotation starting Mark Rober, older (>30d) most-viewed videos, spread across creators, no video reused from state file, verify active channel before every comment, no links/self-promo/sub-begging/generic praise.
