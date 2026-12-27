@@ -1,0 +1,3 @@
+MIT mathematician Andrew Sutherland independently audited OpenAI's formal Lean proofs for part of the Birch and Swinnerton-Dyer conjecture: all 48 automated checks passed on Dec 20, 2026, and a second round on isolated machines on Dec 24 gave the exact same result. Human peer review is still unfinished and the leading-coefficient part remains unsolved (Dec 26, 2026 science report). Footage is illustrative stock.
+Follow / subscribe / like @SumThingMath for daily math tricks
+#Shorts #Math #AI #MathNews #Science

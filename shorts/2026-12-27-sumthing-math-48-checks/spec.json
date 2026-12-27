@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-27-sumthing-math-48-checks",
+ "channel": "SumThing Math",
+ "handle": "@SumThingMath",
+ "tagline": "daily math tricks",
+ "bg": [
+  76,
+  29,
+  149
+ ],
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "title": "48 out of 48 Checks PASSED on an AI Proof?!",
+ "caption": "MIT mathematician Andrew Sutherland independently audited OpenAI's formal Lean proofs for part of the Birch and Swinnerton-Dyer conjecture: all 48 automated checks passed on Dec 20, 2026, and a second round on isolated machines on Dec 24 gave the exact same result. Human peer review is still unfinished and the leading-coefficient part remains unsolved (Dec 26, 2026 science report). Footage is illustrative stock.\nFollow / subscribe / like @SumThingMath for daily math tricks\n#Shorts #Math #AI #MathNews #Science",
+ "pin_comment": "48 out of 48 computer checks \u2014 do you trust an AI proof yet?",
+ "segments": [
+  {
+   "narration": "Forty-eight out of forty-eight checks passed on an AI proof.",
+   "callout": [
+    "48 / 48",
+    "CHECKS PASSED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "MIT audited OpenAI's proof of a famously hard conjecture.",
+   "callout": [
+    "MIT AUDITED",
+    "OPENAI"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-is-typing-something-on-the-whiteboard-426/720p.mp4",
+   "clip_start": 2,
+   "crop": "right"
+  },
+  {
+   "narration": "Every logical step was checked by computer, in Lean.",
+   "callout": [
+    "EVERY STEP",
+    "MACHINE-CHECKED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Then they reran it on isolated machines on December twenty-fourth.",
+   "callout": [
+    "RERUN",
+    "DEC 24"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-developer-7198/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Same exact result, every single time.",
+   "callout": [
+    "SAME RESULT",
+    "EVERY TIME"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Human peer review still is not finished, so it is not settled yet.",
+   "callout": [
+    "NOT SETTLED",
+    "YET"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-programming-on-a-macbook-6399/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "And that's how an AI proof passed forty-eight checks.",
+   "callout": [
+    "48 / 48",
+    "CHECKS PASSED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/720p.mp4",
+   "clip_start": 9,
+   "crop": "center"
+  }
+ ]
+}

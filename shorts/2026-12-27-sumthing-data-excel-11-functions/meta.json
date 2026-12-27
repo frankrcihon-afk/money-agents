@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-27-sumthing-data-excel-11-functions",
+  "title": "ONE Excel Cell Now Holds a WHOLE Record?!",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "duration": 23.408,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-27-sumthing-data-excel-11-functions/2026-12-27-sumthing-data-excel-11-functions.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "Microsoft's December 2026 Excel wave adds 11 new functions \u2014 ENTITY, nine dot functions and FORMATNUMBER \u2014 rolling out to Microsoft 365 Insiders. One cell can now hold an entire multi-field record, like a product with its supplier nested inside, instead of spreading it across lookup tables (Microsoft Excel Blog Dec 1, 2026; Microsoft 365 Insider Blog updated Dec 15, 2026; reported Dec 26-27, 2026). Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips\n#Shorts #Excel #DataAnalysis #Microsoft365 #Spreadsheets",
+  "pin_comment": "One cell holding a whole record \u2014 game changer or chaos?",
+  "format": "broll-v2",
+  "segment_durations": [
+    3.563,
+    2.971,
+    3.284,
+    3.98,
+    2.971,
+    3.876,
+    2.763
+  ],
+  "clips": [
+    {
+      "file": "coverr-a-busy-worker-working-on-a-modern-laptop-2893.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4"
+    },
+    {
+      "file": "coverr-typing-on-a-laptop-keyboard-8013.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-typing-on-a-laptop-keyboard-8013/720p.mp4"
+    },
+    {
+      "file": "coverr-colleagues-discussing-work-at-the-office-914.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-colleagues-discussing-work-at-the-office-914/720p.mp4"
+    },
+    {
+      "file": "coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4"
+    },
+    {
+      "file": "coverr-a-young-man-showing-results-in-a-meeting-726.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-young-man-showing-results-in-a-meeting-726/720p.mp4"
+    },
+    {
+      "file": "coverr-a-team-prepares-for-a-business-meeting-169.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-team-prepares-for-a-business-meeting-169/720p.mp4"
+    },
+    {
+      "file": "coverr-a-busy-worker-working-on-a-modern-laptop-2893.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-27-inksprocket-hexed-60pct-theaters",
+ "channel": "InkSprocket",
+ "handle": "@InkSprocket",
+ "tagline": "daily cartoons & stories",
+ "bg": [
+  30,
+  18,
+  48
+ ],
+ "accent": [
+  255,
+  199,
+  0
+ ],
+ "accent2": [
+  255,
+  107,
+  107
+ ],
+ "title": "Disney Lost 60% of Its Theaters in ONE Month?!",
+ "caption": "Disney's Hexed opened in 3,725 North American theaters on Nov 25, 2026, then lost 900 screens on Dec 18 and 800 more on Christmas Day \u2014 down to about 1,500, roughly 60% gone in a month. It has earned about $124.6 million worldwide against a reported $200 million production budget (WDW News Today / The Numbers / Box Office Mojo, Dec 26, 2026). Footage is illustrative stock.\nFollow / subscribe / like @InkSprocket for daily cartoons & stories\n#Shorts #Animation #Disney #BoxOffice #Cartoons",
+ "pin_comment": "Would you still go see Hexed before it leaves theaters?",
+ "segments": [
+  {
+   "narration": "Disney lost sixty percent of its theaters in one month.",
+   "callout": [
+    "60% OF",
+    "THEATERS GONE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-popcorn-maker-9220/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Hexed opened in three thousand seven hundred twenty-five theaters.",
+   "callout": [
+    "3,725",
+    "THEATERS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-popcorn-flying-from-a-box-with-a-red-background-9217/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Then nine hundred screens dropped it on December eighteenth.",
+   "callout": [
+    "-900 SCREENS",
+    "DEC 18"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-man-watches-an-animated-video-1415/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Eight hundred more vanished on Christmas Day alone.",
+   "callout": [
+    "-800 MORE",
+    "CHRISTMAS DAY"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-popcorn-maker-9220/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "Now it plays in only about fifteen hundred locations.",
+   "callout": [
+    "1,500",
+    "LEFT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-popcorn-flying-from-a-box-with-a-red-background-9217/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "One hundred twenty-five million earned, against a two hundred million budget.",
+   "callout": [
+    "$125M vs",
+    "$200M BUDGET"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-man-watches-an-animated-video-1415/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "And that's how Disney lost sixty percent of its theaters.",
+   "callout": [
+    "60% OF",
+    "THEATERS GONE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-popcorn-maker-9220/720p.mp4",
+   "clip_start": 8,
+   "crop": "center"
+  }
+ ]
+}
