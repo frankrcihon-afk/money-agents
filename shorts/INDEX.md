@@ -2071,3 +2071,6 @@ Full numbers in `../metrics.md` (read Dec 27, 7:40–8:07 PM ET, read-only). Fle
   - SILLY — SumThing Pets — Mark Rober "Backyard Squirrel Maze 2.0- The Walnut Heist" — https://www.youtube.com/watch?v=DTvS9lvRxZ8
   - SILLY — SumThing ASMR — MrBeast Gaming "World's Largest Explosion!" — https://www.youtube.com/watch?v=ABTdTTnnEU8
   - SILLY — SumThing ASMR — MrBeast "$1 vs $1,000,000 Hotel Room!" — https://www.youtube.com/watch?v=iogcY_4xGjo
+
+## Dec 28, 2026 — hourly big-creator sweep (4:52–5:03 PM ET)
+- 1 NEW upload — Dude Perfect Short aCAXyG5Y8Jw "Which Is The Worst? 🤣" (~39 min old at check, supersedes NdrrxNLAWgQ). NOT commented on: all eight fleet channels already at Dec 28 silly cap 3/3 (1 Stokes hourly + 2 back-catalog each), all skipped per cap rule; eligible for Dec 29 last-24h top-up until ~4:24 PM ET Dec 29. Other 7 creators no new vs baselines (MrBeast Cpu37OcZkDs 2d, MrBeast Gaming LSKR1NUtAM4 9d, Stokes 548NNE3VTsE 15h, Mark Rober Vd0ZKnoib7A 3d, Ryan k_bIJIvZZoQ 3w, Zach King 9p1I5nP4TYQ 2d, Airrack rboninyLdiU 6d). All 16 tabs loaded (Videos + Shorts, Latest order), signed in, no bot block. Top-up: last-24h = Stokes 548NNE3VTsE (already commented by all eight) + Dude Perfect aCAXyG5Y8Jw (cap-skipped); no headroom. No comments posted. Final active Coupler & Cockpit (@CouplerAndCockpit).
