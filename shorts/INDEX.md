@@ -2004,3 +2004,6 @@ Full numbers in `../metrics.md` (read Dec 27, 7:40–8:07 PM ET, read-only). Fle
 - SumThing Sports — "OKC Won by 17 With 8 Players OUT?!" — 21.21s, 720x1280, -21.0 dB — `2026-12-28-sumthing-sports-okc-8-out/` — VIRAL-TREND: OKC 119-102 at Houston without Gilgeous-Alexander, 8 out, 63-42 second half (Precedent Daily Dec 28). **POSTED: https://youtube.com/shorts/t_4fXStbd-o — comment PINNED.**
 - SumThing Pets — "This Quokka Broke Into a Tent — 1.8M Views" — `2026-12-28-sumthing-pets-quokka-tent/` — VIRAL-TREND (queued). **BLOCKED: daily upload limit again; queued ready next run.**
 - SumThing ASMR — "Ocean Waves ASMR — No Talking" — `2026-12-28-sumthing-asmr-ocean-waves/` — VIRAL-MOLD PILLAR classic trigger (queued). **BLOCKED: daily upload limit again; queued ready next run.**
+
+## Dec 28, 2026 — hourly big-creator sweep (10:52–10:55 AM ET)
+- No new uploads on any of the 8 creators vs baselines (MrBeast Cpu37OcZkDs 1d, MrBeast Gaming LSKR1NUtAM4 8d, Stokes 548NNE3VTsE ~9h, Mark Rober Vd0ZKnoib7A 3d, Ryan k_bIJIvZZoQ 3w, Dude Perfect NdrrxNLAWgQ 1d, Zach King 9p1I5nP4TYQ 2d, Airrack rboninyLdiU 5d). All 16 tabs loaded (Videos + Shorts, Latest order), signed in, no bot block. Top-up: only last-24h upload Stokes 548NNE3VTsE already commented by all eight; Dec 28 silly remains 1/3 all eight. No comments posted. Final active SumThing ASMR (@SumThingASMRHQ).
