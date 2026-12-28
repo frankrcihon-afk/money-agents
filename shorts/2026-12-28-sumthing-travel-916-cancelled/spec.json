@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-28-sumthing-travel-916-cancelled",
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "title": "916 Flights Cancelled by 10 AM?!",
+ "caption": "By 10:05 a.m. ET on Dec 28, 2026 FlightAware counted 916 US cancellations and 1,935 delays as a nor'easter hit the East Coast; LaGuardia had 188 cancellations and Boston Logan 183 (FlightAware via AeroCorner, Dec 28, 2026). Footage is illustrative stock.\nFollow / subscribe / like @SumThingTravel for daily travel hacks\n#Shorts #Travel #Flights #NorEaster #FlightDelays",
+ "pin_comment": "Would you fly today or rebook?",
+ "segments": [
+  {
+   "narration": "Nine hundred sixteen flights were cancelled by ten AM.",
+   "callout": [
+    "916 CANCELLED",
+    "BY 10 AM?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Another one thousand nine hundred thirty-five were delayed.",
+   "callout": [
+    "1,935",
+    "DELAYED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-men-waiting-for-a-flight-1204/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "LaGuardia alone lost one hundred eighty-eight flights.",
+   "callout": [
+    "LAGUARDIA",
+    "188 GONE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-man-using-phone-at-airport-2719/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "Boston Logan was right behind at one eighty-three.",
+   "callout": [
+    "BOSTON",
+    "183 GONE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "That is about one in five LaGuardia departures.",
+   "callout": [
+    "1 IN 5",
+    "DEPARTURES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-boarding-a-plane-5868/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "Wind gusts topped fifty-nine miles per hour.",
+   "callout": [
+    "59 MPH",
+    "GUSTS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-city-buildings-on-a-rainy-day-1854/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "That is how nine sixteen flights vanished by ten.",
+   "callout": [
+    "916",
+    "CANCELLED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}
