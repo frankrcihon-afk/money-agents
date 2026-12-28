@@ -2048,3 +2048,26 @@ Full numbers in `../metrics.md` (read Dec 27, 7:40–8:07 PM ET, read-only). Fle
 
 ## Dec 28, 2026 — hourly big-creator sweep (3:53–4:00 PM ET)
 - No new uploads on any of the 8 creators vs baselines (MrBeast Cpu37OcZkDs 2d, MrBeast Gaming LSKR1NUtAM4 9d, Stokes 548NNE3VTsE 14h, Mark Rober Vd0ZKnoib7A 3d, Ryan k_bIJIvZZoQ 3w, Dude Perfect NdrrxNLAWgQ 2d, Zach King 9p1I5nP4TYQ 2d, Airrack rboninyLdiU 6d). All 16 tabs loaded (Videos + Shorts, Latest order), signed in, no bot block. Top-up: only last-24h upload Stokes 548NNE3VTsE already commented by all eight; Dec 28 silly remains 1/3 all eight. No comments posted. Final active Coupler & Cockpit (@CouplerAndCockpit).
+
+## Dec 28, 2026 — shorts-every-3-hours run (4:20 PM ET slot, eight channels) — CLAIMED
+- Trend research first (Dec 28 sources), viral bar + Big Boy model. Data AutosheetBench 191 Excel/Sheets tasks, GPT-6.3 Astra 97.6% Excel but ChatGPT-in-Sheets chart tasks 3.3% (icreat.ai Dec 28); Coupler JetBlue cancelled 1 in 10 flights + 200 delays, winds over 61 mph (Simple Flying Dec 28 1:36 PM ET); Travel over 1,000 US cancellations + 4,700 delays by 3:30 PM ET (FlightAware via USA Today Dec 28); Sports Knicks beat Nets 115-106 for 16th straight win in matchup, Nets winless vs Knicks since Jan 28, 2023 (AAP Dec 28). InkSprocket Toy Story 5 / Math 384GB / Pets quokka / ASMR ocean-waves queued files retried once, no rebuild.
+- Coupler cross-post claim (job shorts-every-3-hours, before upload): media `2026-12-28-coupler-jetblue-1-in-10/2026-12-28-coupler-jetblue-1-in-10.mp4`, exact title "JetBlue Cancelled 1 in 10 Flights?!" — Instagram @couplerandcockpit, TikTok @coupler.and.cockpit, Facebook Coupler & Cockpit — status queued/parked per Dec 20 playbook (logins unconfirmed by Frank; sign-in pages not opened).
+
+## Dec 28, 2026 — big-creator back-catalog (~3:41–4:26 PM ET) — POSTED 16/16
+- Headroom: all eight channels were 1/3 silly (Stokes Twins 548NNE3VTsE hourly sweep); posted 2 SILLY per channel on 16 distinct older (>30d, Popular-sorted) videos, all verified visible under the correct handle, active channel verified before every comment; no links/self-promo, no wrong-channel posts, no rate limits. All eight now 3/3 silly today. Rotation started at Ryan Trahan, advanced to Dude Perfect. Final active channel SumThing ASMR (@SumThingASMRHQ).
+  - SILLY — SumThing Data — Ryan Trahan "I Spent 100 Days in the Metaverse" — https://www.youtube.com/watch?v=mufeRQYgqZc
+  - SILLY — SumThing Data — Dude Perfect "Real Life Trick Shots 2 | Dude Perfect" — https://www.youtube.com/watch?v=VRJmcxCrAOA
+  - SILLY — Coupler & Cockpit — Mark Rober "Egg Drop From Space" — https://www.youtube.com/watch?v=BYVZh5kqaFg
+  - SILLY — Coupler & Cockpit — MrBeast Gaming "1,000 Tanks Vs Titan Enderman!" — https://www.youtube.com/watch?v=IyEBRZsLZc8
+  - SILLY — InkSprocket — Zach King "Best of Zach King Magic Compilation 2020 - Part 1" — https://www.youtube.com/watch?v=mlSRMQCnY1g
+  - SILLY — InkSprocket — Stokes Twins "I Built 5 SECRET Rooms You'd Never Find!" — https://www.youtube.com/watch?v=-5bcG6tZKx8
+  - SILLY — SumThing Math — Ryan Trahan "I Flew Around the World in First Class" — https://www.youtube.com/watch?v=mDnQnoNhez0
+  - SILLY — SumThing Math — Airrack "What Happens If You Hire 100 Bodyguards?" — https://www.youtube.com/watch?v=b6fIzFW6M1w
+  - SILLY — SumThing Travel — MrBeast "$1 vs $250,000 Vacation!" — https://www.youtube.com/watch?v=jObOjhUkf50
+  - SILLY — SumThing Travel — Zach King "Zach King's Best Magic Videos of 2020" — https://www.youtube.com/watch?v=44HXLCsdIk8
+  - SILLY — SumThing Sports — Dude Perfect "Airplane Trick Shots | Dude Perfect" — https://www.youtube.com/watch?v=8IQbF0IK-f4
+  - SILLY — SumThing Sports — Airrack "Walking On Water Prank" — https://www.youtube.com/watch?v=RPH2APBoVtI
+  - SILLY — SumThing Pets — Stokes Twins "I Built 3 SECRET Rooms In School!" — https://www.youtube.com/watch?v=wSxZzlKl0-U
+  - SILLY — SumThing Pets — Mark Rober "Backyard Squirrel Maze 2.0- The Walnut Heist" — https://www.youtube.com/watch?v=DTvS9lvRxZ8
+  - SILLY — SumThing ASMR — MrBeast Gaming "World's Largest Explosion!" — https://www.youtube.com/watch?v=ABTdTTnnEU8
+  - SILLY — SumThing ASMR — MrBeast "$1 vs $1,000,000 Hotel Room!" — https://www.youtube.com/watch?v=iogcY_4xGjo
