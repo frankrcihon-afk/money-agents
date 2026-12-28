@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-27-sumthing-data-spacex-cursor-60b",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "SpaceX Paid $60 BILLION for a Coding App?!",
+ "caption": "SpaceX's purchase of AI coding startup Cursor, valued at $60 billion, was the largest of 533 venture-backed acquisitions in 2026, with $224 billion disclosed value and at least 48 deals of $1 billion or more (Crunchbase Dec 23, 2026, reported Dec 27). Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips\n#Shorts #SpaceX #AI #DataAnalysis #TechNews",
+ "pin_comment": "$60 billion for a coding app \u2014 genius or madness?",
+ "segments": [
+  {
+   "narration": "SpaceX paid sixty billion dollars for a coding app.",
+   "callout": [
+    "$60 BILLION",
+    "FOR AN APP?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "The app is Cursor, an AI coding startup.",
+   "callout": [
+    "CURSOR",
+    "AI CODING APP"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-typing-on-a-laptop-keyboard-8013/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "It was the biggest acquisition of the entire year.",
+   "callout": [
+    "BIGGEST DEAL",
+    "OF THE YEAR"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-colleagues-discussing-work-at-the-office-914/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "Five hundred thirty-three deals totaled two hundred twenty-four billion.",
+   "callout": [
+    "533 DEALS",
+    "$224 BILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "At least forty-eight deals cleared one billion each.",
+   "callout": [
+    "48 DEALS",
+    "OVER $1 BILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-young-man-showing-results-in-a-meeting-726/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "AI startups took fifty-six percent of all disclosed value.",
+   "callout": [
+    "56% OF VALUE",
+    "WENT TO AI"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-team-prepares-for-a-business-meeting-169/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "That's why SpaceX paid sixty billion for an app.",
+   "callout": [
+    "$60 BILLION",
+    "FOR AN APP"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-27-sumthing-math-bsd-5047-pages",
+ "channel": "SumThing Math",
+ "handle": "@SumThingMath",
+ "tagline": "daily math tricks",
+ "bg": [
+  76,
+  29,
+  149
+ ],
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "title": "5,047 Pages to Prove ONE Math Problem?!",
+ "caption": "OpenAI expanded its claimed Birch and Swinnerton-Dyer proof to 12 papers and 5,047 pages on Dec 27, 2026; MIT's Andrew Sutherland reported 70 of 88 checks passed, none rejecting, main theorem's two heaviest checks still pending \u2014 not peer reviewed, $1M Clay prize not awarded (Lattice/Maccus, Dec 27, 2026). Footage is illustrative stock.\nFollow / subscribe / like @SumThingMath for daily math tricks\n#Shorts #Math #OpenAI #MillenniumPrize #MathTricks",
+ "pin_comment": "5,047 pages \u2014 would you trust an AI proof no human has read?",
+ "segments": [
+  {
+   "narration": "Five thousand forty-seven pages to prove one math problem.",
+   "callout": [
+    "5,047 PAGES",
+    "ONE PROBLEM?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "OpenAI claims it solved Birch and Swinnerton-Dyer.",
+   "callout": [
+    "OPENAI CLAIMS",
+    "BSD SOLVED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-is-typing-something-on-the-whiteboard-426/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "That problem carries a one million dollar prize.",
+   "callout": [
+    "$1 MILLION",
+    "PRIZE PROBLEM"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "Twelve papers, millions of lines of checking code.",
+   "callout": [
+    "12 PAPERS",
+    "MILLIONS OF LINES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-developer-7198/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "An MIT checker passed seventy of eighty-eight checks.",
+   "callout": [
+    "70 OF 88",
+    "CHECKS PASSED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "But the two heaviest checks are still pending.",
+   "callout": [
+    "2 HEAVIEST",
+    "STILL PENDING"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-programming-on-a-macbook-6399/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "That's why five thousand pages still isn't proof yet.",
+   "callout": [
+    "5,047 PAGES",
+    "NOT PROOF YET"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}
