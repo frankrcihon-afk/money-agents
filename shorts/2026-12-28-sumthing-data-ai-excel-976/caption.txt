@@ -1,0 +1,3 @@
+AutosheetBench tested AI on 191 everyday Excel and Google Sheets tasks; GPT-6.3 Astra in Autosheet led Excel at 97.6%, while ChatGPT in Sheets chart tasks scored just 3.3% (icreat.ai, Dec 28, 2026; latest run Dec 22). Footage is illustrative stock.
+Follow / subscribe / like @SumThingData for daily data tips
+#Shorts #Excel #AI #DataAnalysis #Spreadsheets

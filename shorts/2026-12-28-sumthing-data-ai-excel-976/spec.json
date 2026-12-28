@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-28-sumthing-data-ai-excel-976",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "AI Scored 97.6% on Excel Tasks?!",
+ "caption": "AutosheetBench tested AI on 191 everyday Excel and Google Sheets tasks; GPT-6.3 Astra in Autosheet led Excel at 97.6%, while ChatGPT in Sheets chart tasks scored just 3.3% (icreat.ai, Dec 28, 2026; latest run Dec 22). Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips\n#Shorts #Excel #AI #DataAnalysis #Spreadsheets",
+ "pin_comment": "Would you trust AI with your spreadsheet yet?",
+ "segments": [
+  {
+   "narration": "AI just scored ninety seven point six percent on Excel.",
+   "callout": [
+    "97.6%",
+    "ON EXCEL?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-typing-on-a-laptop-keyboard-8013/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "The test used one hundred ninety one spreadsheet tasks.",
+   "callout": [
+    "191 TASKS",
+    "TESTED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "The top model nearly aced every Excel job.",
+   "callout": [
+    "NEARLY",
+    "PERFECT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-colleagues-discussing-work-at-the-office-914/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "But one rival collapsed on a basic skill.",
+   "callout": [
+    "BUT WAIT",
+    "CHARTS..."
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "ChatGPT in Sheets scored three point three percent on charts.",
+   "callout": [
+    "3.3%",
+    "ON CHARTS?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-young-man-showing-results-in-a-meeting-726/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "Ninety seven on formulas, three on pictures.",
+   "callout": [
+    "97% vs 3%",
+    "SAME AI ERA"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-team-prepares-for-a-business-meeting-169/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "That is how AI scored ninety seven on Excel.",
+   "callout": [
+    "AI + EXCEL",
+    "97.6%"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-typing-on-a-laptop-keyboard-8013/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}

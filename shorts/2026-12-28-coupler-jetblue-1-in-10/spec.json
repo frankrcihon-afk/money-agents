@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-28-coupler-jetblue-1-in-10",
+ "channel": "Coupler & Cockpit",
+ "handle": "@CouplerAndCockpit",
+ "tagline": "daily planes & trains",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  56,
+  189,
+  248
+ ],
+ "accent2": [
+  245,
+  158,
+  11
+ ],
+ "title": "JetBlue Cancelled 1 in 10 Flights?!",
+ "caption": "JetBlue cancelled one in ten flights and delayed more than 200 on Dec 28, 2026 as a nor'easter hit its Northeast hubs with winds over 61 mph; at LaGuardia half of JetBlue's flights were cancelled (Simple Flying, Dec 28, 2026, 1:36 PM ET, FlightAware data). Footage is illustrative stock.\n\ud83d\ude82\u2708\ufe0f Coupler & Cockpit merch (logo tees, CLEAR TO CROSS, PLANE vs TRAIN): https://app.amazecommerce.com/shop/couplerandcockpit\nSubscribe @CouplerAndCockpit for daily plane & train stories!\n#Shorts #Aviation #JetBlue #Flights #Airplanes",
+ "pin_comment": "Would you fly through a nor'easter or rebook? Merch: https://app.amazecommerce.com/shop/couplerandcockpit",
+ "segments": [
+  {
+   "narration": "JetBlue cancelled one in ten flights today.",
+   "callout": [
+    "1 IN 10",
+    "CANCELLED?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-boarding-a-plane-5868/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "More than two hundred more flights ran late.",
+   "callout": [
+    "200+",
+    "DELAYED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "A nor'easter slammed its Northeast hubs.",
+   "callout": [
+    "NOR'EASTER",
+    "HITS HUBS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-city-buildings-on-a-rainy-day-1854/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "Winds topped sixty one miles per hour.",
+   "callout": [
+    "61 MPH",
+    "WINDS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-men-waiting-for-a-flight-1204/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "At LaGuardia, half its flights were cancelled.",
+   "callout": [
+    "50% AT",
+    "LAGUARDIA"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-man-using-phone-at-airport-2719/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "Boston and JFK took heavy cuts too. Passengers got waivers to change flights booked for Monday and Tuesday.",
+   "callout": [
+    "BOSTON + JFK",
+    "HIT HARD"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "That is how JetBlue lost one in ten.",
+   "callout": [
+    "JETBLUE",
+    "1 IN 10"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-boarding-a-plane-5868/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}
