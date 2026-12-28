@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-28-sumthing-math-384gb-proof",
+  "title": "This Math Proof Nearly Crashed a 384GB Machine?!",
+  "channel": "SumThing Math",
+  "handle": "@SumThingMath",
+  "duration": 22.608,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-28-sumthing-math-384gb-proof/2026-12-28-sumthing-math-384gb-proof.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "Two programs checking OpenAI's claimed full Birch and Swinnerton-Dyer proof side by side nearly ran a 384 GB machine out of memory; the eight manuscripts total 2,478 pages and are not peer-reviewed (Maccus/RingkasNow, Dec 27, 2026). Footage is illustrative stock.\nFollow / subscribe / like @SumThingMath for daily math tricks\n#Shorts #Math #AI #MillenniumPrize #Proof",
+  "pin_comment": "Should a computer-checked proof count before humans read it?",
+  "format": "broll-v2",
+  "segment_durations": [
+    4.328,
+    2.763,
+    2.867,
+    2.589,
+    3.737,
+    2.484,
+    3.841
+  ],
+  "clips": [
+    {
+      "file": "coverr-coding-sequences-9906.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/720p.mp4"
+    },
+    {
+      "file": "coverr-a-guy-is-typing-something-on-the-whiteboard-426.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-guy-is-typing-something-on-the-whiteboard-426/720p.mp4"
+    },
+    {
+      "file": "coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/720p.mp4"
+    },
+    {
+      "file": "coverr-coding-developer-7198.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-coding-developer-7198/720p.mp4"
+    },
+    {
+      "file": "coverr-coding-on-a-laptop-2116.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/720p.mp4"
+    },
+    {
+      "file": "coverr-programming-on-a-macbook-6399.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-programming-on-a-macbook-6399/720p.mp4"
+    },
+    {
+      "file": "coverr-coding-sequences-9906.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/720p.mp4"
+    }
+  ]
+}

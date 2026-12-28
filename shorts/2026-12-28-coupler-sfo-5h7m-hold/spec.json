@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-28-coupler-sfo-5h7m-hold",
+ "channel": "Coupler & Cockpit",
+ "handle": "@CouplerAndCockpit",
+ "tagline": "daily planes & trains",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  56,
+  189,
+  248
+ ],
+ "accent2": [
+  245,
+  158,
+  11
+ ],
+ "title": "5 HOURS 7 MINUTES Held for San Francisco?!",
+ "caption": "The FAA ground delay program for San Francisco International on Dec 27, 2026 averaged 147 minutes with a maximum hold of 5 hours 7 minutes, blamed on Northern California approach-control staffing (FAA advisory 176 via Daily Way News, Dec 27, 2026). Footage is illustrative stock.\n\ud83d\ude82\u2708\ufe0f Coupler & Cockpit merch (logo tees, CLEAR TO CROSS, PLANE vs TRAIN): https://app.amazecommerce.com/shop/couplerandcockpit\nSubscribe @CouplerAndCockpit for daily plane & train stories!\n#Shorts #Aviation #Flights #SanFrancisco #Airports",
+ "pin_comment": "Would you wait 5 hours, or rebook? Merch: https://app.amazecommerce.com/shop/couplerandcockpit",
+ "segments": [
+  {
+   "narration": "Some flights to San Francisco were held over five hours.",
+   "callout": [
+    "5H 7M HOLD",
+    "SAN FRANCISCO?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "The longest wait hit five hours, seven minutes.",
+   "callout": [
+    "5 HOURS",
+    "7 MINUTES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-men-waiting-for-a-flight-1204/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "The average delay was one hundred forty-seven minutes.",
+   "callout": [
+    "147 MINUTES",
+    "AVERAGE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-man-using-phone-at-airport-2719/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "The FAA blamed air traffic staffing, not weather.",
+   "callout": [
+    "STAFFING",
+    "NOT WEATHER"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "Arrivals were cut to twenty-eight planes an hour.",
+   "callout": [
+    "28 / HOUR",
+    "ARRIVALS CUT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-boarding-a-plane-5868/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "The program ran until nearly midnight Pacific.",
+   "callout": [
+    "UNTIL 11:59 PM",
+    "PACIFIC"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-city-buildings-on-a-rainy-day-1854/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "That is how one airport held flights five hours.",
+   "callout": [
+    "5H 7M",
+    "HELD"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}

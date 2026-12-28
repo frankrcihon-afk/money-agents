@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-28-sumthing-data-bay-area-16t",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "One Region's AI Companies Hit $16 TRILLION?!",
+ "caption": "The Bay Area's top 50 AI-era companies passed $16 trillion for the first time, reaching $16.02 trillion after gaining $302 billion since Dec 18, 2026 (AI Gold Rush Tracker, Dec 27, 2026). Anthropic alone closed at a record $2.10 trillion. Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips\n#Shorts #AI #DataAnalysis #TechNews #SiliconValley",
+ "pin_comment": "$16 trillion in one region \u2014 genius or bubble?",
+ "segments": [
+  {
+   "narration": "One region's top companies just passed sixteen trillion dollars.",
+   "callout": [
+    "$16 TRILLION",
+    "ONE REGION?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "The Bay Area top fifty hit sixteen point zero two trillion.",
+   "callout": [
+    "BAY AREA",
+    "TOP 50"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-typing-on-a-laptop-keyboard-8013/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "That is a three hundred two billion dollar jump.",
+   "callout": [
+    "+$302 BILLION",
+    "SINCE DEC 18"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-colleagues-discussing-work-at-the-office-914/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "San Francisco alone reached four point one three trillion.",
+   "callout": [
+    "$4.13 TRILLION",
+    "SAN FRANCISCO"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "Anthropic closed at a record two point one trillion.",
+   "callout": [
+    "ANTHROPIC",
+    "$2.10 TRILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-young-man-showing-results-in-a-meeting-726/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "Alphabet and Nvidia added trillions more combined.",
+   "callout": [
+    "ALPHABET + NVIDIA",
+    "$7 TRILLION"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-team-prepares-for-a-business-meeting-169/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "That is how one region passed sixteen trillion dollars.",
+   "callout": [
+    "$16 TRILLION",
+    "FIRST TIME"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}

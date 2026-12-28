@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-28-sumthing-math-384gb-proof",
+ "channel": "SumThing Math",
+ "handle": "@SumThingMath",
+ "tagline": "daily math tricks",
+ "bg": [
+  76,
+  29,
+  149
+ ],
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "title": "This Math Proof Nearly Crashed a 384GB Machine?!",
+ "caption": "Two programs checking OpenAI's claimed full Birch and Swinnerton-Dyer proof side by side nearly ran a 384 GB machine out of memory; the eight manuscripts total 2,478 pages and are not peer-reviewed (Maccus/RingkasNow, Dec 27, 2026). Footage is illustrative stock.\nFollow / subscribe / like @SumThingMath for daily math tricks\n#Shorts #Math #AI #MillenniumPrize #Proof",
+ "pin_comment": "Should a computer-checked proof count before humans read it?",
+ "segments": [
+  {
+   "narration": "This math proof nearly crashed a three hundred eighty-four gigabyte machine.",
+   "callout": [
+    "384GB MACHINE",
+    "NEARLY CRASHED?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Two checker programs ran side by side.",
+   "callout": [
+    "2 CHECKERS",
+    "SIDE BY SIDE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-is-typing-something-on-the-whiteboard-426/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Together they nearly exhausted all the memory.",
+   "callout": [
+    "MEMORY",
+    "ALMOST GONE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "One had to be shut off so the other finished.",
+   "callout": [
+    "ONE STOPPED",
+    "ONE FINISHED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-developer-7198/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "The proof runs two thousand four hundred seventy-eight pages.",
+   "callout": [
+    "2,478 PAGES",
+    "8 PAPERS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "It appeared in just six days, unreviewed.",
+   "callout": [
+    "6 DAYS",
+    "NOT PEER-REVIEWED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-programming-on-a-macbook-6399/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "That is how one proof nearly crashed a giant machine.",
+   "callout": [
+    "384GB",
+    "NEARLY CRASHED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}
