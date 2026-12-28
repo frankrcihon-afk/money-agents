@@ -1931,3 +1931,6 @@ Full numbers in `../metrics.md` (read Dec 27, 7:40–8:07 PM ET, read-only). Fle
 
 ## Dec 27, 2026 — hourly big-creator sweep (11:52–11:57 PM ET)
 - No new uploads on any of the 8 creators vs Dec 26 baselines (MrBeast Cpu37OcZkDs 1d, MrBeast Gaming LSKR1NUtAM4 8d, Stokes 9ByxvyTdgew 8d, Mark Rober Vd0ZKnoib7A 2d, Ryan k_bIJIvZZoQ 3w, Dude Perfect NdrrxNLAWgQ 1d, Zach King 9p1I5nP4TYQ 1d, Airrack rboninyLdiU 5d). All 16 tabs loaded (Videos + Shorts, Latest order), signed in, no bot block. Top-up: no confirmed last-24h uploads needing comments; all eight fleet channels at Dec 27 silly cap 3/3. No comments posted.
+
+## Dec 28, 2026 — hourly big-creator sweep (12:53–1:02 AM ET)
+- No new uploads on any of the 8 creators vs Dec 26 baselines (MrBeast Cpu37OcZkDs, MrBeast Gaming LSKR1NUtAM4 2d, Stokes 9ByxvyTdgew 8d, Mark Rober Vd0ZKnoib7A 2d, Ryan k_bIJIvZZoQ, Dude Perfect NdrrxNLAWgQ, Zach King 9p1I5nP4TYQ 1d, Airrack rboninyLdiU 5d). All 16 tabs loaded (Videos + Shorts, Latest order), signed in, no bot block. Top-up: no strictly last-24h uploads needing comments; Dec 28 silly 0/3 all eight. No comments posted. Final active channel SumThing ASMR (@SumThingASMRHQ).
