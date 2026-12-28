@@ -2042,3 +2042,6 @@ Full numbers in `../metrics.md` (read Dec 27, 7:40–8:07 PM ET, read-only). Fle
 - SumThing Sports — "Spurs Won by 36 WITHOUT Wemby?!" — 23.79s, 720x1280, -21.1 dB — `2026-12-28-sumthing-sports-spurs-36-no-wemby/` — VIRAL-TREND: Spurs 132-96 Hawks without Wembanyama, 28-6 (Huffman/State and Nation Dec 28). **POSTED: https://youtube.com/shorts/M5Bgn7TaJ8g — comment PINNED.**
 - SumThing Pets — "This Quokka Broke Into a Tent — 1.8M Views" — `2026-12-28-sumthing-pets-quokka-tent/` — VIRAL-TREND (queued). **BLOCKED: daily upload limit again; queued ready next run.**
 - SumThing ASMR — "Ocean Waves ASMR — No Talking" — `2026-12-28-sumthing-asmr-ocean-waves/` — VIRAL-MOLD PILLAR classic trigger (queued). **BLOCKED: daily upload limit again; queued ready next run.**
+
+## Dec 28, 2026 — hourly big-creator sweep (2:52–2:59 PM ET)
+- No new uploads on any of the 8 creators vs baselines (MrBeast Cpu37OcZkDs 2d, MrBeast Gaming LSKR1NUtAM4 9d, Stokes 548NNE3VTsE 13h, Mark Rober Vd0ZKnoib7A 3d, Ryan k_bIJIvZZoQ 3w, Dude Perfect NdrrxNLAWgQ 2d, Zach King 9p1I5nP4TYQ 2d, Airrack rboninyLdiU 6d). All 16 tabs loaded (Videos + Shorts, Latest order), signed in, no bot block. Top-up: only last-24h upload Stokes 548NNE3VTsE already commented by all eight; Dec 28 silly remains 1/3 all eight. No comments posted. Final active SumThing Travel (@SumThingTravel).
