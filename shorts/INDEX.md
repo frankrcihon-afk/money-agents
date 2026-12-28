@@ -1966,3 +1966,6 @@ Full numbers in `../metrics.md` (read Dec 27, 7:40–8:07 PM ET, read-only). Fle
 - SumThing Sports — "Austin Reaves Dropped 40 With Luka OUT?!" — 20.03s, 720x1280, -20.9 dB — `2026-12-28-sumthing-sports-reaves-40/` — VIRAL-TREND: Reaves 40 pts/9 ast, Lakers 110-98, Doncic out (HoopMetrics Dec 27-28). **POSTED: https://youtube.com/shorts/bZImDHO9kGc — comment PINNED.**
 - SumThing Pets — "This Quokka Broke Into a Tent — 1.8M Views" — `2026-12-28-sumthing-pets-quokka-tent/` — VIRAL-TREND (queued). **BLOCKED: daily upload limit again; queued ready next run.**
 - SumThing ASMR — "Ocean Waves ASMR — No Talking" — `2026-12-28-sumthing-asmr-ocean-waves/` — VIRAL-MOLD PILLAR classic trigger (queued). **BLOCKED: daily upload limit again; queued ready next run.**
+
+## Dec 28, 2026 — hourly big-creator sweep (5:53–6:08 AM ET)
+- No new uploads on any of the 8 creators vs baselines (MrBeast Cpu37OcZkDs 1d, MrBeast Gaming LSKR1NUtAM4 8d, Stokes 548NNE3VTsE 4h, Mark Rober Vd0ZKnoib7A 2d, Ryan k_bIJIvZZoQ 3w, Dude Perfect NdrrxNLAWgQ 1d, Zach King 9p1I5nP4TYQ 1d, Airrack rboninyLdiU 5d). All 16 tabs loaded (Videos + Shorts, Latest order), signed in, no bot block. Top-up: only clear last-24h upload Stokes 548NNE3VTsE already commented by all eight; Dec 28 silly remains 1/3 all eight. No comments posted. Final active SumThing ASMR (@SumThingASMRHQ).
