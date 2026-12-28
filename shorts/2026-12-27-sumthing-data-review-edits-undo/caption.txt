@@ -1,0 +1,3 @@
+Excel's new Review edits lists every change Copilot made to your workbook so you can undo only the wrong one, or undo all; Show Changes now filters Copilot vs human edits across up to 365 days. Rolling out mid-December 2026 to late January 2027 (Microsoft Dec 16, 2026; reported Dec 25-27). Footage is illustrative stock.
+Follow / subscribe / like @SumThingData for daily data tips
+#Shorts #Excel #AI #DataAnalysis #Copilot

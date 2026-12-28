@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-27-sumthing-data-review-edits-undo",
+  "title": "Undo ONLY the AI's Wrong Excel Edit?!",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "duration": 22.643,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2026-12-27-sumthing-data-review-edits-undo/2026-12-27-sumthing-data-review-edits-undo.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "Excel's new Review edits lists every change Copilot made to your workbook so you can undo only the wrong one, or undo all; Show Changes now filters Copilot vs human edits across up to 365 days. Rolling out mid-December 2026 to late January 2027 (Microsoft Dec 16, 2026; reported Dec 25-27). Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips\n#Shorts #Excel #AI #DataAnalysis #Copilot",
+  "pin_comment": "Undo only the wrong AI edit \u2014 would you trust Copilot in your sheet now?",
+  "format": "broll-v2",
+  "segment_durations": [
+    2.937,
+    3.841,
+    2.693,
+    3.076,
+    2.937,
+    4.084,
+    3.076
+  ],
+  "clips": [
+    {
+      "file": "coverr-a-busy-worker-working-on-a-modern-laptop-2893.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4"
+    },
+    {
+      "file": "coverr-typing-on-a-laptop-keyboard-8013.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-typing-on-a-laptop-keyboard-8013/720p.mp4"
+    },
+    {
+      "file": "coverr-colleagues-discussing-work-at-the-office-914.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-colleagues-discussing-work-at-the-office-914/720p.mp4"
+    },
+    {
+      "file": "coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4"
+    },
+    {
+      "file": "coverr-a-young-man-showing-results-in-a-meeting-726.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-young-man-showing-results-in-a-meeting-726/720p.mp4"
+    },
+    {
+      "file": "coverr-a-team-prepares-for-a-business-meeting-169.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-team-prepares-for-a-business-meeting-169/720p.mp4"
+    },
+    {
+      "file": "coverr-a-busy-worker-working-on-a-modern-laptop-2893.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4"
+    }
+  ]
+}
