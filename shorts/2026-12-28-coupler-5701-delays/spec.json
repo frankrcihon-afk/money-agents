@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-28-coupler-5701-delays",
+ "channel": "Coupler & Cockpit",
+ "handle": "@CouplerAndCockpit",
+ "tagline": "daily planes & trains",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  56,
+  189,
+  248
+ ],
+ "accent2": [
+  245,
+  158,
+  11
+ ],
+ "title": "5,701 Flights Delayed in ONE Day?!",
+ "caption": "FlightAware logged 5,701 U.S. flight delays and 332 cancellations by 4:30 PM ET on Sunday, Dec 27, 2026, led by Dallas Fort Worth with 495 delayed flights (Forbes via FlightAware). Saturday was even worse: 9,088 delays. Footage is illustrative stock.\n\ud83d\ude82\u2708\ufe0f Coupler & Cockpit merch (logo tees, CLEAR TO CROSS, PLANE vs TRAIN): https://app.amazecommerce.com/shop/couplerandcockpit\nSubscribe @CouplerAndCockpit for daily plane & train stories!\n#Shorts #Aviation #Flights #Airports #TravelNews",
+ "pin_comment": "5,701 delays in one day \u2014 were you stuck in one? Merch: https://app.amazecommerce.com/shop/couplerandcockpit",
+ "segments": [
+  {
+   "narration": "Five thousand seven hundred one flights delayed in one day.",
+   "callout": [
+    "5,701 DELAYS",
+    "ONE DAY?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "That was Sunday across the United States.",
+   "callout": [
+    "SUNDAY",
+    "U.S. FLIGHTS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-men-waiting-for-a-flight-1204/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Another three hundred thirty-two flights were cancelled.",
+   "callout": [
+    "332",
+    "CANCELLED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-man-using-phone-at-airport-2719/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "Dallas Fort Worth led with four hundred ninety-five delays.",
+   "callout": [
+    "DFW: 495",
+    "DELAYS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "Denver and Atlanta were hammered too.",
+   "callout": [
+    "DENVER + ATLANTA",
+    "HAMMERED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-boarding-a-plane-5868/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "Saturday was worse: nine thousand eighty-eight delays.",
+   "callout": [
+    "SATURDAY",
+    "9,088 DELAYS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-city-buildings-on-a-rainy-day-1854/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "That's how one Sunday hit five thousand seven hundred one delays.",
+   "callout": [
+    "5,701 DELAYS",
+    "ONE SUNDAY"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}

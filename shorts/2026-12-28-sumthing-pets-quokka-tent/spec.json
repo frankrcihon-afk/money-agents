@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-28-sumthing-pets-quokka-tent",
+ "channel": "SumThing Pets",
+ "handle": "@SumThingPets",
+ "tagline": "daily funny pet videos",
+ "bg": [
+  14,
+  20,
+  32
+ ],
+ "accent": [
+  74,
+  222,
+  128
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "title": "This Quokka Broke Into a Tent \u2014 1.8M Views",
+ "caption": "A quokka named Bob squeezed into conservationist Elliot Connor's tent on Rottnest Island over Christmas to steal food, and the video passed 1.8 million views after posting on Boxing Day (PerthNow, Dec 27, 2026). Footage is illustrative stock.\nFollow / subscribe / like @SumThingPets for daily funny pet videos\n#Shorts #Pets #FunnyPets #Quokka #Animals",
+ "pin_comment": "Would you share your snacks with Bob? \ud83d\udc3e",
+ "segments": [
+  {
+   "narration": "This tiny smiling quokka broke into a camper's tent at night.",
+   "callout": [
+    "TENT",
+    "BREAK-IN?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-camping-with-friends-3612/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "His name is Bob, and he was hunting for a midnight snack.",
+   "callout": [
+    "BOB THE QUOKKA",
+    "WANTED SNACKS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-outdoor-camping-5869/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "It happened on Rottnest Island over the Christmas holidays.",
+   "callout": [
+    "ROTTNEST ISLAND",
+    "CHRISTMAS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-tent-on-a-mountain-top-8476/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "The camper woke up and saw the tent zip moving by itself.",
+   "callout": [
+    "THE ZIP",
+    "WAS MOVING"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-making-breakfast-whilst-camping-737/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "Bob was already inside, happily rummaging through the food supplies.",
+   "callout": [
+    "ALREADY INSIDE",
+    "RUMMAGING"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-black-dog-playing-with-a-dry-leaf-8632/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "The hilarious video quickly passed one point eight million views online.",
+   "callout": [
+    "1.8 MILLION",
+    "VIEWS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-an-exploring-rooster-3082/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "That's how Bob the quokka became a tiny tent bandit.",
+   "callout": [
+    "BOB",
+    "TENT BANDIT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-camping-with-friends-3612/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}

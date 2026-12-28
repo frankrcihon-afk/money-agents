@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-28-sumthing-math-256m-lines",
+ "channel": "SumThing Math",
+ "handle": "@SumThingMath",
+ "tagline": "daily math tricks",
+ "bg": [
+  76,
+  29,
+  149
+ ],
+ "accent": [
+  249,
+  115,
+  22
+ ],
+ "accent2": [
+  255,
+  199,
+  0
+ ],
+ "title": "2.56 MILLION Lines of Code for ONE Proof?!",
+ "caption": "OpenAI's claimed proof of the full Birch and Swinnerton-Dyer conjecture rests on 2.56 million lines of Lean code; an outside MIT check had passed 70 of 88 checks with none rejected as of Dec 27, 2026 (RingkasNow). It is not peer-reviewed. Footage is illustrative stock.\nFollow / subscribe / like @SumThingMath for daily math tricks\n#Shorts #Math #AI #MillenniumPrize #Lean",
+ "pin_comment": "Would you trust a proof no human can fully read?",
+ "segments": [
+  {
+   "narration": "Two point five six million lines of code for one proof.",
+   "callout": [
+    "2.56 MILLION",
+    "LINES OF CODE?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "OpenAI claims it proved a million-dollar math problem.",
+   "callout": [
+    "$1 MILLION",
+    "MATH PROBLEM"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-is-typing-something-on-the-whiteboard-426/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "The problem is Birch and Swinnerton-Dyer.",
+   "callout": [
+    "BIRCH +",
+    "SWINNERTON-DYER"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "A computer language called Lean checks every step.",
+   "callout": [
+    "LEAN CHECKS",
+    "EVERY STEP"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-developer-7198/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "An MIT check passed seventy of eighty-eight tests.",
+   "callout": [
+    "70 OF 88",
+    "CHECKS PASSED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "None were rejected, but humans still must verify it.",
+   "callout": [
+    "0 REJECTED",
+    "NOT PROVEN YET"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-programming-on-a-macbook-6399/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "That's why one proof needs two point five six million lines.",
+   "callout": [
+    "2.56 MILLION",
+    "LINES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}
