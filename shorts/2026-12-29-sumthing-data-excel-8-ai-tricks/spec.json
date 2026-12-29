@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-29-sumthing-data-excel-8-ai-tricks",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "Excel Got 8 NEW AI Tricks?!",
+ "caption": "Microsoft's 2026 updates gave Excel eight additions, the most AI of any Microsoft 365 app: Copilot can query local workbooks, Plan with Copilot previews changes safely, multi-value cells store lists in one cell, and FLATTEN, HAS, HASANY, HASALL plus IMPORTTEXT and IMPORTCSV arrived (Computerworld/Titanbash, Dec 28, 2026). Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips\n#Shorts #Excel #Copilot #DataAnalysis #Spreadsheets",
+ "pin_comment": "Which new Excel trick would you try first?",
+ "segments": [
+  {
+   "narration": "Excel just got eight new AI tricks.",
+   "callout": [
+    "8 NEW",
+    "AI TRICKS?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Copilot can now query files stored on your PC.",
+   "callout": [
+    "COPILOT READS",
+    "LOCAL FILES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-typing-on-a-laptop-keyboard-8013/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Plan with Copilot previews changes before touching data.",
+   "callout": [
+    "PREVIEW FIRST",
+    "NO SURPRISES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-colleagues-discussing-work-at-the-office-914/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "One cell can now hold whole lists and arrays.",
+   "callout": [
+    "LISTS IN",
+    "ONE CELL"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "Four new functions check those arrays instantly.",
+   "callout": [
+    "FLATTEN \u00b7 HAS",
+    "HASANY \u00b7 HASALL"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-young-man-showing-results-in-a-meeting-726/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "Import text and CSV files as live arrays.",
+   "callout": [
+    "IMPORTTEXT",
+    "IMPORTCSV"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-team-prepares-for-a-business-meeting-169/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "That is why Excel got eight new AI tricks.",
+   "callout": [
+    "8 TRICKS",
+    "EXCEL"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}

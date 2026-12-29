@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-29-sumthing-travel-1221-cancelled-final",
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "title": "1,221 Flights Cancelled in ONE Day?!",
+ "caption": "Monday Dec 28, 2026 finished with 1,221 US flight cancellations and 8,304 delays in FlightAware's final tally: Boston Logan 211 cancelled, LaGuardia 199, JFK 150, Newark only 31 cancelled but 445 delays, and American led airlines with 277 cancellations (AeroCorner/FlightAware, Dec 29, 2026). Footage is illustrative stock.\nFollow / subscribe / like @SumThingTravel for daily travel hacks\n#Shorts #Travel #Flights #Airports #TravelTips",
+ "pin_comment": "Were you stuck in Monday's flight chaos?",
+ "segments": [
+  {
+   "narration": "One thousand two hundred twenty-one flights cancelled in one day.",
+   "callout": [
+    "1,221 FLIGHTS",
+    "CANCELLED?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Monday also stacked up eight thousand three hundred delays.",
+   "callout": [
+    "8,304",
+    "DELAYS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-men-waiting-for-a-flight-1204/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Boston Logan was hit hardest, two hundred eleven cancelled.",
+   "callout": [
+    "BOSTON: 211",
+    "CANCELLED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-man-using-phone-at-airport-2719/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "LaGuardia lost one ninety-nine. JFK lost one fifty.",
+   "callout": [
+    "LGA 199 \u00b7 JFK 150",
+    "CANCELLED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "Newark barely cancelled, but logged four hundred forty-five delays.",
+   "callout": [
+    "NEWARK: 445",
+    "DELAYS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-boarding-a-plane-5868/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "American led every airline with two hundred seventy-seven cancellations.",
+   "callout": [
+    "AMERICAN: 277",
+    "CANCELLED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-city-buildings-on-a-rainy-day-1854/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "That is how one day cancelled twelve hundred flights.",
+   "callout": [
+    "1,221 FLIGHTS",
+    "ONE DAY"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}
