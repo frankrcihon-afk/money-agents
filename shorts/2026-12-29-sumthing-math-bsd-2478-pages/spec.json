@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-29-sumthing-math-bsd-2478-pages",
+ "channel": "SumThing Math",
+ "handle": "@SumThingMath",
+ "tagline": "daily math wonders",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  255,
+  199,
+  0
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "2,478 Pages for ONE $1M Math Problem?!",
+ "caption": "OpenAI's claimed Birch and Swinnerton-Dyer proof runs 2,478 pages across eight manuscripts; by Dec 29, 2026 an independent Waterloo rebuild compiled all 18,108 Lean modules with zero errors \u2014 but the $1 million Millennium Prize problem is not settled and no prize has been awarded (Meaningful.News, Dec 29, 2026). Footage is illustrative stock.\nFollow / subscribe / like @SumThingMath for daily math wonders\n#Shorts #Math #MillenniumPrize #OpenAI #MathTok",
+ "pin_comment": "Would you read 2,478 pages for a million dollars?",
+ "segments": [
+  {
+   "narration": "Two thousand four hundred seventy-eight pages. One math problem.",
+   "callout": [
+    "2,478 PAGES",
+    "ONE PROBLEM?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "OpenAI claims a proof of a million-dollar Millennium problem.",
+   "callout": [
+    "$1 MILLION",
+    "PROBLEM"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-is-typing-something-on-the-whiteboard-426/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Eight manuscripts claim the full Birch and Swinnerton-Dyer formula.",
+   "callout": [
+    "8 MANUSCRIPTS",
+    "FULL CLAIM"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "A Waterloo rebuild compiled eighteen thousand one hundred eight modules.",
+   "callout": [
+    "18,108 MODULES",
+    "COMPILED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-developer-7198/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "Zero errors. Every challenge pair passed its checks.",
+   "callout": [
+    "ZERO ERRORS",
+    "ALL CHECKS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "But mathematicians have not accepted it yet. No prize awarded.",
+   "callout": [
+    "NOT SETTLED",
+    "NO PRIZE YET"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-programming-on-a-macbook-6399/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Follow SumThing Math, because one problem took two thousand four hundred seventy-eight pages.",
+   "callout": [
+    "FOLLOW",
+    "@SumThingMath"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  }
+ ]
+}
