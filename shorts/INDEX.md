@@ -2139,3 +2139,14 @@ Full numbers in `../metrics.md` (read Dec 27, 7:40–8:07 PM ET, read-only). Fle
 
 ## Dec 28, 2026 — hourly big-creator sweep (11:52–11:58 PM ET)
 - No new uploads on any of the 8 creators vs baselines (MrBeast Cpu37OcZkDs 2d, MrBeast Gaming LSKR1NUtAM4 9d, Stokes 548NNE3VTsE 22h, Mark Rober Vd0ZKnoib7A 3d, Ryan k_bIJIvZZoQ 3w, Dude Perfect aCAXyG5Y8Jw 7h, Zach King 9p1I5nP4TYQ 2d, Airrack rboninyLdiU 6d). All 16 tabs loaded (Videos + Shorts, Latest order), no bot block. Top-up: last-24h = Stokes 548NNE3VTsE (already commented by all eight) + Dude Perfect aCAXyG5Y8Jw (cap-skipped Dec 28, eligible Dec 29 top-up); all eight fleet channels at Dec 28 silly cap 3/3, no headroom. No comments posted.
+
+## Dec 29, 2026 — hourly big-creator sweep (12:52–1:09 AM ET)
+- No new uploads on any of the 8 creators vs baselines (MrBeast Cpu37OcZkDs 2d, MrBeast Gaming LSKR1NUtAM4 9d, Stokes 548NNE3VTsE 23h, Mark Rober Vd0ZKnoib7A 3d, Ryan k_bIJIvZZoQ 3w, Dude Perfect aCAXyG5Y8Jw 8h, Zach King 9p1I5nP4TYQ 2d, Airrack rboninyLdiU 6d). All 16 tabs loaded (Videos + Shorts, Latest order), signed in, no bot block. Top-up: last-24h = Stokes 548NNE3VTsE (already commented by all eight) + Dude Perfect aCAXyG5Y8Jw "Which Is The Worst? 🤣" (cap-skipped Dec 28) — posted SILLY hourly-sweep top-up from all eight fleet channels, active channel verified before each, each verified visible under correct handle, no duplicates/wrong-channel. Dec 29 silly now 1/3 all eight. Final active SumThing Pets (@SumThingPets).
+  - SumThing Data — Dude Perfect "Which Is The Worst? 🤣" (aCAXyG5Y8Jw) — Dec 29 — silly (hourly-sweep top-up)
+  - Coupler & Cockpit — Dude Perfect "Which Is The Worst? 🤣" (aCAXyG5Y8Jw) — Dec 29 — silly (hourly-sweep top-up)
+  - InkSprocket — Dude Perfect "Which Is The Worst? 🤣" (aCAXyG5Y8Jw) — Dec 29 — silly (hourly-sweep top-up)
+  - SumThing Math — Dude Perfect "Which Is The Worst? 🤣" (aCAXyG5Y8Jw) — Dec 29 — silly (hourly-sweep top-up)
+  - SumThing Travel — Dude Perfect "Which Is The Worst? 🤣" (aCAXyG5Y8Jw) — Dec 29 — silly (hourly-sweep top-up)
+  - SumThing Sports — Dude Perfect "Which Is The Worst? 🤣" (aCAXyG5Y8Jw) — Dec 29 — silly (hourly-sweep top-up)
+  - SumThing Pets — Dude Perfect "Which Is The Worst? 🤣" (aCAXyG5Y8Jw) — Dec 29 — silly (hourly-sweep top-up)
+  - SumThing ASMR — Dude Perfect "Which Is The Worst? 🤣" (aCAXyG5Y8Jw) — Dec 29 — silly (hourly-sweep top-up)
