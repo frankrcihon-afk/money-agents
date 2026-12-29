@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-29-sumthing-data-ai-57b-excel",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "AI Made a $57 BILLION Excel Mistake?!",
+ "caption": "An AI-built Amazon valuation put operating cash flow at $178.4 billion instead of $120.9 billion \u2014 a $57 billion gap \u2014 while still passing 77 of 80 checks; on 43 of 100 Excel tasks, none of 17 models succeeded (Slate/Artificial Analysis, Dec 29, 2026). Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips\n#Shorts #Excel #AI #DataAnalysis #Spreadsheets",
+ "pin_comment": "Would you trust an AI spreadsheet without checking it?",
+ "segments": [
+  {
+   "narration": "AI just made a fifty-seven billion dollar Excel mistake.",
+   "callout": [
+    "$57 BILLION",
+    "MISTAKE?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "It valued Amazon cash flow at one hundred seventy-eight billion.",
+   "callout": [
+    "$178.4B",
+    "CLAIMED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-typing-on-a-laptop-keyboard-8013/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "The real number was only one hundred twenty billion.",
+   "callout": [
+    "$120.9B",
+    "REAL"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-colleagues-discussing-work-at-the-office-914/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "It still passed seventy-seven of eighty checks.",
+   "callout": [
+    "77 OF 80",
+    "CHECKS PASSED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "On forty-three tasks, no model passed at all.",
+   "callout": [
+    "43 OF 100",
+    "ZERO PASSES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-young-man-showing-results-in-a-meeting-726/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "Checking AI spreadsheets is now the real job.",
+   "callout": [
+    "CHECK",
+    "EVERYTHING"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-team-prepares-for-a-business-meeting-169/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "That is how AI made a fifty-seven billion dollar mistake.",
+   "callout": [
+    "$57 BILLION",
+    "EXCEL"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}
