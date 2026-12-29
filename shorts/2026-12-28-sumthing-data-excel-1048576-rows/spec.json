@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-28-sumthing-data-excel-1048576-rows",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "Excel Stops at 1,048,576 Rows?!",
+ "caption": "Excel's worksheet limit is exactly 1,048,576 rows \u2014 that's 2 to the power of 20, a hidden binary number baked into every spreadsheet (Microsoft Excel specifications). Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips\n#Shorts #Excel #DataAnalysis #Spreadsheets #ExcelTips",
+ "pin_comment": "Have you ever hit Excel's row limit?",
+ "segments": [
+  {
+   "narration": "Excel stops at exactly one million forty-eight thousand rows.",
+   "callout": [
+    "1,048,576",
+    "ROWS?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "That weird number is two to the power of twenty.",
+   "callout": [
+    "2 TO THE 20",
+    "HIDDEN MATH"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-typing-on-a-laptop-keyboard-8013/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Every single worksheet has that same hard ceiling.",
+   "callout": [
+    "HARD CEILING",
+    "EVERY SHEET"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-colleagues-discussing-work-at-the-office-914/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "Paste one row too many and Excel just refuses.",
+   "callout": [
+    "ONE ROW TOO MANY",
+    "REFUSED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "The columns hide binary math too, sixteen thousand plus.",
+   "callout": [
+    "16,384",
+    "COLUMNS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-young-man-showing-results-in-a-meeting-726/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "That is two to the power of fourteen.",
+   "callout": [
+    "2 TO THE 14",
+    "COLUMNS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-team-prepares-for-a-business-meeting-169/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "That is why Excel stops at that exact row count.",
+   "callout": [
+    "1,048,576",
+    "THE LIMIT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}

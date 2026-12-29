@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-28-coupler-miami-73min-stop",
+ "channel": "Coupler & Cockpit",
+ "handle": "@CouplerAndCockpit",
+ "tagline": "daily planes & trains",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  56,
+  189,
+  248
+ ],
+ "accent2": [
+  245,
+  158,
+  11
+ ],
+ "title": "Miami Flights STOPPED for 73 Minutes?!",
+ "caption": "FAA advisory 113 stopped Miami-bound flights from 12 control center areas for 73 minutes on Dec 28, 2026 (4:45-5:58 p.m. ET) after Runway 27 was lost to a security event; maximum delay 62 minutes, average 41 (FAA via Daily Way News, Dec 28, 2026). Footage is illustrative stock.\n\ud83d\ude82\u2708\ufe0f Coupler & Cockpit merch (logo tees, CLEAR TO CROSS, PLANE vs TRAIN): https://app.amazecommerce.com/shop/couplerandcockpit\nSubscribe @CouplerAndCockpit for daily plane & train stories!\n#Shorts #Aviation #Miami #Flights #Airplanes",
+ "pin_comment": "73 minutes stuck \u2014 annoying or trip-ruining? Merch: https://app.amazecommerce.com/shop/couplerandcockpit",
+ "segments": [
+  {
+   "narration": "Miami flights were stopped for seventy-three minutes today.",
+   "callout": [
+    "STOPPED",
+    "73 MINUTES?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "The FAA lost Runway twenty-seven to a security event.",
+   "callout": [
+    "RUNWAY 27",
+    "SECURITY EVENT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-men-waiting-for-a-flight-1204/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Twelve control center areas held Miami flights on the ground.",
+   "callout": [
+    "12 AREAS",
+    "GROUND HOLD"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-man-using-phone-at-airport-2719/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "The stop ran from four forty-five to five fifty-eight.",
+   "callout": [
+    "4:45 TO 5:58",
+    "PM ET"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "The unluckiest flight waited sixty-two minutes.",
+   "callout": [
+    "62 MINUTES",
+    "MAX DELAY"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-boarding-a-plane-5868/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "The average delay was forty-one minutes.",
+   "callout": [
+    "41 MINUTES",
+    "AVERAGE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-city-buildings-on-a-rainy-day-1854/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "That is how Miami flights stopped for seventy-three minutes.",
+   "callout": [
+    "73 MINUTES",
+    "STOPPED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}

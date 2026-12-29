@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-28-sumthing-travel-1197-cancelled",
+ "channel": "SumThing Travel",
+ "handle": "@SumThingTravel",
+ "tagline": "daily travel hacks",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  45,
+  212,
+  191
+ ],
+ "accent2": [
+  249,
+  115,
+  22
+ ],
+ "title": "1,197 Flights Cancelled, 7,575 Delayed?!",
+ "caption": "By 9:02 p.m. ET on Dec 28, 2026, FlightAware counted 1,197 cancellations and 7,575 delays on US domestic and US-linked routes as a nor'easter hit after Christmas; worldwide cancellations reached 1,770 (FlightAware via Singulys, Dec 28, 2026). Footage is illustrative stock.\nFollow / subscribe / like @SumThingTravel for daily travel hacks\n#Shorts #Travel #Flights #FlightDelays #NorEaster",
+ "pin_comment": "Were you stuck in this mess today?",
+ "segments": [
+  {
+   "narration": "One thousand one hundred ninety-seven flights were cancelled today.",
+   "callout": [
+    "1,197",
+    "CANCELLED?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Another seven thousand five hundred seventy-five were delayed.",
+   "callout": [
+    "7,575",
+    "DELAYED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-men-waiting-for-a-flight-1204/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "That count was taken at nine oh two tonight.",
+   "callout": [
+    "9:02 PM",
+    "ET COUNT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-man-using-phone-at-airport-2719/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "A nor'easter slammed the East Coast after Christmas.",
+   "callout": [
+    "NOR'EASTER",
+    "AFTER CHRISTMAS"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "JetBlue waived fees at thirteen airports.",
+   "callout": [
+    "13 AIRPORTS",
+    "FEES WAIVED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-boarding-a-plane-5868/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "Worldwide, cancellations hit one thousand seven seventy.",
+   "callout": [
+    "1,770",
+    "WORLDWIDE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-city-buildings-on-a-rainy-day-1854/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "That is how today hit eleven ninety-seven cancellations.",
+   "callout": [
+    "1,197",
+    "CANCELLED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}
