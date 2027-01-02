@@ -1,0 +1,96 @@
+{
+ "slug": "2027-01-01-sumthing-math-riemann-168-years",
+ "channel": "SumThing Math",
+ "handle": "@SumThingMath",
+ "tagline": "daily math wonders",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  255,
+  199,
+  0
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "A 168-Year Math Problem Just FELL?!",
+ "caption": "As of Jan 1, 2027, the Riemann hypothesis (stated 1859, $1 million Clay prize) has two machine-checked proofs: Anthropic's Claude-based proof (Nov 20, 2026) and OpenAI's broader agent proof (Dec 12, 2026), both rerun by MIT's Andrew Sutherland; neither is peer-reviewed yet and the prize cannot be paid before 2029 (HubBourse, Jan 1, 2027). Footage is illustrative stock.\nFollow / subscribe / like @SumThingMath for daily math wonders\n#Shorts #Math #AI #Riemann #Science",
+ "pin_comment": "Do you trust a proof no human can follow?",
+ "segments": [
+  {
+   "narration": "A one hundred sixty-eight year math problem may have just fallen.",
+   "callout": [
+    "168 YEARS",
+    "SOLVED?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "The Riemann hypothesis has resisted mathematicians since eighteen fifty-nine.",
+   "callout": [
+    "SINCE 1859",
+    "PRIMES"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-guy-is-typing-something-on-the-whiteboard-426/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "Now it has two machine-checked proofs, not one.",
+   "callout": [
+    "2 PROOFS",
+    "MACHINE-CHECKED"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "One came from Anthropic's Claude in November.",
+   "callout": [
+    "CLAUDE",
+    "NOV 20"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-developer-7198/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "OpenAI's agents posted a broader one in December.",
+   "callout": [
+    "OPENAI",
+    "DEC 12"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "An MIT mathematician reran both without finding an error.",
+   "callout": [
+    "MIT CHECKED",
+    "NO ERROR"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-programming-on-a-macbook-6399/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "But the one million dollar prize cannot pay before twenty twenty-nine.",
+   "callout": [
+    "$1 MILLION",
+    "NOT BEFORE 2029"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}

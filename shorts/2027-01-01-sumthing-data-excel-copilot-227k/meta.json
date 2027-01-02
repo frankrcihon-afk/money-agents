@@ -1,0 +1,52 @@
+{
+  "slug": "2027-01-01-sumthing-data-excel-copilot-227k",
+  "title": "Excel AI Was Off by $227,000?!",
+  "channel": "SumThing Data",
+  "handle": "@SumThingData",
+  "duration": 25.426,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2027-01-01-sumthing-data-excel-copilot-227k/2027-01-01-sumthing-data-excel-copilot-227k.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "Microsoft's Office chief admitted early Excel Copilot underperformed; in a test of seven spreadsheet AI tools across five tasks, Copilot got one task right and its 24-month model was off by $227,000. Agent Mode later scored 57.2% on SpreadsheetBench vs 71.3% for human experts (Keda8 / iyooo, Jan 1, 2027). Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips\n#Shorts #Excel #AI #DataAnalysis #Copilot",
+  "pin_comment": "Would you trust AI with your spreadsheet?",
+  "format": "broll-v2",
+  "segment_durations": [
+    4.293,
+    3.111,
+    3.597,
+    3.076,
+    3.563,
+    3.737,
+    4.05
+  ],
+  "clips": [
+    {
+      "file": "coverr-a-busy-worker-working-on-a-modern-laptop-2893.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4"
+    },
+    {
+      "file": "coverr-typing-on-a-laptop-keyboard-8013.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-typing-on-a-laptop-keyboard-8013/720p.mp4"
+    },
+    {
+      "file": "coverr-colleagues-discussing-work-at-the-office-914.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-colleagues-discussing-work-at-the-office-914/720p.mp4"
+    },
+    {
+      "file": "coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4"
+    },
+    {
+      "file": "coverr-a-young-man-showing-results-in-a-meeting-726.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-young-man-showing-results-in-a-meeting-726/720p.mp4"
+    },
+    {
+      "file": "coverr-a-team-prepares-for-a-business-meeting-169.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-team-prepares-for-a-business-meeting-169/720p.mp4"
+    },
+    {
+      "file": "coverr-a-busy-worker-working-on-a-modern-laptop-2893.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4"
+    }
+  ]
+}

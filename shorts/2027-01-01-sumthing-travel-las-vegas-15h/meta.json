@@ -1,0 +1,52 @@
+{
+  "slug": "2027-01-01-sumthing-travel-las-vegas-15h",
+  "title": "A 15-HOUR Flight Delay in Las Vegas?!",
+  "channel": "SumThing Travel",
+  "handle": "@SumThingTravel",
+  "duration": 23.667,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2027-01-01-sumthing-travel-las-vegas-15h/2027-01-01-sumthing-travel-las-vegas-15h.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "On Jan 1, 2027, FAA data put the longest assigned Las Vegas delay at 15 hours 3 minutes, average 4 hours 34 minutes, with 116 cancellations and about 277-293 delays by late morning as wind cut arrivals from 32 to 24 per hour (Daily Way News / FlightAware via FOX5, Jan 1, 2027). Footage is illustrative stock.\nFollow / subscribe / like @SumThingTravel for daily travel hacks\n#Shorts #Travel #Flights #LasVegas #FlightDelays",
+  "pin_comment": "Would you wait 15 hours or rebook?",
+  "format": "broll-v2",
+  "segment_durations": [
+    3.563,
+    3.597,
+    3.076,
+    3.145,
+    4.015,
+    3.319,
+    2.937
+  ],
+  "clips": [
+    {
+      "file": "coverr-airport-departure-board-3419.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4"
+    },
+    {
+      "file": "coverr-men-waiting-for-a-flight-1204.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-men-waiting-for-a-flight-1204/720p.mp4"
+    },
+    {
+      "file": "coverr-man-using-phone-at-airport-2719.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-man-using-phone-at-airport-2719/720p.mp4"
+    },
+    {
+      "file": "coverr-airport-check-in-6995.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-airport-check-in-6995/720p.mp4"
+    },
+    {
+      "file": "coverr-boarding-a-plane-5868.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-boarding-a-plane-5868/720p.mp4"
+    },
+    {
+      "file": "coverr-city-buildings-on-a-rainy-day-1854.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-city-buildings-on-a-rainy-day-1854/720p.mp4"
+    },
+    {
+      "file": "coverr-airport-departure-board-3419.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-airport-departure-board-3419/720p.mp4"
+    }
+  ]
+}

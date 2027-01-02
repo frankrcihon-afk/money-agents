@@ -1,0 +1,52 @@
+{
+  "slug": "2027-01-01-sumthing-math-riemann-168-years",
+  "title": "A 168-Year Math Problem Just FELL?!",
+  "channel": "SumThing Math",
+  "handle": "@SumThingMath",
+  "duration": 24.958,
+  "file": "/home/hatch/workspace/projects/money-agents/shorts/2027-01-01-sumthing-math-riemann-168-years/2027-01-01-sumthing-math-riemann-168-years.mp4",
+  "width": 720,
+  "height": 1280,
+  "caption": "As of Jan 1, 2027, the Riemann hypothesis (stated 1859, $1 million Clay prize) has two machine-checked proofs: Anthropic's Claude-based proof (Nov 20, 2026) and OpenAI's broader agent proof (Dec 12, 2026), both rerun by MIT's Andrew Sutherland; neither is peer-reviewed yet and the prize cannot be paid before 2029 (HubBourse, Jan 1, 2027). Footage is illustrative stock.\nFollow / subscribe / like @SumThingMath for daily math wonders\n#Shorts #Math #AI #Riemann #Science",
+  "pin_comment": "Do you trust a proof no human can follow?",
+  "format": "broll-v2",
+  "segment_durations": [
+    3.98,
+    4.432,
+    2.763,
+    3.041,
+    2.971,
+    3.528,
+    4.224
+  ],
+  "clips": [
+    {
+      "file": "coverr-coding-sequences-9906.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/720p.mp4"
+    },
+    {
+      "file": "coverr-a-guy-is-typing-something-on-the-whiteboard-426.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-guy-is-typing-something-on-the-whiteboard-426/720p.mp4"
+    },
+    {
+      "file": "coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-a-girl-using-a-calculator-while-sitting-at-her-desk-553/720p.mp4"
+    },
+    {
+      "file": "coverr-coding-developer-7198.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-coding-developer-7198/720p.mp4"
+    },
+    {
+      "file": "coverr-coding-on-a-laptop-2116.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-coding-on-a-laptop-2116/720p.mp4"
+    },
+    {
+      "file": "coverr-programming-on-a-macbook-6399.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-programming-on-a-macbook-6399/720p.mp4"
+    },
+    {
+      "file": "coverr-coding-sequences-9906.mp4",
+      "source": "https://cdn.coverr.co/videos/coverr-coding-sequences-9906/720p.mp4"
+    }
+  ]
+}

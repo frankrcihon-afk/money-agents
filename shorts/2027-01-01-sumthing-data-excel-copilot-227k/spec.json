@@ -1,0 +1,96 @@
+{
+ "slug": "2027-01-01-sumthing-data-excel-copilot-227k",
+ "channel": "SumThing Data",
+ "handle": "@SumThingData",
+ "tagline": "daily data tips",
+ "bg": [
+  11,
+  42,
+  74
+ ],
+ "accent": [
+  46,
+  204,
+  113
+ ],
+ "accent2": [
+  56,
+  189,
+  248
+ ],
+ "title": "Excel AI Was Off by $227,000?!",
+ "caption": "Microsoft's Office chief admitted early Excel Copilot underperformed; in a test of seven spreadsheet AI tools across five tasks, Copilot got one task right and its 24-month model was off by $227,000. Agent Mode later scored 57.2% on SpreadsheetBench vs 71.3% for human experts (Keda8 / iyooo, Jan 1, 2027). Footage is illustrative stock.\nFollow / subscribe / like @SumThingData for daily data tips\n#Shorts #Excel #AI #DataAnalysis #Copilot",
+ "pin_comment": "Would you trust AI with your spreadsheet?",
+ "segments": [
+  {
+   "narration": "Excel's AI was off by two hundred twenty-seven thousand dollars.",
+   "callout": [
+    "$227,000",
+    "WRONG?!"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4",
+   "clip_start": 1,
+   "crop": "center"
+  },
+  {
+   "narration": "Microsoft's own Office chief admitted it fell short.",
+   "callout": [
+    "MICROSOFT",
+    "ADMITTED IT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-typing-on-a-laptop-keyboard-8013/720p.mp4",
+   "clip_start": 2,
+   "crop": "center"
+  },
+  {
+   "narration": "In one test, Copilot got one of five tasks right.",
+   "callout": [
+    "1 OF 5",
+    "TASKS RIGHT"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-colleagues-discussing-work-at-the-office-914/720p.mp4",
+   "clip_start": 3,
+   "crop": "center"
+  },
+  {
+   "narration": "Its twenty-four month model missed by that huge amount.",
+   "callout": [
+    "24-MONTH MODEL",
+    "OFF BY $227K"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-male-worker-conducts-a-meeting-by-showing-statistics-9981/720p.mp4",
+   "clip_start": 4,
+   "crop": "center"
+  },
+  {
+   "narration": "The newer Agent Mode scores fifty-seven point two percent.",
+   "callout": [
+    "57.2%",
+    "AGENT MODE"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-young-man-showing-results-in-a-meeting-726/720p.mp4",
+   "clip_start": 5,
+   "crop": "center"
+  },
+  {
+   "narration": "Human Excel experts still score seventy-one point three.",
+   "callout": [
+    "71.3%",
+    "HUMANS WIN"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-team-prepares-for-a-business-meeting-169/720p.mp4",
+   "clip_start": 6,
+   "crop": "center"
+  },
+  {
+   "narration": "That is how Excel AI ended up off by two twenty-seven K.",
+   "callout": [
+    "$227,000",
+    "CHECK YOUR SHEET"
+   ],
+   "clip": "https://cdn.coverr.co/videos/coverr-a-busy-worker-working-on-a-modern-laptop-2893/720p.mp4",
+   "clip_start": 7,
+   "crop": "center"
+  }
+ ]
+}
